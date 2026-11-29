@@ -651,6 +651,10 @@
 "de": "Auch die Mathematik arbeitet gegen dich. Eine Aktie, die von 100 auf 60 fällt, muss um 67% steigen, nur um wieder am Ausgangspunkt zu stehen. Und fällt sie von dort nochmals um 40%, steht sie bei 36. Wer bei 60 gekauft hat, weil sie «schon 40% tiefer» war, liegt nun selbst 40% im Minus.",
 "en": "The arithmetic also works against you. A stock that falls from 100 to 60 needs to rise 67% just to get back to where it was. And if it falls another 40% from there, it sits at 36. The investor who bought at 60 because it was \"already down 40%\" is now down 40% themselves."
 },
+"3a51df56": {
+"de": "Studiert Wirtschaftsingenieurwesen an der ZHAW und strebt danach einen Master in Quantitative Finance an der ETH sowie den CFA an.",
+"en": "Industrial engineering student at ZHAW, aiming for a quant finance master at ETH and the CFA."
+},
 "3a847be0": {
 "de": "<strong>Viele Fonds, die dieselben Aktien halten.</strong> Fünf verschiedene Fonds können auf dem Papier diversifiziert aussehen, obwohl sie alle von denselben wenigen Grossunternehmen dominiert werden.",
 "en": "<strong>Owning many funds that hold the same stocks.</strong> Five different funds can look diversified on paper while all being dominated by the same handful of large companies underneath."
@@ -818,10 +822,6 @@
 "4f576584": {
 "de": "ein Verlust",
 "en": "a loss"
-},
-"4f812191": {
-"de": "Studiert Wirtschaftsingenieurwesen an der ZHAW, als Nächstes folgen ein Master in Quantitative Finance an der ETH und der CFA.",
-"en": "Industrial engineering student at ZHAW, heading for a quant finance master at ETH and the CFA."
 },
 "503933c7": {
 "de": "2 Guides, 1 Tool →",
