@@ -755,6 +755,10 @@
 "de": "Etwas anderes",
 "en": "Something else"
 },
+"4905016f": {
+"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 3. Nov. 2026 &middot; Guide &middot; 6 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
+"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 3 Nov 2026 &middot; Guide &middot; 6 min read &middot; Expanded with AI assistance (Claude)"
+},
 "490bb42f": {
 "de": "<strong>Verlustaversion</strong> Verluste schmerzen meist deutlich stärker, als gleich hohe Gewinne Freude machen. Das kann dazu führen, dass Gewinner zu früh verkauft werden, um Gewinne zu «sichern», während Verlierer viel zu lange gehalten werden, in der Hoffnung, «wieder auf null zu kommen».",
 "en": "<strong>Loss aversion</strong> Losses tend to feel considerably more painful than equivalent gains feel good. This can push people to sell winners too early to \"lock in\" gains, while holding onto losers far too long hoping to \"get back to even.\""
@@ -1071,6 +1075,10 @@
 "de": "<span class=\"tb-head\"> <span class=\"tb-title\">Moderna <span class=\"focus-ticker\">NASDAQ: MRNA</span></span> <span class=\"tb-sub\">Moderna war von Oktober bis November 2026 unser Unternehmen im Fokus. Unsere Begleitung ist abgeschlossen. <a href=\"/insights/insight-07-moderna-q3-earnings.html\">Zu unserer letzten Analyse &rarr;</a></span> </span> <span class=\"tb-past\">Früherer Fokus</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
 "en": "<span class=\"tb-head\"> <span class=\"tb-title\">Moderna <span class=\"focus-ticker\">NASDAQ: MRNA</span></span> <span class=\"tb-sub\">Moderna was our company in focus from October to November 2026. Our coverage of it is over. <a href=\"/insights/insight-07-moderna-q3-earnings.html\">Read our last analysis &rarr;</a></span> </span> <span class=\"tb-past\">Past focus</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
 },
+"6513d024": {
+"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 3. Nov. 2026 &middot; Guide &middot; 5 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
+"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 3 Nov 2026 &middot; Guide &middot; 5 min read &middot; Expanded with AI assistance (Claude)"
+},
 "652d39fd": {
 "de": "Diese Bedingungen unterstehen dem Schweizer Recht unter Ausschluss seiner Kollisionsnormen. Ausschliesslicher Gerichtsstand ist Zürich, Schweiz, soweit gesetzlich zulässig.",
 "en": "These Terms are governed by the laws of Switzerland, without regard to its conflict-of-law principles. The exclusive place of jurisdiction is Zurich, Switzerland, to the extent permitted by law."
@@ -1126,10 +1134,6 @@
 "6a05fc72": {
 "de": "S&amp;P 500 Total Return Index, 2005&ndash;2024. Wer nur die 10 besten Tage verpasste, kam auf weniger als die Hälfte des Endwerts. Quelle: Analyse von J.P. Morgan Asset Management (Daten von Morningstar).",
 "en": "S&P 500 Total Return Index, 2005&ndash;2024. Missing just the 10 best days cut the final value by more than half. Source: J.P. Morgan Asset Management analysis (Morningstar data)."
-},
-"6a426a0e": {
-"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 29. Nov. 2026 &middot; Guide &middot; 4 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) entworfen",
-"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 29 Nov 2026 &middot; Guide &middot; 4 min read &middot; Drafted with AI assistance (Claude)"
 },
 "6a720856": {
 "de": "Alle",
@@ -1222,10 +1226,6 @@
 "6f5ee20f": {
 "de": "Über 0.72",
 "en": "Above 0.72"
-},
-"6f9fb631": {
-"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 3. Nov. 2026 &middot; Guide &middot; 5 Min. Lesezeit",
-"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 3 Nov 2026 &middot; Guide &middot; 5 min read &middot; Drafted with AI assistance (Claude)"
 },
 "702fafa6": {
 "de": "Die Daten zum Anlegerverhalten in Abschwüngen und warum Dabeibleiben meist gewinnt.",
@@ -1783,6 +1783,10 @@
 "de": "Dienstleistungen (geplant)",
 "en": "Services (Planned)"
 },
+"9b29d2fc": {
+"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 29. Nov. 2026 &middot; Guide &middot; 4 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
+"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 29 Nov 2026 &middot; Guide &middot; 4 min read &middot; Expanded with AI assistance (Claude)"
+},
 "9cfa38f6": {
 "de": "Die 1. Säule verhindert, dass du ins Bodenlose fällst. Die 2. Säule leistet über deinen Arbeitgeber den Grossteil des Einkommensersatzes. Die 3. Säule ist die einzige, die du ganz selbst steuerst, und dort entscheidet sich die Höhe deines späteren Einkommens wirklich.",
 "en": "Pillar 1 keeps you from falling through the floor. Pillar 2 does most of the actual replacement work through your employer. Pillar 3 is the only pillar you fully control, and it is where the size of your eventual retirement income is really decided."
@@ -2038,10 +2042,6 @@
 "b183c48b": {
 "de": "Arbeitslosenquote",
 "en": "Unemployment Rate"
-},
-"b18f1d97": {
-"de": "<span class=\"rn-num\" aria-hidden=\"true\">2</span><span class=\"rn-text\">Mit KI-Unterstützung (<strong>Claude</strong>) geschrieben und übersetzt</span>",
-"en": "<span class=\"rn-num\" aria-hidden=\"true\">2</span><span class=\"rn-text\">Written with AI assistance (<strong>Claude</strong>)</span>"
 },
 "b1afba47": {
 "de": "Autor: Yves H&uuml;ppi",
@@ -2359,10 +2359,6 @@
 "de": "Guide &middot; 9 Min. Lesezeit",
 "en": "Guide &middot; 9 min read"
 },
-"cd707111": {
-"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 3. Nov. 2026 &middot; Guide &middot; 6 Min. Lesezeit",
-"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 3 Nov 2026 &middot; Guide &middot; 6 min read &middot; Drafted with AI assistance (Claude)"
-},
 "cd72c7d8": {
 "de": "Schlechtester Punkt",
 "en": "Worst point"
@@ -2390,6 +2386,10 @@
 "cf2795ff": {
 "de": "1.31 Milliarden Dollar",
 "en": "1.31 billion dollars"
+},
+"cf3e3b49": {
+"de": "<span class=\"rn-num\" aria-hidden=\"true\">2</span><span class=\"rn-text\">Mit KI-Unterstützung (<strong>Claude</strong>) ausgearbeitet und übersetzt</span>",
+"en": "<span class=\"rn-num\" aria-hidden=\"true\">2</span><span class=\"rn-text\">Expanded with AI assistance (<strong>Claude</strong>)</span>"
 },
 "cf6f09a4": {
 "de": "Möchtest du sehen, wie wir über Märkte denken?",
