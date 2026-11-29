@@ -79,7 +79,7 @@ const catalysts = [
   var MONTHS = ['Jan.','Feb.','März','Apr.','Mai','Juni','Juli','Aug.','Sept.','Okt.','Nov.','Dez.'];
   var DAYS = ['So','Mo','Di','Mi','Do','Fr','Sa'];
 
-  var IMPACT = { high: 'Hoher Einfluss', medium: 'Mittlerer Einfluss', low: 'Tiefer Einfluss' };
+  var IMPACT = { high: 'Hoher Einfluss', medium: 'Mittlerer Einfluss', low: 'Geringer Einfluss' };
 
   var today = new Date();
   today.setHours(0, 0, 0, 0);

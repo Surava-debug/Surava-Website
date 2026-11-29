@@ -4,3 +4,4 @@
 
 publish.bat
 Claude outputs/
+__pycache__/

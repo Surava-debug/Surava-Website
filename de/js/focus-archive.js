@@ -105,7 +105,7 @@ const focusArchive = [
           '<p>' + (f.outcome ? esc(f.outcome) : '<em>Läuft noch.</em>') + '</p>' : '') +
         (hasA ? '<div class="focus-actions"><button type="button" class="focus-toggle" aria-expanded="false" aria-controls="' + panelId + '">Zu unserer Analyse <span class="focus-toggle-icon" aria-hidden="true">+</span></button>' +
           (compact && endsSoon(f.until) ? '<span class="focus-ends-soon">Ereignis endet bald</span>' : '') + '</div>' : '') +
-        (f.link && !hasA ? '<a class="card-link" href="' + esc(f.link) + '">' + (current ? 'Auf der Markt-Seite verfolgen' : 'Mehr lesen') + ' →</a>' : '') +
+        (f.link && !hasA ? '<a class="card-link" href="' + esc(f.link) + '">' + (current ? 'Unter Märkte verfolgen' : 'Mehr lesen') + ' →</a>' : '') +
       '</article>' +
       (f.analysis && f.analysis.length ?
         '<div class="focus-analysis" id="' + panelId + '" hidden>' +
@@ -119,12 +119,12 @@ const focusArchive = [
               (a.url ? '<a class="fa-link fa-cta" href="' + esc(a.url) + '"><span>' + (a.conclusion ? 'Analyse und Fazit lesen' : 'Analyse lesen') + '</span><span class="fa-cta-arrow" aria-hidden="true">→</span></a>' : '<span class="fa-soon">Demnächst</span>') +
               '</div></details>';
           }).join('') +
-          (f.link ? '<a class="fa-more" href="' + esc(f.link) + '">' + (current ? 'Live-Chart und wichtige Termine auf der Markt-Seite' : 'Mehr lesen') + ' →</a>' : '') +
+          (f.link ? '<a class="fa-more" href="' + esc(f.link) + '">' + (current ? 'Live-Chart und wichtige Termine unter Märkte' : 'Mehr lesen') + ' →</a>' : '') +
         '</div>' : '');
   }).join('') +
   '<div class="focus-card focus-card-next">' +
     '<span class="coming-soon-pill">Demnächst</span>' +
-    '<p>Das nächste Unternehmen kommt hierhin, sobald uns etwas auffällt.</p>' +
+    '<p>Das nächste Unternehmen erscheint hier, sobald uns etwas auffällt.</p>' +
   '</div>';
 
   // Faint one-year price line behind cards that have a "priceData" file (same saved data as the Trades charts)
