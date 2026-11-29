@@ -7,6 +7,10 @@
 "de": "Surava Capital ist ein unabhängiges Projekt für Finanzbildung und Marktkommentare. Nichts auf dieser Website stellt eine persönliche Anlage-, Steuer- oder Rechtsberatung oder ein Angebot für regulierte Finanzdienstleistungen dar. Anlagen sind mit Risiken verbunden, einschliesslich des möglichen Verlusts des eingesetzten Kapitals, und vergangene Wertentwicklungen sind keine Garantie für künftige Ergebnisse. Surava Capital ist noch nicht im Schweizer Beraterregister nach FIDLEG eingetragen und bietet derzeit keine persönliche Anlageberatung und keine Vermögensverwaltung an.",
 "en": "Surava Capital is an independent financial education and market-commentary venture. Nothing on this website constitutes personalized investment, tax, or legal advice, or an offer to provide regulated financial services. Investing involves risk, including the possible loss of principal, and past performance does not guarantee future results. Surava Capital is not yet entered in the Swiss adviser register under FIDLEG and does not currently provide personal investment advice or portfolio management."
 },
+"01d91b7e": {
+"de": "Ein Verkaufsgespräch sagt dir, was du tun sollst, und zwar schnell.",
+"en": "A pitch tells you what to do, and fast."
+},
 "01e9b75b": {
 "de": "<span>Zum Fazit</span><span class=\"fa-cta-arrow\" aria-hidden=\"true\">&rarr;</span>",
 "en": "<span>Read the conclusion</span><span class=\"fa-cta-arrow\" aria-hidden=\"true\">&rarr;</span>"
@@ -50,6 +54,10 @@
 "03fe016a": {
 "de": "Fr, 6. Nov.",
 "en": "Fri, 6 Nov"
+},
+"041bbc4f": {
+"de": "Gibt es Zeitdruck?",
+"en": "Is there time pressure?"
 },
 "04617829": {
 "de": "Nimm zwei Personen. Beide legen bis 65 jeden Monat CHF 200 an, und beide erzielen dieselbe angenommene Durchschnittsrendite von 6% pro Jahr. Der einzige Unterschied: Eine beginnt mit 18, die andere mit 25.",
@@ -138,6 +146,10 @@
 "0cdbf2ab": {
 "de": "<a href=\"/\" class=\"btn btn-primary\">Zur Startseite</a> <a href=\"/contact/\" class=\"btn btn-secondary\">Kontakt aufnehmen</a>",
 "en": "<a href=\"/\" class=\"btn btn-primary\">Back to home</a> <a href=\"/contact/\" class=\"btn btn-secondary\">Contact us</a>"
+},
+"0d6f7abe": {
+"de": "Sie verkaufen ein Gefühl",
+"en": "They sell a feeling"
 },
 "0d8c6e94": {
 "de": "Kein besonderer Abzug auf Einzahlungen. Erträge und Kapital können je nach Kanton und Anlageart der Vermögens- und Einkommenssteuer unterliegen.",
@@ -275,6 +287,10 @@
 "de": "Eine sinnvolle Reihenfolge",
 "en": "A practical order of operations"
 },
+"1bb4583c": {
+"de": "Werden die Risiken gezeigt?",
+"en": "Does it show the risks?"
+},
 "1bd9d450": {
 "de": "Tool öffnen →",
 "en": "Open tool →"
@@ -302,6 +318,10 @@
 "1deed406": {
 "de": "Kerzen in Zürcher Zeit, bei 15m und 1H inklusive vor- und nachbörslichem Handel. Wechsle den Zeitrahmen über dem Chart und zieh nach links für die Historie: 15-Minuten-Kerzen reichen 60 Tage zurück, Stundenkerzen ein Jahr, Tages- und Wochenkerzen fünf Jahre. Kurse: Yahoo Finance, gespeichert am 22. Oktober 2026, der Chart endet also dort. Unsere CFD-Kurse können leicht vom Börsenkurs abweichen. Unterstützungs- und Widerstandslinien sind die Niveaus aus unserer früheren Chartanalyse, gezeichnet vor diesen Trades. Chart: <a href=\"https://www.tradingview.com/lightweight-charts/\" target=\"_blank\" rel=\"noopener\">TradingView Lightweight Charts</a>.",
 "en": "Candles in Zurich time, including pre- and after-market trading for 15m and 1H. Switch the timeframe above the chart and drag left for the history: 15-minute candles go back 60 days, hourly one year, daily and weekly five years. Prices: Yahoo Finance, saved on 22 October 2026, so the chart ends there. Our CFD prices can differ slightly from the exchange price. Support and resistance lines are the levels from our earlier chart analysis, drawn before these trades. Chart: <a href=\"https://www.tradingview.com/lightweight-charts/\" target=\"_blank\" rel=\"noopener\">TradingView Lightweight Charts</a>."
+},
+"1e31d5ff": {
+"de": "Eine Million Views fühlen sich an, als hätte eine Million Menschen es geprüft. Hat sie nicht. Beliebtheit misst Unterhaltung, nicht Richtigkeit.",
+"en": "A million views feel like a million people checked it. They did not. Popularity measures entertainment, not accuracy."
 },
 "1e6e1f9e": {
 "de": "Diagramm des Schweizer Drei-Säulen-Systems: 1. Säule AHV/IV, 2. Säule berufliche Vorsorge BVG, 3. Säule private Vorsorge 3a/3b, zusammen das gesamte Einkommen im Ruhestand",
@@ -351,6 +371,10 @@
 "de": "Gewohnheiten, die ihre Wirkung verringern",
 "en": "Habits that reduce their impact"
 },
+"21aa125c": {
+"de": "Views wirken wie ein Beweis",
+"en": "Views look like proof"
+},
 "21b49b43": {
 "de": "Über lange Zeiträume ist ein breit diversifiziertes Aktienportfolio historisch schneller gewachsen als die Inflation und als Sparkonten. Dieses Wachstum verläuft nicht gleichmässig: Es gibt Verlustjahre, manchmal grosse. Beim Anlegen tauschst du kurzfristige Sicherheit gegen langfristiges Wachstum, und dieser Tausch ergibt nur Sinn mit Geld, das du viele Jahre nicht anrühren musst.",
 "en": "Over long periods, a broadly diversified stock portfolio has historically grown faster than both inflation and savings accounts. That growth is not smooth: there are years with losses, sometimes large ones. Investing trades short-term certainty for long-term growth, and that trade only makes sense with money you can leave untouched for many years."
@@ -366,6 +390,10 @@
 "224ca745": {
 "de": "Er spiegelt den Stand vom 30. Oktober 2026 und kann von den Ereignissen überholt werden. Datenquellen: Mitteilungen von Moderna und Merck, ESMO, CNBC, Benzinga, EMJ, StockAnalysis, Yahoo Finance und Nasdaq.",
 "en": "It reflects conditions as of 30 October 2026 and may be overtaken by events. Data cited from Moderna and Merck company releases, ESMO, CNBC, Benzinga, EMJ, StockAnalysis, Yahoo Finance and Nasdaq."
+},
+"235534d7": {
+"de": "Links, Rabattcodes, Kurse, „Partner“.",
+"en": "Links, discount codes, courses, \"partners\"."
 },
 "23ced9d3": {
 "de": "Niemand wirbt damit, befangen zu sein. Zu jedem dieser Modelle kann jemand gehören, der wirklich das Beste für seine Kundschaft will. Doch Anreize prägen das Verhalten mit der Zeit auf eine Weise, die gute Absichten nicht ganz ausgleichen. Das ist in vielen Bereichen gut belegt, nicht nur in der Finanzwelt. Ein Provisionsmodell belohnt still bestimmte Empfehlungen stärker als andere, selbst wenn niemand etwas Unehrliches im Sinn hat.",
@@ -475,6 +503,10 @@
 "de": "Er spiegelt den Stand vom 21. Oktober 2026 und kann von den Ereignissen überholt werden. Datenquellen: Mitteilungen von Moderna und Merck, ESMO, S&amp;P Global (über StockAnalysis), CNBC und SEC-Berichte. Die Chancen zur Hazard Ratio sind unsere eigene Schätzung.",
 "en": "It reflects conditions as of 21 October 2026 and may be overtaken by events. Data cited from Moderna and Merck company releases, ESMO, S&amp;P Global (via StockAnalysis), CNBC and SEC filings. Hazard ratio odds are our own estimate."
 },
+"2e458053": {
+"de": "Warum es funktioniert",
+"en": "Why it works"
+},
 "2e4b776d": {
 "de": "Warum Finfluencer so überzeugend klingen",
 "en": "Why finfluencers sound so convincing"
@@ -482,10 +514,6 @@
 "2ea109ca": {
 "de": "Rechtliche Hinweise · Surava Capital",
 "en": "Disclosures — Surava Capital"
-},
-"2ec22b2b": {
-"de": "<strong>3. Der Algorithmus wählt die Geschichte</strong>„Verteil dein Geld breit und warte dreissig Jahre“ ist solide, und niemand teilt es. „Wie ich aus 1'000 Franken 50'000 gemacht habe“ verbreitet sich rasant. Plattformen belohnen, was geschaut wird, also werden selbst gut gemeinte Creator in Richtung der aufregenden Version gedrängt. Es sind nicht nur ein paar schwarze Schafe. Das System selbst filtert nach Drama.",
-"en": "<strong>3. The algorithm picks the story</strong>\"Spread your money widely and wait thirty years\" is solid, and nobody shares it. \"How I turned 1,000 francs into 50,000\" spreads fast. Platforms reward what gets watched, so even well-meaning creators get pushed towards the exciting version. It is not only a few bad actors. The system itself filters for drama."
 },
 "2f5ea6a3": {
 "de": "Vermögenssteuer und Verrechnungssteuer, erklärt · Surava Capital",
@@ -511,13 +539,9 @@
 "de": "Deshalb ist «Fee-only» eine ganz andere Aussage als «wir handeln in deinem Interesse». Das Erste beschreibt eine überprüfbare Bezahlung. Das Zweite kann jeder sagen, egal wie er wirklich bezahlt wird.",
 "en": "This is why \"fee-only\" is a meaningfully different claim than \"we act in your interest.\" The first describes a verifiable payment structure. The second is something anyone can say regardless of how they're actually paid."
 },
-"3057216d": {
-"de": "<strong>4. Es fühlt sich an wie ein Freund, nicht wie ein Verkäufer</strong>Bei einem Bankberater im Anzug bist du vorsichtig. Bei jemandem in deinem Alter, der in seinem Zimmer filmt und redet wie du, nicht. Diese Nähe schafft schnell Vertrauen, und Vertrauen ist genau das, was ein Verkaufsgespräch braucht.",
-"en": "<strong>4. It feels like a friend, not a salesperson</strong>A bank advisor in a suit makes you careful. Someone your age, filming in their bedroom and talking like you, does not. That closeness builds trust quickly, and trust is exactly what a sales pitch needs."
-},
-"30c516e9": {
-"de": "Nicht alles ist schlecht",
-"en": "Not all of it is bad"
+"3004d9ce": {
+"de": "„Warte dreissig Jahre“ geht nicht viral. „Wie ich aus 1'000 Franken 50'000 gemacht habe“ schon. Plattformen drängen selbst gut gemeinte Creator in Richtung Drama.",
+"en": "\"Wait thirty years\" does not go viral. \"How I turned 1,000 into 50,000\" does. Platforms push even well-meaning creators towards drama."
 },
 "30d2b6ac": {
 "de": "Ein Geldkurs für Kinder und Jugendliche",
@@ -567,6 +591,10 @@
 "de": "Ähnlich gesperrt wie die Säule 3a, Bezug bei Pensionierung oder unter ähnlichen Ausnahmen.",
 "en": "Locked similarly to Pillar 3a, released at retirement or under similar exceptions."
 },
+"348d306e": {
+"de": "Finfluencer klingen überzeugend wegen ihrer Sicherheit, ihres sichtbaren Erfolgs, ihrer Nähe und des Algorithmus, nicht weil sie recht haben. Bevor du auf einen Finanzinhalt reagierst, frag dich, wie der Creator Geld verdient und ob er erklärt oder verkauft. Das gilt auch für uns: Surava Capital ist eine Content-Marke, also prüf uns genauso.",
+"en": "Finfluencers sound convincing because of certainty, visible success, closeness and the algorithm, not because they are right. Before acting on any finance content, ask how the creator earns money and whether they are explaining or selling. That goes for us too: Surava Capital is a content brand, so check us the same way."
+},
 "3564445f": {
 "de": "Die Aufgabe der Diversifikation ist es, das Risiko zu entfernen, das dir nichts einbringt, nicht deine Rendite zu verwässern. Ein breiter Indexfonds erledigt das automatisch, ein wichtiger Grund, warum er die Standardlösung ist, die wir in unserem Indexfonds-Guide behandeln.",
 "en": "Diversification's job is to remove the risk that isn't paying you anything, not to water down your returns. A broad index fund does this automatically, which is a large part of why it's the default recommendation covered in our index fund guide."
@@ -595,10 +623,6 @@
 "de": "Unabhängige Finanzbildung und Marktkommentare, gebaut auf Ehrlichkeit und Transparenz.",
 "en": "Independent financial education and market commentary, built on honesty and transparency."
 },
-"37033c51": {
-"de": "Sechs Gründe, warum es so überzeugend klingt",
-"en": "Six reasons it sounds so convincing"
-},
 "37629aa1": {
 "de": "Die Datenschutzerklärung von Surava Capital.",
 "en": "Surava Capital's privacy policy."
@@ -615,10 +639,6 @@
 "de": "Innerhalb von 72 Stunden nach den gemeinsamen Angriffen der USA und Israels auf Iran kam der Tankerverkehr durch die Strasse von Hormus praktisch zum Erliegen, und Brent-Rohöl erreichte kurzzeitig 120 Dollar. Wir schauen uns an, was die Bewegung antreibt und wie viel davon Fundamentaldaten und wie viel Narrativ ist.",
 "en": "Within 72 hours of joint US\\u2013Israeli strikes on Iran, tanker traffic through the Strait of Hormuz effectively halted and Brent crude briefly touched $120. We look at what's driving the move, and how much of it is fundamentals versus narrative."
 },
-"38c51892": {
-"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 29. Nov. 2026 &middot; Guide &middot; 6 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) entworfen",
-"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 29 Nov 2026 &middot; Guide &middot; 6 min read &middot; Drafted with AI assistance (Claude)"
-},
 "39325db3": {
 "de": "Unsere Artikel zu Zentralbanken, Wirtschaft und Ereignissen, die die Märkte bewegen. Die neusten zuerst.",
 "en": "Our articles on central banks, the economy and the world events moving markets. Newest first."
@@ -634,10 +654,6 @@
 "3a847be0": {
 "de": "<strong>Viele Fonds, die dieselben Aktien halten.</strong> Fünf verschiedene Fonds können auf dem Papier diversifiziert aussehen, obwohl sie alle von denselben wenigen Grossunternehmen dominiert werden.",
 "en": "<strong>Owning many funds that hold the same stocks.</strong> Five different funds can look diversified on paper while all being dominated by the same handful of large companies underneath."
-},
-"3ad83578": {
-"de": "Erklärt es oder drängt es? Gute Inhalte helfen dir zu verstehen, wie etwas funktioniert. Ein Verkaufsgespräch sagt dir, was du tun sollst, und zwar schnell.",
-"en": "Is it explaining or pushing? Good content helps you understand how something works. A pitch tells you what to do, and fast."
 },
 "3b95ce81": {
 "de": "Warum das Weglassen der Raterei der Punkt ist und keine Schwäche",
@@ -691,10 +707,6 @@
 "de": "Fünf Denkfehler, die du beim Namen kennen solltest",
 "en": "Five biases worth knowing by name"
 },
-"4170100d": {
-"de": "Folge dem Geld",
-"en": "Follow the money"
-},
 "41dd41d9": {
 "de": "Zwei Schweizer Studenten bauen öffentlich ein ehrliches, bildungsorientiertes Anlageprojekt auf. Erfahre mehr über Mission, Roadmap und Gründer von Surava Capital.",
 "en": "Two Swiss students building an honest, education-first investment venture in the open. Learn about Surava Capital's mission, values, roadmap, and founders."
@@ -711,10 +723,6 @@
 "de": "Keine Lücken in deiner AHV",
 "en": "Don't create gaps in your AHV"
 },
-"43d8ff5a": {
-"de": "Ich bin immer wieder überrascht, wie wenig die meisten Menschen über die Finanzwelt wissen. Nicht weil sie nicht klug wären, sondern weil es ihnen nie jemand erklärt hat. In der Schule kommt das Thema kaum vor, und in vielen Familien wird beim Abendessen nicht über Geld gesprochen. Für viele junge Menschen kommt die erste echte Lektion übers Investieren deshalb nicht von einer Lehrerin oder einer Bank. Sie kommt von einem Video in ihrem Feed.",
-"en": "I am regularly surprised by how little most people know about the financial world. Not because they are not smart, but because nobody ever explained it to them. School mostly skips it, and in many families money is not a dinner-table topic. So for a lot of young people, the first real lesson about investing does not come from a teacher or a bank. It comes from a video in their feed."
-},
 "444419c1": {
 "de": "Möchtest du sehen, wie wir denken?",
 "en": "Want to see how we think?"
@@ -727,10 +735,6 @@
 "de": "In der Schweiz kannst du über mehrere Kontoarten sparen und anlegen, jede mit eigenen Regeln. Für jeden Teil deiner Ersparnisse die richtige zu wählen, ist wichtiger, als die meisten denken.",
 "en": "Switzerland gives you several account types to save and invest through, each with different rules. Choosing the right one for each part of your savings matters more than most people realize."
 },
-"46f8fad3": {
-"de": "<strong>Quellen:</strong> BaFin, Verbraucherumfrage zu Finfluencern (Mai 2024, veröffentlicht im Herbst 2024); ESMA, Factsheet „Finfluencers: tips for responsible promotion“ (Januar 2026).",
-"en": "<strong>Sources:</strong> BaFin, consumer survey on finfluencers (May 2024, published autumn 2024); ESMA, \"Finfluencers: tips for responsible promotion\" factsheet (January 2026)."
-},
 "47d76530": {
 "de": "1. Säule: die AHV, das Sicherheitsnetz für alle",
 "en": "Pillar 1: AHV, the safety net for everyone"
@@ -738,6 +742,10 @@
 "4812fe6d": {
 "de": "Der Impfstoff wirkt, aber wie gut? Unser verständlicher Blick vor den Daten und unser Fazit danach.",
 "en": "The vaccine works, but how well? Our plain-language look before the data, and our conclusion after it."
+},
+"48625bb8": {
+"de": "Ihr Erfolg beweist das Falsche",
+"en": "Their success proves the wrong thing"
 },
 "48a63cac": {
 "de": "Zuerst stieg die Aktie. Sie schloss am Tag der Zahlen rund 5% höher und erreichte am 9. November ein 52-Wochen-Hoch von 280.80 Dollar. Dann kam am 12. November der Analyst Day, an dem Moderna Investoren seine Pläne vorstellte. Das Unternehmen will mehr in seine Krebs-Pipeline investieren: Die Barkosten sinken dieses Jahr, steigen ab 2027 aber wieder auf rund 4 Milliarden Dollar pro Jahr, und ein Umsatzziel für 2027 gab es nicht. Die Aktie fiel an diesem Tag um 7%, zusammen mit dem Grossteil der Biotech-Branche: 74 von 79 vergleichbaren Unternehmen schlossen tiefer. Am 17. November notierte sie bei rund 209 Dollar, etwa 25% unter dem Hoch.",
@@ -775,10 +783,6 @@
 "de": "Moderna Q3 2026: Ergebnisse und Marktreaktion — Surava Capital",
 "en": "Moderna Q3 2026: Results and Market Reaction — Surava Capital"
 },
-"4c11d11d": {
-"de": "Fairness gilt in beide Richtungen. Auch Surava Capital ist eine Content-Marke. Auch wir wollen deine Aufmerksamkeit, und eines Tages wollen auch wir einen Kurs verkaufen. Vertrau uns also nicht einfach, weil wir diesen Artikel geschrieben haben. Prüf uns mit denselben Fragen wie alle anderen.",
-"en": "Fairness cuts both ways. Surava Capital is a content brand too. We also want your attention, and one day we also plan to sell a course. So do not trust us just because we wrote this article. Use the same checks on us as on anyone else."
-},
 "4c46582f": {
 "de": "Versteh dein Geld, bevor du es anlegst.",
 "en": "Understand your money before you invest it."
@@ -803,9 +807,9 @@
 "de": "Warum drei Systeme statt einem",
 "en": "Why three systems instead of one"
 },
-"4e8192ee": {
-"de": "Ein Wort zu uns",
-"en": "A word about us"
+"4ec181aa": {
+"de": "Nur Chancen heisst, dass etwas fehlt.",
+"en": "Only upside means something is missing."
 },
 "4f576584": {
 "de": "ein Verlust",
@@ -907,6 +911,10 @@
 "de": "Diagramm: Jahresausgaben von CHF 40'000 mal 25 ergeben ein Ziel von CHF 1'000'000 für den Ruhestand",
 "en": "Diagram showing annual spending of CHF 40,000 multiplied by 25 equals a retirement target of CHF 1,000,000"
 },
+"58540bd6": {
+"de": "Viele junge Menschen haben Angst, den Anschluss zu verpassen. Eine Abkürzung zur Freiheit trifft stärker als ein langsam steigender Indexchart.",
+"en": "Many young people fear falling behind. A shortcut to freedom hits harder than a slow index chart."
+},
 "5864df5e": {
 "de": "Moderna liegt dieses Jahr dank einer Krebsimpfstoff-Studie rund 640% im Plus. Am Samstag, 24. Oktober, entscheidet eine Zahl, ob die Daten dem Kurs gerecht werden. Ein verständlicher Blick auf die Hazard Ratio, die Chancen und das, was bereits eingepreist ist.",
 "en": "Moderna is up about 640% this year on a cancer vaccine trial. On Saturday, 24 October, one number decides whether the data lives up to the price. A plain-language look at the hazard ratio, the odds, and what is already priced in."
@@ -930,6 +938,10 @@
 "59bb24ae": {
 "de": "Markt · Surava Capital",
 "en": "Markets — Surava Capital"
+},
+"5a01db6f": {
+"de": "Teil 2",
+"en": "Part 2"
 },
 "5a4a6869": {
 "de": "Bildungsinhalte",
@@ -991,6 +1003,10 @@
 "de": "Zürcher Oberland",
 "en": "Zurich Oberland"
 },
+"5f8e731c": {
+"de": "Das Auto und der Trip nach Dubai zeigen, dass sie gut in Content sind, nicht im Investieren. Und die vielen, die Geld verloren und aufgehört haben zu posten, siehst du nie.",
+"en": "The car and the trip to Dubai show they are good at content, not at investing. And you never see the many who lost money and stopped posting."
+},
 "5faa59d4": {
 "de": "Ergebnis",
 "en": "Result"
@@ -1002,6 +1018,14 @@
 "601748de": {
 "de": "Wo möchtest du anfangen?",
 "en": "Where do you want to start?"
+},
+"605c5035": {
+"de": "Frag dich",
+"en": "Ask yourself"
+},
+"60c6f27c": {
+"de": "Guide · 4 Min. Lesezeit",
+"en": "Guide · 4 min read"
 },
 "60eff084": {
 "de": "Diese Website kann Links zu Websites Dritter enthalten. Wir unterstützen diese nicht und sind nicht für Inhalte, Richtigkeit oder Praktiken von Websites Dritter verantwortlich.",
@@ -1051,10 +1075,6 @@
 "de": "Diese Bedingungen unterstehen dem Schweizer Recht unter Ausschluss seiner Kollisionsnormen. Ausschliesslicher Gerichtsstand ist Zürich, Schweiz, soweit gesetzlich zulässig.",
 "en": "These Terms are governed by the laws of Switzerland, without regard to its conflict-of-law principles. The exclusive place of jurisdiction is Zurich, Switzerland, to the extent permitted by law."
 },
-"65819ad5": {
-"de": "Wie du Information von einem Verkaufsgespräch unterscheidest",
-"en": "How to tell information from a sales pitch"
-},
 "660bf789": {
 "de": "Makro",
 "en": "Macro"
@@ -1079,6 +1099,10 @@
 "de": "© 2026 Surava Capital. Alle Rechte vorbehalten.",
 "en": "© 2026 Surava Capital. All rights reserved."
 },
+"68da87cb": {
+"de": "Der Algorithmus wählt die Geschichte",
+"en": "The algorithm picks the story"
+},
 "68f4145f": {
 "de": "Nachricht",
 "en": "Message"
@@ -1102,6 +1126,10 @@
 "6a05fc72": {
 "de": "S&amp;P 500 Total Return Index, 2005&ndash;2024. Wer nur die 10 besten Tage verpasste, kam auf weniger als die Hälfte des Endwerts. Quelle: Analyse von J.P. Morgan Asset Management (Daten von Morningstar).",
 "en": "S&P 500 Total Return Index, 2005&ndash;2024. Missing just the 10 best days cut the final value by more than half. Source: J.P. Morgan Asset Management analysis (Morningstar data)."
+},
+"6a426a0e": {
+"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 29. Nov. 2026 &middot; Guide &middot; 4 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) entworfen",
+"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 29 Nov 2026 &middot; Guide &middot; 4 min read &middot; Drafted with AI assistance (Claude)"
 },
 "6a720856": {
 "de": "Alle",
@@ -1235,10 +1263,6 @@
 "de": "Unternehmen im Fokus &middot; 3 Min. Lesezeit &middot; 21. Oktober 2026",
 "en": "Company Focus &middot; 3 min read &middot; 21 October 2026"
 },
-"71f9d648": {
-"de": "Kannst du die Aussagen überprüfen? Echte Zahlen haben eine Quelle. „Vertrau mir, ich habe 400% gemacht“ hat keine.",
-"en": "Can you check the claims? Real numbers come with a source. \"Trust me, I made 400%\" does not."
-},
 "72d96c62": {
 "de": "Guide · 6 Min. Lesezeit",
 "en": "Guide · 6 min read"
@@ -1266,6 +1290,10 @@
 "7479cb0c": {
 "de": "<span class=\"ms-tick\" aria-hidden=\"true\"></span><span class=\"ms-when\">Heute</span>",
 "en": "<span class=\"ms-tick\" aria-hidden=\"true\"></span><span class=\"ms-when\">Today</span>"
+},
+"74f4ff29": {
+"de": "Quellen: BaFin-Verbraucherumfrage zu Finfluencern (Mai 2024); ESMA-Factsheet für Finfluencer (Januar 2026).",
+"en": "Sources: BaFin consumer survey on finfluencers (May 2024); ESMA finfluencer factsheet (January 2026)."
 },
 "7526271b": {
 "de": "Zinseszins heisst, dass deine Erträge selbst wieder Erträge abwerfen. Legst du CHF 1'000 an und sie wachsen in einem Jahr um 6%, hast du CHF 1'060. Im nächsten Jahr werden die 6% auf CHF 1'060 berechnet, nicht auf die ursprünglichen CHF 1'000. Jedes Jahr wird die Basis etwas grösser, also auch das Wachstum.",
@@ -1326,10 +1354,6 @@
 "784b8fc9": {
 "de": "Studiendaten",
 "en": "Data readout"
-},
-"78bf5a74": {
-"de": "Werden die Risiken gezeigt? Wenn ein Video nur über die Chancen spricht, fehlt etwas.",
-"en": "Does it show the risks? If a video only talks about the upside, something is missing."
 },
 "78c87f9d": {
 "de": "Der Grossteil des zusätzlichen Umsatzes stammte aus Verkäufen von COVID-Impfstoffen ausserhalb der USA, geliefert im Rahmen langfristiger Lieferverträge mit Regierungen wie Grossbritannien, Kanada und Australien. Auch die Kosten sanken: Die Ausgaben für Forschung und Entwicklung fielen um 27% auf 583 Millionen Dollar, weil Studien in später Phase zu Infektionskrankheiten ausliefen. Das Management hob das Umsatzwachstumsziel für 2026 auf 15% bis 25% an, nach zuvor «bis zu 10%», und erwartet nun, das Jahr mit 8.1 bis 8.3 Milliarden Dollar an liquiden Mitteln abzuschliessen.",
@@ -1499,6 +1523,10 @@
 "de": "Eine praktische Erklärung von Indexanlagen, Kosten und warum günstige Indexfonds für die meisten Anleger die Standardlösung sind.",
 "en": "A practical explanation of index investing, costs, and why low-cost index funds are the default recommendation for most investors."
 },
+"86661c92": {
+"de": "So schützt du dich",
+"en": "How to protect yourself"
+},
 "86c0f927": {
 "de": "Im Fokus",
 "en": "In focus"
@@ -1506,10 +1534,6 @@
 "8729e0fb": {
 "de": "<strong>Jede Änderung ist datiert und öffentlich.</strong> Jede Bearbeitung dieses Journals siehst du mit Datum in unserer <a href=\"https://github.com/Surava-debug/Surava-Website/commits/main/js/trades.js\" target=\"_blank\" rel=\"noopener\">öffentlichen Versionsgeschichte</a>.",
 "en": "<strong>Every change is dated and public.</strong> You can see each edit to this journal, with its date, in our <a href=\"https://github.com/Surava-debug/Surava-Website/commits/main/js/trades.js\" target=\"_blank\" rel=\"noopener\">public version history</a>."
-},
-"8757d456": {
-"de": "Ich will hier fair sein. Vieles an Finanzinhalten im Netz ist gut. Manche Creator erklären Konzepte verständlicher als jedes Lehrbuch und haben Menschen fürs Investieren begeistert, die sonst nie angefangen hätten.",
-"en": "I want to be fair here. A lot of finance content online is good. Some creators explain concepts more clearly than any textbook, and they have got people interested in investing who would otherwise never have started."
 },
 "87807a0b": {
 "de": "Haltedauer",
@@ -1538,6 +1562,10 @@
 "8a865bf6": {
 "de": "Was die Diversifikation obendrauf bringt",
 "en": "What diversification adds on top"
+},
+"8ab16d91": {
+"de": "Finfluencer verdienen mit Werbung, gesponserten Posts, Kursen und Affiliate-Links: Codes, die ihnen eine Provision zahlen, wenn du dich anmeldest oder etwas kaufst. Das ist an sich nicht falsch, aber in derselben BaFin-Umfrage wussten 37% nicht, dass Finfluencer in der Regel bezahlt werden. Und die EU-Aufsicht ESMA stellt klar: Ein Satz wie „Das ist keine Anlageberatung“ ändert nichts, wenn ein Video dir genau sagt, was du kaufen sollst.",
+"en": "Finfluencers earn through ads, sponsored posts, courses and affiliate links: codes that pay them a commission when you sign up or buy. That is not wrong in itself, but in the same BaFin survey 37% did not know finfluencers are usually paid. And the EU regulator ESMA is clear that a line like \"this is not investment advice\" changes nothing when a video tells you exactly what to buy."
 },
 "8ae042e9": {
 "de": "Links zu Dritten",
@@ -1574,10 +1602,6 @@
 "8dbc77d0": {
 "de": "Anchoring",
 "en": "Anchoring"
-},
-"8e002b7a": {
-"de": "Das ist kein Randphänomen. In einer Umfrage der BaFin, der deutschen Finanzaufsicht, unter 1'000 Personen zwischen 18 und 45 Jahren vom Mai 2024 gaben rund 60% an, Finfluencer als Alternative zur professionellen Beratung zu sehen. Finfluencer sind Menschen, die auf Social Media Finanzinhalte mit einer grossen Anhängerschaft teilen.",
-"en": "This is not a fringe phenomenon. In a May 2024 survey of 1,000 people aged 18 to 45 by BaFin, Germany's financial regulator, around 60% said they see finfluencers, people who share finance content with a large following on social media, as an alternative to professional advice."
 },
 "8e030e6e": {
 "de": "Phase-3-Daten zum Melanom-Impfstoff, ESMO",
@@ -1638,10 +1662,6 @@
 "91d1d865": {
 "de": "Gesperrt bis zur Pensionierung, mit wenigen Ausnahmen (Kauf von selbstgenutztem Wohneigentum, Auswanderung, Start in die Selbstständigkeit).",
 "en": "Locked until retirement, with narrow exceptions (buying a primary home, emigrating, starting self-employment)."
-},
-"92d499d4": {
-"de": "<strong>6. Sie verkaufen ein Gefühl, keine Information</strong>Viele junge Menschen haben Angst, den Anschluss zu verpassen. Ein Finfluencer bietet eine Abkürzung: Freiheit, Frühpension, kein Nine-to-five mehr. Das trifft viel stärker als ein Chart eines Index, der über Jahrzehnte langsam steigt.",
-"en": "<strong>6. They sell a feeling, not information</strong>Many young people worry that they are falling behind. A finfluencer offers a shortcut: freedom, early retirement, no more nine to five. That hits much harder than a chart of an index rising slowly over decades."
 },
 "92f3a029": {
 "de": "Ein Rahmen, um deinen Bedarf für den Ruhestand anhand deiner Ausgaben zu schätzen, nicht mit willkürlichen Faustregeln.",
@@ -1707,6 +1727,10 @@
 "de": "Nutzungsbedingungen",
 "en": "Terms of Use"
 },
+"9782242b": {
+"de": "Wenn sich eine Welt fremd anfühlt, kannst du nicht überprüfen, was man dir erzählt. Und die Leute, die es dir erzählen, scheinen alles zu wissen und damit eine erfolgreiche Karriere aufgebaut zu haben. In einer Umfrage der BaFin, der deutschen Finanzaufsicht, von 2024 gaben rund 60% der 18- bis 45-Jährigen an, Finfluencer als Alternative zur professionellen Beratung zu sehen.",
+"en": "When a world feels unknown, you cannot check what you are told. And the people telling you seem to know it all, and seem to have built a successful career out of it. In a 2024 survey by BaFin, Germany's financial regulator, around 60% of 18 to 45 year olds said they see finfluencers as an alternative to professional advice."
+},
 "97ab7f36": {
 "de": "Mitgründer &amp; Chart-Trader",
 "en": "Co-founder &amp; Chart Trader"
@@ -1763,10 +1787,6 @@
 "de": "Die 1. Säule verhindert, dass du ins Bodenlose fällst. Die 2. Säule leistet über deinen Arbeitgeber den Grossteil des Einkommensersatzes. Die 3. Säule ist die einzige, die du ganz selbst steuerst, und dort entscheidet sich die Höhe deines späteren Einkommens wirklich.",
 "en": "Pillar 1 keeps you from falling through the floor. Pillar 2 does most of the actual replacement work through your employer. Pillar 3 is the only pillar you fully control, and it is where the size of your eventual retirement income is really decided."
 },
-"9d2292a7": {
-"de": "Die Aufsichtsbehörden haben das bemerkt. Im Januar 2026 hat die ESMA, die EU-Wertpapiermarktaufsicht, einen Leitfaden für Finfluencer veröffentlicht. Die Botschaft: Wer Leuten sagt, was sie kaufen oder meiden sollen, kann eine bewilligungspflichtige Anlageberatung erbringen, und bezahlte Partnerschaften müssen offengelegt werden. Ein Satz wie „Das ist keine Anlageberatung“ ändert daran nichts, so die ESMA. Wenn du diesen Hinweis also unter einem Video siehst, das dir genau sagt, was du kaufen sollst, schützt er niemanden, am wenigsten dich.",
-"en": "Regulators have noticed. In January 2026, ESMA, the EU's securities markets regulator, published guidance for finfluencers. Its message: telling people what to buy or avoid can count as investment advice that needs a licence, and paid partnerships have to be declared. A line like \"this is not investment advice\" does not change that, ESMA says. So when you see that disclaimer under a video that tells you exactly what to buy, it protects no one, least of all you."
-},
 "9d4fad84": {
 "de": "<span class=\"sw-paid\"></span><span class=\"key\">Deine Einzahlungen (Startbetrag plus alle Monatsraten)</span><span class=\"val small\" id=\"calcPaid\">&mdash;</span>",
 "en": "<span class=\"sw-paid\"></span><span class=\"key\">What you paid in (initial investment plus all monthly savings)</span><span class=\"val small\" id=\"calcPaid\">&mdash;</span>"
@@ -1786,10 +1806,6 @@
 "9ef08d96": {
 "de": "Warum früh anfangen wichtiger ist als gross anfangen",
 "en": "Why starting early matters more than starting big"
-},
-"9ff828a5": {
-"de": "Und viele wissen es nicht. In derselben BaFin-Umfrage wussten 37% nicht, dass Finfluencer für ihre Empfehlungen in der Regel bezahlt werden.",
-"en": "And many people do not. In the same BaFin survey, 37% did not know that finfluencers are usually paid for their recommendations."
 },
 "a03f9046": {
 "de": "Modernas Quartal war wirklich gut: ein überraschender Gewinn, eine höhere Umsatzprognose und tiefere Ausgaben. Doch die Aktie wird nicht auf Quartalszahlen bewertet. Anleger wetten auf den Krebsimpfstoff, und der Analyst Day zeigte, dass diese Wette ab 2027 teurer wird. Der Rückgang sieht nach einer Neubewertung dieser Kosten aus, nicht nach Leerverkäufern im Squeeze.",
@@ -1822,6 +1838,10 @@
 "a195956e": {
 "de": "<a href=\"/insights/\">Einblick</a> / Unternehmen im Fokus",
 "en": "<a href=\"/insights/\">Insights</a> / Company in focus"
+},
+"a1e372db": {
+"de": "Es fühlt sich an wie ein Freund",
+"en": "It feels like a friend"
 },
 "a2942828": {
 "de": "Studiert Wirtschaftsingenieurwesen an der ZHAW, als Nächstes folgen ein Master in Quantitative Finance an der UZH und der CFA.",
@@ -1907,10 +1927,6 @@
 "de": "Wer versteht, wie Anlegen funktioniert, trifft bessere Entscheidungen, mit oder ohne Berater. Kostenlos lesbar, ohne Fachjargon.",
 "en": "Knowing how investing works helps you make better decisions, with or without an advisor. Free to read, no jargon."
 },
-"a942b03b": {
-"de": "Hinter all dem steckt das Geschäftsmodell. Finfluencer verdienen Geld mit Werbung, gesponserten Posts, bezahlten Kursen und Affiliate-Links: speziellen Links oder Codes, die dem Creator eine Provision zahlen, wenn du darüber ein Konto eröffnest oder ein Produkt kaufst. Nichts davon ist an sich falsch. Das Problem beginnt, wenn du nicht weisst, dass es passiert.",
-"en": "Behind all of this sits the business model. Finfluencers earn money through advertising, sponsored posts, paid courses and affiliate links: special links or codes that pay the creator a commission when you open an account or buy a product through them. None of that is wrong in itself. The problem starts when you do not know it is happening."
-},
 "a9998268": {
 "de": "Drei junge Menschen im Gespräch auf Bänken im Freien, eine Person arbeitet am Laptop",
 "en": "Three young people talking on benches outside, one working on a laptop"
@@ -1966,10 +1982,6 @@
 "ac3f1b84": {
 "de": "Moderna Q3 2026: Ergebnisse und Marktreaktion",
 "en": "Moderna Q3 2026: Results and Market Reaction"
-},
-"aca562d1": {
-"de": "<strong>2. Ihr Erfolg beweist das Falsche</strong>Das Auto, die Wohnung und der Trip nach Dubai wirken wie der Beweis, dass die Strategie funktioniert. Meistens beweisen sie nur, dass die Person gut darin ist, Content zu produzieren. Der Lebensstil wird oft mit Views, Kursen und Empfehlungslinks finanziert, nicht mit Anlagerenditen. Und du siehst immer nur die, die es geschafft haben. Die vielen, die Geld verloren und still aufgehört haben zu posten, bleiben unsichtbar. Das nennt man Survivorship Bias: etwas nur anhand derer zu beurteilen, die übrig geblieben sind.",
-"en": "<strong>2. Their success proves the wrong thing</strong>The car, the apartment and the trip to Dubai feel like proof that the strategy works. Mostly they prove that the person is good at making content. The lifestyle is often paid for by views, courses and referral links rather than by investment returns. And you only ever see the ones who made it. The many who lost money and quietly stopped posting are invisible. This is called survivorship bias: judging something only by the ones who survived."
 },
 "acec4d25": {
 "de": "Mit Zuversicht planen, in jeder Lebensphase",
@@ -2039,6 +2051,10 @@
 "de": "Schon mit uns in Kontakt?",
 "en": "Already in touch with us?"
 },
+"b2c619f8": {
+"de": "Worauf du achten solltest",
+"en": "What to watch for"
+},
 "b37456c4": {
 "de": "Kontakt",
 "en": "Contact"
@@ -2062,10 +2078,6 @@
 "b448be53": {
 "de": "Eine Aktie, die sich mit einer einzigen Schlagzeile zweistellig bewegen kann.",
 "en": "A stock that can move double digits on one headline."
-},
-"b44e8776": {
-"de": "<strong>1. Sicherheit klingt nach Kompetenz</strong>Ehrliche Analysen sind voller „kommt darauf an“, Bandbreiten und Wahrscheinlichkeiten. Ein Finfluencer sagt: „Diese Aktie wird sich verdoppeln.“ Für Einsteiger klingt die selbstsichere Stimme nach dem Experten. In Wirklichkeit ist es oft umgekehrt: Je sicherer jemand klingt, wohin sich ein Markt bewegt, desto vorsichtiger solltest du sein.",
-"en": "<strong>1. Certainty sounds like competence</strong>Honest analysis is full of \"it depends\", ranges and probabilities. A finfluencer says \"this stock will double\". To a beginner, the confident voice sounds like the expert. In reality it is often the other way round: the more certain someone sounds about where a market is going, the more careful you should be."
 },
 "b4510362": {
 "de": "Einblick",
@@ -2094,6 +2106,10 @@
 "b65395ff": {
 "de": "Das Leck zog den Ausverkauf um zwei Handelstage vor. Die Zonen sind unsere Lesart des Charts, keine Prognose. Quellen: Yahoo Finance, Nasdaq.",
 "en": "The leak pulled the selloff forward by two trading days. Zones are our reading of the chart, not a forecast. Sources: Yahoo Finance, Nasdaq."
+},
+"b68c19fa": {
+"de": "Wie verdient diese Person Geld?",
+"en": "How does this person make money?"
 },
 "b6971edf": {
 "de": "Guide · 5 Min. Lesezeit",
@@ -2135,10 +2151,6 @@
 "de": "Unternehmen im Fokus &middot; 3 Min. Lesezeit &middot; 17. November 2026",
 "en": "Company Focus &middot; 3 min read &middot; 17 November 2026"
 },
-"b9e682a3": {
-"de": "Wie verdient diese Person Geld? Achte auf Links, Rabattcodes, Kurse und „Partner“.",
-"en": "How does this person make money? Look for links, discount codes, courses and \"partners\"."
-},
 "ba894b44": {
 "de": "Was ein Indexfonds wirklich ist",
 "en": "What an index fund actually is"
@@ -2158,10 +2170,6 @@
 "bbeffe73": {
 "de": "So funktioniert dieses Journal",
 "en": "How this journal works"
-},
-"bc20bdcb": {
-"de": "<strong>5. Views wirken wie ein Beweis</strong>Eine Million Views und tausende Kommentare fühlen sich an, als hätte eine Million Menschen den Inhalt geprüft. Hat sie nicht. Beliebtheit misst, wie unterhaltsam etwas ist, nicht ob es stimmt.",
-"en": "<strong>5. Views look like proof</strong>A million views and thousands of comments make it feel as if the content has been checked by a million people. It has not. Popularity measures how entertaining something is, not whether it is right."
 },
 "bcbff119": {
 "de": "Ein Indexfonds kauft einfach alle Unternehmen eines bestimmten Marktindex im Verhältnis zu ihrer Grösse und hält sie. Der Swiss Market Index (SMI) zum Beispiel bildet die 20 grössten börsenkotierten Schweizer Unternehmen ab. Ein Fonds auf den SMI versucht nicht zu erraten, welches der 20 am besten läuft. Er kauft alle 20, gewichtet nach Grösse, und belässt es dabei.",
@@ -2186,6 +2194,10 @@
 "be453497": {
 "de": "Eigener Wert",
 "en": "Your own value"
+},
+"bee6ed0e": {
+"de": "Kannst du die Aussagen überprüfen?",
+"en": "Can you check the claims?"
 },
 "bf2c64d3": {
 "de": "Aus der Funktionsweise dieser Steuern folgen direkt zwei Gewohnheiten. Erstens: Deklariere dein ganzes Portfolio und alle Erträge immer in der Steuererklärung, auch die Teile, die mühsam wirken, denn genau diese Deklaration löst deine Rückerstattung der Verrechnungssteuer aus. Zweitens: Die Vermögenssteuer ist ein echter, dauerhafter Kostenfaktor beim Halten von Anlagen in der Schweiz, kein Fehler und nichts, was man umgehen sollte. Es lohnt sich, sie in deine Gesamtrendite einzurechnen.",
@@ -2399,6 +2411,10 @@
 "de": "«Sell the News», &minus;15 bis 25%",
 "en": "\"Sell the news\", &minus;15 to 25%"
 },
+"d0c28d00": {
+"de": "Erklärt es oder drängt es?",
+"en": "Is it explaining or pushing?"
+},
 "d14cdbc1": {
 "de": "Schreib vor dem Kauf auf, warum du kaufst und was dich widerlegen würde.",
 "en": "Write down why you are buying before you buy, and what would prove you wrong."
@@ -2427,13 +2443,21 @@
 "de": "In der Praxis heisst das ein paar einfache Gewohnheiten:",
 "en": "In practice that means a few simple habits:"
 },
+"d30d052c": {
+"de": "Teil 1",
+"en": "Part 1"
+},
 "d31a8919": {
 "de": "Bist du in der Schweiz steuerpflichtig und deklarierst deine Anlageerträge und dein Vermögen korrekt in der Steuererklärung, kannst du die abgezogene Verrechnungssteuer zurückfordern. Lässt du die Deklaration weg, sind diese 35 Prozent einfach weg.",
 "en": "If you're a Swiss tax resident and correctly declare your investment income and assets on your tax return, you can reclaim the withholding tax that was deducted. Skip the declaration, and that 35 percent is simply gone."
 },
-"d370a1ef": {
-"de": "Wenn du neu bist, ist der beste erste Schritt nicht, den richtigen Finfluencer zu finden. Sondern genug Grundlagen zu lernen, um sie selbst beurteilen zu können.",
-"en": "If you are new, the best first step is not finding the right finfluencer. It is learning enough of the basics to judge them yourself."
+"d377af44": {
+"de": "Bei einem Banker im Anzug bist du vorsichtig. Bei jemandem in deinem Alter, der in seinem Zimmer filmt, nicht.",
+"en": "A banker in a suit makes you careful. Someone your age filming in their bedroom does not."
+},
+"d386da61": {
+"de": "Echte Zahlen haben eine Quelle.",
+"en": "Real numbers come with a source."
 },
 "d3c48d17": {
 "de": "Worum geht es?",
@@ -2483,10 +2507,6 @@
 "de": "Der Kurs setzt bereits ein spektakuläres Resultat voraus, ein bloss gutes kann also enttäuschen. Moderna wird mit fast dem 50-Fachen des Jahresumsatzes bewertet und schreibt weiterhin Verluste. Der Kurs beruht also auf Erwartungen, nicht auf heutigen Gewinnen. Erwartungen können sich über Nacht ändern, deshalb kann schon eine kleine Überraschung eine solche Aktie an einem Tag zweistellig bewegen, in beide Richtungen.",
 "en": "The price already assumes a spectacular result, so a merely good one can disappoint. Moderna is valued at almost 50 times what it sells in a year, and it still makes a loss. That means the price rests on expectations, not on profits the company earns today. Expectations can change overnight, so even a small surprise can move a stock like this by double digits in a single day, in either direction."
 },
-"d7184a0e": {
-"de": "Genauso viel ist aber schlicht nicht für Einsteiger geeignet. Und Finfluencer haben, wie alle Influencer, nicht immer das Wohl ihres Publikums im Blick. Oft sind die Ratschläge gewinnorientiert, und zwar zu ihrem Gewinn, nicht zu deinem.",
-"en": "But just as much of it is simply not suited to someone who is new. And finfluencers, like any influencers, do not always have the wellbeing of their audience in mind. Often the advice is driven by profit: theirs, not yours."
-},
 "d71cf4f9": {
 "de": "<strong>Informationen, die Sie uns direkt geben</strong>: etwa Ihren Namen, Ihre E-Mail-Adresse und Angaben, die Sie über unser Kontaktformular oder per E-Mail mitteilen.",
 "en": "<strong>Information you provide directly</strong>: such as your name, email address, and any details you share through our contact form or by email."
@@ -2494,10 +2514,6 @@
 "d753de6e": {
 "de": "Schick uns eine Nachricht, wir antworten innerhalb von 1–2 Arbeitstagen per E-Mail. Bitte beachte, dass wir keine persönliche Anlageberatung geben können.",
 "en": "Send us a message and we will reply by email within 1–2 working days. Please note that we cannot give personal investment advice."
-},
-"d7641992": {
-"de": "Genau dort beginnt das Problem. Wenn sich eine Welt fremd und verwirrend anfühlt, kannst du nicht überprüfen, was man dir erzählt. Und die Leute, die es dir erzählen, scheinen alles zu wissen und damit eine erfolgreiche Karriere aufgebaut zu haben.",
-"en": "That is where the problem starts. When a world feels unknown and confusing, you have no way of checking what you are told. And the people telling you seem to know it all, and seem to have built a successful career out of it."
 },
 "d8564619": {
 "de": "Sätze und Regeln der Vermögenssteuer unterscheiden sich je nach Kanton und Gemeinde stark. Kläre die Details mit einer Steuerberatung oder deiner kantonalen Steuerbehörde.",
@@ -2530,10 +2546,6 @@
 "d9e542c2": {
 "de": "Moderna legte am 6. November die Zahlen zum dritten Quartal vor, und sie übertrafen die Erwartungen deutlich. Analysten hatten mit einem Verlust von rund 1.10 Dollar pro Aktie bei einem Umsatz von etwa 889 Millionen Dollar gerechnet. Diese Zahl ist der Konsens: die durchschnittliche Prognose der Analysten, die die Aktie verfolgen. Stattdessen verdiente Moderna 38 Cent pro Aktie bei einem Umsatz von 1.31 Milliarden Dollar. Der Reingewinn betrug 162 Millionen Dollar, nach einem Verlust von 200 Millionen Dollar im Vorjahr. Es war das erste profitable Quartal seit Jahren.",
 "en": "Moderna reported its third-quarter results on 6 November, and they beat expectations by a wide margin. Analysts had expected a loss of about 1.10 dollars per share on revenue of roughly 889 million dollars. That figure is the consensus: the average forecast of the analysts who cover the stock. Moderna instead earned 38 cents per share on revenue of 1.31 billion dollars. Net income was 162 million dollars, against a loss of 200 million dollars a year earlier. It was the company's first profitable quarter in years."
-},
-"da14b578": {
-"de": "Die spannende Frage ist also nicht, ob Finfluencer gut oder schlecht sind. Sondern warum die schlechten Inhalte genauso überzeugend klingen wie die guten. Hier sind die Gründe, die ich sehe.",
-"en": "So the useful question is not whether finfluencers are good or bad. It is why the bad content sounds just as convincing as the good. Here are the reasons I see."
 },
 "da16581c": {
 "de": "Geld, das du sicher nicht vor der Pensionierung brauchst. Dank Steuerabzug ist das meist die Stelle, die du jedes Jahr zuerst füllst.",
@@ -2586,6 +2598,10 @@
 "de52044b": {
 "de": "Verrechnungssteuer: eine Steuer, die du oft zurückholen kannst",
 "en": "Withholding tax: a tax you can often reclaim"
+},
+"dea4f83c": {
+"de": "Ich bin immer wieder überrascht, wie wenig die meisten Menschen über die Finanzwelt wissen. Nicht weil sie nicht klug wären, sondern weil es ihnen nie jemand erklärt hat. Für viele junge Menschen kommt die erste echte Lektion übers Investieren deshalb von einem Video in ihrem Feed.",
+"en": "I am regularly surprised by how little most people know about the financial world. Not because they are not smart, but because nobody ever explained it to them. So for many young people, the first real lesson about investing comes from a video in their feed."
 },
 "dea5e65a": {
 "de": "Zu den Guides",
@@ -2663,10 +2679,6 @@
 "de": "Der Betrag, den du jeden Monat einzahlst.",
 "en": "The amount you put in every month."
 },
-"e5a14c92": {
-"de": "Entscheidend ist die Grenze zwischen objektiven, informativen Inhalten und Inhalten, die gezielt, gesponsert oder von Hintergedanken getrieben sind. Fünf Fragen helfen:",
-"en": "The line that matters is between objective, informative content and content that is targeted, sponsored or driven by an ulterior motive. Five questions help:"
-},
 "e5b7508b": {
 "de": "Die Zahlen oben stammen aus einer viel zitierten Analyse von J.P. Morgan zum S&amp;P 500, dem Index der 500 grossen US-Unternehmen, über die 20 Jahre bis Ende 2024. Wer durchgehend investiert blieb, machte aus 10'000 Dollar rund 71'750 Dollar. Wer nur die 10 besten Einzeltage verpasste, hatte am Ende weniger als die Hälfte davon. Der Grund: Ein grosser Teil der besten Börsentage liegt sehr nahe bei den schlechtesten, oft in derselben unruhigen Phase. Das ergibt Sinn: Starke Erholungen entstehen oft gerade deshalb, weil die Stimmung kurz zuvor so schlecht war. Wer im beängstigenden Teil eines Einbruchs verkauft und wieder einsteigen will, sobald es sich sicherer anfühlt, verpasst häufig den stärksten Teil der Erholung, denn der kommt, bevor es sich wieder sicher anfühlt.",
 "en": "The figures above come from a widely-cited J.P. Morgan analysis of the S&amp;P 500, the index of 500 large US companies, over the 20 years to the end of 2024. An investor who stayed fully invested turned $10,000 into roughly $71,750. One who missed only the 10 single best days ended with less than half that. The reason is that a large share of a market's best days tend to cluster very close to its worst days, often within the same volatile stretch. This makes intuitive sense: sharp rebounds often happen precisely because sentiment was so negative just before. An investor who sells during the scary part of a downturn, intending to buy back in once things feel safer, frequently ends up missing the sharpest part of the recovery, because it happens before things feel safe again."
@@ -2695,6 +2707,10 @@
 "de": "Was ist ein Indexfonds, und warum funktioniert er? · Surava Capital",
 "en": "What Is an Index Fund, and Why Do They Work? — Surava Capital"
 },
+"e7d2f03d": {
+"de": "Viele Finanzinhalte im Netz sind gut. Genauso viele sind aber nicht für Einsteiger geeignet und dienen oft dem Gewinn des Creators, nicht deinem. Warum also klingen die schlechten Inhalte genauso überzeugend wie die guten?",
+"en": "A lot of finance content online is good. But just as much is not suited to beginners, and it often serves the creator's profit, not yours. So why does the bad content sound just as convincing as the good?"
+},
 "e84a1e25": {
 "de": "Ein Prozentsatz deines gesamten Portfoliowerts, jährlich verrechnet.",
 "en": "A percentage of your total portfolio value, charged annually."
@@ -2702,10 +2718,6 @@
 "e8588c04": {
 "de": "Im August gaben Moderna und Merck bekannt, dass ihr personalisierter Melanom-Impfstoff die Hauptziele in einer Studie der letzten Phase (Phase 3) erreicht hat. Die Aktie sprang an einem einzigen Tag um 177% und notiert jetzt bei rund <strong>246 Dollar</strong>. Damit ist Moderna fast <strong>100 Milliarden Dollar</strong> wert, verkauft aber nur für rund 2 Milliarden Dollar im Jahr und schreibt weiterhin Verluste. Ein Teil der Rally seit diesem Sprung hat nichts mit neuen Daten zu tun: Modernas Rückkehr in den Nasdaq-100 im Oktober zwang Indexfonds, die Aktie zu kaufen, unabhängig von Preis oder Fundamentaldaten.",
 "en": "In August, Moderna and Merck announced that their personalised melanoma vaccine had met its main goals in a final-stage (Phase 3) trial. The stock jumped 177% in a single day and now trades around <strong>246 dollars</strong>. That makes Moderna worth almost <strong>100 billion dollars</strong>, while it sells only about 2 billion dollars a year and still loses money. Part of the rally since that jump has nothing to do with new data: Moderna's return to the Nasdaq-100 in October meant index funds tracking it had to buy the stock, regardless of price or fundamentals."
-},
-"e86c6c64": {
-"de": "Gibt es Zeitdruck? „Nur heute“ und „bevor es zu spät ist“ sind Verkaufswerkzeuge, keine Analyse.",
-"en": "Is there time pressure? \"Only today\" and \"before it is too late\" are sales tools, not analysis."
 },
 "e88638f2": {
 "de": "Was Diversifikation wirklich bewirkt",
@@ -2726,6 +2738,10 @@
 "e9716d6f": {
 "de": "Analysten erwarteten einen Verlust von über einem Dollar pro Aktie. Moderna verdiente 38 Cent. Elf Tage später steht die Aktie tiefer als vor dem Bericht.",
 "en": "Analysts expected a loss of more than a dollar per share. Moderna earned 38 cents. Eleven days later, the stock trades below where it was before the report."
+},
+"e97bb5a8": {
+"de": "„Nur heute“ ist ein Verkaufswerkzeug, keine Analyse.",
+"en": "\"Only today\" is a sales tool, not analysis."
 },
 "e990f3e6": {
 "de": "Live-Daten",
@@ -2774,6 +2790,10 @@
 "ed972715": {
 "de": "Das Ziel ist nicht, Denkfehler auszuschalten, das schafft niemand. Es geht darum, Gewohnheiten aufzubauen, die sie abfangen, bevor sie zu einer teuren Entscheidung werden.",
 "en": "The goal isn't to eliminate bias, that's not realistic for anyone. It's to build habits that catch it before it turns into a costly decision."
+},
+"edb0ccb9": {
+"de": "Sicherheit klingt nach Kompetenz",
+"en": "Certainty sounds like competence"
 },
 "ee0a5503": {
 "de": "Weltgeschehen",
@@ -2870,6 +2890,10 @@
 "f41a95f1": {
 "de": "Der häufigste Fehler ist nicht das falsche Konto, sondern die Säule 3a nicht zu füllen und stattdessen ein grosses freies Depot aufzubauen. Da 3a-Einzahlungen das steuerbare Einkommen direkt senken, bedeutet der Verzicht darauf meist, mehr Steuern als nötig zu zahlen, für eine Flexibilität, die die meisten gar nicht nutzen.",
 "en": "The most common error isn't picking the wrong account, it's leaving Pillar 3a underfunded while building up a large taxable account instead. Since 3a contributions reduce taxable income directly, skipping them in favor of a taxable account usually means paying more tax than necessary for no added flexibility that most people actually use."
+},
+"f44130f5": {
+"de": "Ehrliche Analysen sagen „kommt darauf an“. Ein Finfluencer sagt „diese Aktie wird sich verdoppeln“. Für Einsteiger klingt die selbstsichere Stimme nach dem Experten.",
+"en": "Honest analysis says \"it depends\". A finfluencer says \"this stock will double\". To a beginner, the confident voice sounds like the expert."
 },
 "f46201a2": {
 "de": "Drei Kontoarten, drei verschiedene Aufgaben",
@@ -2998,10 +3022,6 @@
 "fd384390": {
 "de": "Die Zahlen, jeden Morgen",
 "en": "The numbers, every morning"
-},
-"fd719cde": {
-"de": "Finfluencer klingen überzeugend, weil sie mit Sicherheit sprechen, sichtbaren Erfolg zeigen, sich wie Freunde anfühlen und von Algorithmen gepusht werden, die Aufregung belohnen. Nichts davon sagt dir, ob ihre Ratschläge zu dir passen. Bevor du auf einen Finanzinhalt reagierst, frag dich, wie der Creator Geld verdient und ob er erklärt oder verkauft.",
-"en": "Finfluencers sound convincing because they speak with certainty, show visible success, feel like friends and get pushed by algorithms that reward excitement. None of that tells you whether their advice is right for you. Before acting on any finance content, ask how the creator earns money and whether they are explaining or selling."
 },
 "fd8e45ba": {
 "de": "Richtung",

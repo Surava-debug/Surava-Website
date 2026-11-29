@@ -40,6 +40,18 @@
   .habit-list { counter-reset: habit; list-style: none; padding: 0; margin: 0 0 20px; }
   .habit-list li { counter-increment: habit; position: relative; padding-left: 40px; margin-bottom: 14px; font-size: 1.06rem; line-height: 1.6; color: #33404F; }
   .habit-list li::before { content: counter(habit); position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border-radius: 50%; background: #1B2A3F; color: #FFFFFF; font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.src-line{font-size:0.82rem !important;color:#6B7480 !important;margin-top:-8px !important;}
+.part-label{font-family:var(--font-sans);font-size:0.75rem;letter-spacing:.12em;text-transform:uppercase;color:#7D8A9D;font-weight:700;margin-top:44px;}
+.reason-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 28px;}
+.reason-card{background:#fff;border:1px solid #E2E6EA;border-radius:10px;padding:18px 20px;}
+.reason-card .rn{font-family:var(--font-sans);font-size:0.78rem;font-weight:700;color:#7D8A9D;}
+.reason-card h3{font-size:1.1rem;margin:6px 0 6px;color:#1B2A3F;}
+.article-body .reason-card p{font-size:0.95rem;line-height:1.55;margin:0;}
+.q-table{width:100%;border-collapse:collapse;margin:20px 0 28px;font-size:0.98rem;}
+.q-table th{text-align:left;font-family:var(--font-sans);font-size:0.75rem;letter-spacing:.08em;text-transform:uppercase;color:#7D8A9D;padding:0 0 10px;border-bottom:2px solid #1B2A3F;}
+.q-table td{padding:14px 12px 14px 0;border-bottom:1px solid #E2E6EA;color:#33404F;vertical-align:top;}
+.q-table td:first-child{font-weight:600;color:#1B2A3F;width:48%;}
+@media (max-width:640px){.reason-grid{grid-template-columns:1fr;}.q-table td:first-child{width:auto;}}
 </style>
 <!-- i18n:head --><link rel="alternate" hreflang="en" href="https://suravacapital.ch/education/behavioral-finance/guide-finfluencers.html" /><link rel="alternate" hreflang="de" href="https://suravacapital.ch/de/education/behavioral-finance/guide-finfluencers.html" /><link rel="alternate" hreflang="x-default" href="https://suravacapital.ch/education/behavioral-finance/guide-finfluencers.html" /><!-- /i18n:head -->
 </head>
@@ -82,74 +94,46 @@
       <span class="tag">Behavioral Finance</span>
       <h1>Why Finfluencers Sound So Convincing</h1>
       <p class="lead">They seem to know everything, and they seem to have got rich doing it. Here is why that combination is so persuasive, and how to tell useful content from a sales pitch.</p>
-      <div class="article-meta"><span class="human-badge">Author: Yves H&uuml;ppi</span> 29 Nov 2026 &middot; Guide &middot; 6 min read &middot; Drafted with AI assistance (Claude)</div>
+      <div class="article-meta"><span class="human-badge">Author: Yves H&uuml;ppi</span> 29 Nov 2026 &middot; Guide &middot; 4 min read &middot; Drafted with AI assistance (Claude)</div>
     </div>
   </section>
 
   <section style="padding-top:0;">
     <div class="container article-body">
-      <figure style="margin:8px 0 32px;">
-        <img src="/assets/photos/finfluencer-video.webp" alt="A student at his desk watching a trading video titled How to get rich with trading" style="width:100%; height:auto; border:1px solid #E2E6EA; border-radius:10px; display:block;" />
-      </figure>
 
-      <p>I am regularly surprised by how little most people know about the financial world. Not because they are not smart, but because nobody ever explained it to them. School mostly skips it, and in many families money is not a dinner-table topic. So for a lot of young people, the first real lesson about investing does not come from a teacher or a bank. It comes from a video in their feed.</p>
-      <p>That is where the problem starts. When a world feels unknown and confusing, you have no way of checking what you are told. And the people telling you seem to know it all, and seem to have built a successful career out of it.</p>
-      <p>This is not a fringe phenomenon. In a May 2024 survey of 1,000 people aged 18 to 45 by BaFin, Germany's financial regulator, around 60% said they see finfluencers, people who share finance content with a large following on social media, as an alternative to professional advice.</p>
-
-      <h2>Not all of it is bad</h2>
-      <p>I want to be fair here. A lot of finance content online is good. Some creators explain concepts more clearly than any textbook, and they have got people interested in investing who would otherwise never have started.</p>
-      <p>But just as much of it is simply not suited to someone who is new. And finfluencers, like any influencers, do not always have the wellbeing of their audience in mind. Often the advice is driven by profit: theirs, not yours.</p>
-      <p>So the useful question is not whether finfluencers are good or bad. It is why the bad content sounds just as convincing as the good. Here are the reasons I see.</p>
-
-      <h2>Six reasons it sounds so convincing</h2>
-      <ul class="bias-list">
-        <li><strong>1. Certainty sounds like competence</strong>Honest analysis is full of "it depends", ranges and probabilities. A finfluencer says "this stock will double". To a beginner, the confident voice sounds like the expert. In reality it is often the other way round: the more certain someone sounds about where a market is going, the more careful you should be.</li>
-        <li><strong>2. Their success proves the wrong thing</strong>The car, the apartment and the trip to Dubai feel like proof that the strategy works. Mostly they prove that the person is good at making content. The lifestyle is often paid for by views, courses and referral links rather than by investment returns. And you only ever see the ones who made it. The many who lost money and quietly stopped posting are invisible. This is called survivorship bias: judging something only by the ones who survived.</li>
-        <li><strong>3. The algorithm picks the story</strong>"Spread your money widely and wait thirty years" is solid, and nobody shares it. "How I turned 1,000 francs into 50,000" spreads fast. Platforms reward what gets watched, so even well-meaning creators get pushed towards the exciting version. It is not only a few bad actors. The system itself filters for drama.</li>
-        <li><strong>4. It feels like a friend, not a salesperson</strong>A bank advisor in a suit makes you careful. Someone your age, filming in their bedroom and talking like you, does not. That closeness builds trust quickly, and trust is exactly what a sales pitch needs.</li>
-        <li><strong>5. Views look like proof</strong>A million views and thousands of comments make it feel as if the content has been checked by a million people. It has not. Popularity measures how entertaining something is, not whether it is right.</li>
-        <li><strong>6. They sell a feeling, not information</strong>Many young people worry that they are falling behind. A finfluencer offers a shortcut: freedom, early retirement, no more nine to five. That hits much harder than a chart of an index rising slowly over decades.</li>
-      </ul>
-
-      <h2>Follow the money</h2>
-      <p>Behind all of this sits the business model. Finfluencers earn money through advertising, sponsored posts, paid courses and affiliate links: special links or codes that pay the creator a commission when you open an account or buy a product through them. None of that is wrong in itself. The problem starts when you do not know it is happening.</p>
-      <p>And many people do not. In the same BaFin survey, 37% did not know that finfluencers are usually paid for their recommendations.</p>
-      <p>Regulators have noticed. In January 2026, ESMA, the EU's securities markets regulator, published guidance for finfluencers. Its message: telling people what to buy or avoid can count as investment advice that needs a licence, and paid partnerships have to be declared. A line like "this is not investment advice" does not change that, ESMA says. So when you see that disclaimer under a video that tells you exactly what to buy, it protects no one, least of all you.</p>
-      <div class="pit-note"><strong>Sources:</strong> BaFin, consumer survey on finfluencers (May 2024, published autumn 2024); ESMA, "Finfluencers: tips for responsible promotion" factsheet (January 2026).</div>
-
-      <h2>A word about us</h2>
-      <p>Fairness cuts both ways. Surava Capital is a content brand too. We also want your attention, and one day we also plan to sell a course. So do not trust us just because we wrote this article. Use the same checks on us as on anyone else.</p>
-
-      <h2>How to tell information from a sales pitch</h2>
-      <p>The line that matters is between objective, informative content and content that is targeted, sponsored or driven by an ulterior motive. Five questions help:</p>
-      <ol class="habit-list">
-        <li>How does this person make money? Look for links, discount codes, courses and "partners".</li>
-        <li>Is it explaining or pushing? Good content helps you understand how something works. A pitch tells you what to do, and fast.</li>
-        <li>Does it show the risks? If a video only talks about the upside, something is missing.</li>
-        <li>Can you check the claims? Real numbers come with a source. "Trust me, I made 400%" does not.</li>
-        <li>Is there time pressure? "Only today" and "before it is too late" are sales tools, not analysis.</li>
-      </ol>
-      <p>If you are new, the best first step is not finding the right finfluencer. It is learning enough of the basics to judge them yourself.</p>
-
-      <h2>A note for parents</h2>
-      <p>Parents can give their children something more valuable than money: an early start and an understanding of how money works.</p>
-      <div class="course-card">
-        <span class="course-card-tag">Coming soon</span>
-        <h3>Financial literacy courses for kids and teens</h3>
-        <p>We are building our own courses on how money and markets work. Interested as a parent? We will let you know when the first course starts.</p>
-        <a href="/contact/#courses" class="btn btn-primary btn-sm">Get in touch</a>
+      <p>I am regularly surprised by how little most people know about the financial world. Not because they are not smart, but because nobody ever explained it to them. So for many young people, the first real lesson about investing comes from a video in their feed.</p>
+      <p>When a world feels unknown, you cannot check what you are told. And the people telling you seem to know it all, and seem to have built a successful career out of it. In a 2024 survey by BaFin, Germany's financial regulator, around 60% of 18 to 45 year olds said they see finfluencers as an alternative to professional advice.</p>
+      <p>A lot of finance content online is good. But just as much is not suited to beginners, and it often serves the creator's profit, not yours. So why does the bad content sound just as convincing as the good?</p>
+      <div class="part-label">Part 1</div>
+      <h2 style="margin-top:6px;">Why it works</h2>
+      <div class="reason-grid">
+        <div class="reason-card"><span class="rn">01</span><h3>Certainty sounds like competence</h3><p>Honest analysis says "it depends". A finfluencer says "this stock will double". To a beginner, the confident voice sounds like the expert.</p></div>
+        <div class="reason-card"><span class="rn">02</span><h3>Their success proves the wrong thing</h3><p>The car and the trip to Dubai show they are good at content, not at investing. And you never see the many who lost money and stopped posting.</p></div>
+        <div class="reason-card"><span class="rn">03</span><h3>The algorithm picks the story</h3><p>"Wait thirty years" does not go viral. "How I turned 1,000 into 50,000" does. Platforms push even well-meaning creators towards drama.</p></div>
+        <div class="reason-card"><span class="rn">04</span><h3>It feels like a friend</h3><p>A banker in a suit makes you careful. Someone your age filming in their bedroom does not.</p></div>
+        <div class="reason-card"><span class="rn">05</span><h3>Views look like proof</h3><p>A million views feel like a million people checked it. They did not. Popularity measures entertainment, not accuracy.</p></div>
+        <div class="reason-card"><span class="rn">06</span><h3>They sell a feeling</h3><p>Many young people fear falling behind. A shortcut to freedom hits harder than a slow index chart.</p></div>
       </div>
-
+      <p>Finfluencers earn through ads, sponsored posts, courses and affiliate links: codes that pay them a commission when you sign up or buy. That is not wrong in itself, but in the same BaFin survey 37% did not know finfluencers are usually paid. And the EU regulator ESMA is clear that a line like "this is not investment advice" changes nothing when a video tells you exactly what to buy.</p>
+      <div class="part-label">Part 2</div>
+      <h2 style="margin-top:6px;">How to protect yourself</h2>
+      <table class="q-table"><tr><th>Ask yourself</th><th>What to watch for</th></tr>
+        <tr><td>How does this person make money?</td><td>Links, discount codes, courses, "partners".</td></tr>
+        <tr><td>Is it explaining or pushing?</td><td>A pitch tells you what to do, and fast.</td></tr>
+        <tr><td>Does it show the risks?</td><td>Only upside means something is missing.</td></tr>
+        <tr><td>Can you check the claims?</td><td>Real numbers come with a source.</td></tr>
+        <tr><td>Is there time pressure?</td><td>"Only today" is a sales tool, not analysis.</td></tr>
+      </table>
       <aside class="tldr">
         <span class="tldr-label">Key takeaway</span>
-        <p>Finfluencers sound convincing because they speak with certainty, show visible success, feel like friends and get pushed by algorithms that reward excitement. None of that tells you whether their advice is right for you. Before acting on any finance content, ask how the creator earns money and whether they are explaining or selling.</p>
+        <p>Finfluencers sound convincing because of certainty, visible success, closeness and the algorithm, not because they are right. Before acting on any finance content, ask how the creator earns money and whether they are explaining or selling. That goes for us too: Surava Capital is a content brand, so check us the same way.</p>
       </aside>
+      <p class="src-line">Sources: BaFin consumer survey on finfluencers (May 2024); ESMA finfluencer factsheet (January 2026).</p>
 
       <aside class="article-disclaimer">
         <span class="article-disclaimer-label">Disclaimer</span>
         <p>This article is for general educational and informational purposes only. It is not investment, tax, or legal advice, a recommendation to buy or sell any security, or an offer of any regulated financial service. Investing involves risk, including the possible loss of principal, and past performance does not indicate future results. Views expressed are those of Surava Capital.</p>
       </aside>
-
 
       <a href="/education/#behavioral-finance" class="back-link">&larr; Back to Education Hub</a>
     </div>
