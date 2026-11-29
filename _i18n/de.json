@@ -399,10 +399,6 @@
 "de": "Niemand wirbt damit, befangen zu sein. Zu jedem dieser Modelle kann jemand gehören, der wirklich das Beste für seine Kundschaft will. Doch Anreize prägen das Verhalten mit der Zeit auf eine Weise, die gute Absichten nicht ganz ausgleichen. Das ist in vielen Bereichen gut belegt, nicht nur in der Finanzwelt. Ein Provisionsmodell belohnt still bestimmte Empfehlungen stärker als andere, selbst wenn niemand etwas Unehrliches im Sinn hat.",
 "en": "Nobody advertises themselves as biased. Every structure above can be paired with someone who genuinely wants the best outcome for their client. But incentives shape behavior over time in ways that good intentions don't fully overcome, this is well-documented across many fields, not unique to finance. A commission structure quietly rewards certain recommendations over others, even when nobody involved intends anything dishonest."
 },
-"24301095": {
-"de": "Öl, Silber und die Wirtschaft auf einen Blick. Nur Daten, kein Kommentar.",
-"en": "Oil, silver and the economy at a glance. Data only, no commentary."
-},
 "244b6b9e": {
 "de": "Phase-3-Melanomdaten am ESMO",
 "en": "Phase 3 melanoma data at ESMO"
@@ -1054,6 +1050,10 @@
 "61c52e32": {
 "de": "Der Krebsimpfstoff wirkt. Reicht das für Modernas Aktie?",
 "en": "The cancer vaccine works. Is that enough for Moderna's stock?"
+},
+"631e9573": {
+"de": "Live-Daten, mit unserer Einordnung",
+"en": "Live data, with our take"
 },
 "6368e12f": {
 "de": "Bruttoinlandprodukt (BIP)",
@@ -2243,6 +2243,10 @@
 "de": "Inhalte und Leistung unserer Website zu analysieren und zu verbessern",
 "en": "Analyze and improve the content and performance of our website"
 },
+"c1948210": {
+"de": "Live-Kurse und die Wirtschaft auf einen Blick, dazu das Unternehmen in unserem Fokus und unsere Sicht auf die Makrolage.",
+"en": "Live prices and the economy at a glance, plus the company in our focus and our view on the macro."
+},
 "c1b8e687": {
 "de": "Surava Capital ist ein unabhängiges Projekt für Finanzbildung und Marktkommentare. Nichts auf dieser Website stellt eine persönliche Anlage-, Steuer- oder Rechtsberatung oder ein Angebot für regulierte Finanzdienstleistungen dar. Anlagen sind mit Risiken verbunden, einschliesslich des möglichen Verlusts des eingesetzten Kapitals, und vergangene Wertentwicklungen sind keine Garantie für künftige Ergebnisse. Surava Capital ist noch nicht im Schweizer Beraterregister nach FIDLEG eingetragen und bietet derzeit keine persönliche Anlageberatung und keine Vermögensverwaltung an. Live-Marktdaten und der Wirtschaftskalender auf dieser Seite stammen von TradingView und können verzögert sein.",
 "en": "Surava Capital is an independent financial education and market-commentary venture. Nothing on this website constitutes personalized investment, tax, or legal advice, or an offer to provide regulated financial services. Investing involves risk, including the possible loss of principal, and past performance does not guarantee future results. Surava Capital is not yet entered in the Swiss adviser register under FIDLEG and does not currently provide personal investment advice or portfolio management. Live market data and the economic calendar on this page are provided by TradingView and may be delayed."
@@ -3018,10 +3022,6 @@
 "fcf6afc9": {
 "de": "<strong>So rechnen wir.</strong> Deine Sparrate kommt jeweils Ende Monat dazu, und das ganze Guthaben wächst jedes Jahr mit derselben angenommenen Rendite. Die Bandbreite zeigt das Ergebnis mit einer Jahresrendite, die einen Prozentpunkt tiefer oder höher liegt. Gebühren, Steuern und Inflation sind nicht eingerechnet. Echte Märkte liefern nie jedes Jahr dieselbe Rendite. Nutze den Rechner also, um ein Gefühl für die Grössenordnung zu bekommen, nicht als Prognose.",
 "en": "<strong>How we calculate this.</strong> Your monthly savings are added at the end of each month and the whole balance grows at the same assumed return every year. The range shows the result if the yearly return is one percentage point lower or higher. Fees, taxes and inflation are not included. Real markets never deliver the same return every year, so treat this as a way to build intuition, not as a forecast."
-},
-"fd384390": {
-"de": "Die Zahlen, jeden Morgen",
-"en": "The numbers, every morning"
 },
 "fd8e45ba": {
 "de": "Richtung",
