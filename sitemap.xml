@@ -33,6 +33,10 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://suravacapital.ch/education/behavioral-finance/guide-finfluencers.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://suravacapital.ch/education/retirement-planning/tool-growth-calculator.html</loc>
     <priority>0.6</priority>
   </url>
@@ -92,6 +96,9 @@
   </url>
   <url>
     <loc>https://suravacapital.ch/de/education/behavioral-finance/guide-investor-in-the-mirror.html</loc>
+  </url>
+  <url>
+    <loc>https://suravacapital.ch/de/education/behavioral-finance/guide-finfluencers.html</loc>
   </url>
   <url>
     <loc>https://suravacapital.ch/de/education/retirement-planning/tool-growth-calculator.html</loc>
