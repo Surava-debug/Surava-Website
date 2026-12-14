@@ -95,10 +95,6 @@
 "de": "<a href=\"/legal/privacy.html\">Datenschutz</a> <a href=\"/legal/terms.html\">Nutzungsbedingungen</a> <a href=\"/legal/disclosures.html\">Rechtliche Hinweise</a>",
 "en": "<a href=\"/legal/privacy.html\">Privacy</a> <a href=\"/legal/terms.html\">Terms</a> <a href=\"/legal/disclosures.html\">Disclosures</a>"
 },
-"0783c72f": {
-"de": "Auf dieser Website gezeigte Gebühren, Mindestbeträge oder Planbeschreibungen sind unverbindlich und veranschaulichen unser beabsichtigtes künftiges Modell. Sie sind keine Angebote und stellen keine tatsächlichen Ergebnisse dar. In den Bereichen Analysen und Trades veröffentlichte Markteinschätzungen sind unsere eigenen, öffentlich dokumentierten Ansichten und keine Empfehlungen an irgendjemanden.",
-"en": "Any fee figures, account minimums, or plan descriptions shown on this Site are indicative and illustrate our intended future model. They are not offers, and they do not represent actual results. Market calls published in the Insights and Trades sections are our own published views, documented in public, and are not recommendations to anyone."
-},
 "07bcdb62": {
 "de": "Aktiv verwaltete Fonds werben damit, dass ein fähiger Manager den Markt schlagen kann, indem er bessere Aktien auswählt als der Durchschnitt. Einige schaffen das in einzelnen Jahren. Das Problem ist die Beständigkeit: Die grosse Mehrheit der aktiv verwalteten Fonds bleibt nach Gebühren langfristig hinter ihrem Vergleichsindex zurück, und es gibt keinen verlässlichen Weg, im Voraus zu erkennen, welcher Fonds die Ausnahme sein wird.",
 "en": "The pitch for actively managed funds is that a skilled manager can beat the market by picking better stocks than the average investor. Some do, in any given year. The problem is consistency: the vast majority of actively managed funds underperform their benchmark index over long periods, once fees are accounted for, and there is no reliable way to identify in advance which fund will be the exception."
@@ -179,6 +175,10 @@
 "de": "Dein Einstieg ins Investieren.",
 "en": "Your first step into investing."
 },
+"0fa2c0d5": {
+"de": "Eine lange, öffentliche Bilanz unserer Analysen",
+"en": "A long public record of our analysis"
+},
 "0fff78b4": {
 "de": "Die eigenen Neigungen kennen",
 "en": "Knowing your own tendencies"
@@ -190,10 +190,6 @@
 "11444fa7": {
 "de": "Behavioral Finance: Der Anleger im Spiegel · Surava Capital",
 "en": "Behavioural Finance: The Investor in the Mirror — Surava Capital"
-},
-"1145b5b8": {
-"de": "Eine lange, öffentliche Erfolgsbilanz",
-"en": "A long public track record"
 },
 "11a05e1d": {
 "de": "Eine vernünftige Standardreihenfolge, bevor du deine persönliche Situation berücksichtigst: Bau zuerst einen Notgroschen auf, denn keine dieser Lösungen ist wirklich liquide oder für kurzfristige Bedürfnisse gedacht. Fülle dann deine Säule 3a bis zur Jahresgrenze, denn der Steuerabzug gehört zu den verlässlichsten Vorteilen in den Schweizer Privatfinanzen. Erst danach ergibt ein freies Depot Sinn, für Ersparnisse über deine 3a-Möglichkeiten hinaus oder für Ziele vor der Pensionierung.",
@@ -343,6 +339,10 @@
 "de": "<strong>Teure Schulden abbauen.</strong> Kreditkartenschulden, Konsumkredite oder ein Autoleasing können mehr Zinsen kosten, als das Anlegen voraussichtlich einbringt.",
 "en": "<strong>Pay off expensive debt.</strong> Credit card balances, consumer loans or a car lease can cost more in interest than investing is likely to earn."
 },
+"205b3dd4": {
+"de": "<a href=\"/insights/\" class=\"btn btn-accent btn-sm\">Zu den Analysen</a> <a href=\"/markets/\" class=\"btn btn-secondary btn-sm\">Zur Seite Märkte</a>",
+"en": "<a href=\"/insights/\" class=\"btn btn-accent btn-sm\">Read the Insights</a> <a href=\"/markets/\" class=\"btn btn-secondary btn-sm\">See the Markets page</a>"
+},
 "2072cb7c": {
 "de": "Wir können die folgenden Arten von Informationen erheben:",
 "en": "We may collect the following types of information:"
@@ -354,6 +354,10 @@
 "209d8db1": {
 "de": "Dein Ergebnis",
 "en": "Your result"
+},
+"20ee070f": {
+"de": "Klare Guides und ehrliche Analysen, für alle, die gerade anfangen.",
+"en": "Clear guides and honest analysis, built for people starting out."
 },
 "20f9f6b6": {
 "de": "<strong>Säule 3b</strong> ist normales privates Sparen und Anlegen, ohne besondere Steuervorteile, aber auch ohne Einschränkungen. Es ist einfach Geld, das du für die Zukunft zur Seite legst und anlegst, zusätzlich zur 3a oder an ihrer Stelle.",
@@ -475,10 +479,6 @@
 "de": "=",
 "en": "1M"
 },
-"2d6f9687": {
-"de": "<a href=\"/education/\">Bildung</a> <a href=\"/markets/\">Märkte</a> <a href=\"/insights/\">Analysen</a> <a href=\"/trades/\">Trades</a> <a href=\"/about/\">Über uns</a> <a data-feature=\"pricing\" href=\"/parked/pricing.html\">Preise</a>",
-"en": "<a href=\"/education/\">Education</a> <a href=\"/markets/\">Markets</a> <a href=\"/insights/\">Insights</a> <a href=\"/trades/\">Trades</a> <a href=\"/about/\">About</a> <a data-feature=\"pricing\" href=\"/parked/pricing.html\">Pricing</a>"
-},
 "2d8c3f55": {
 "de": "Anwendbares Recht",
 "en": "Governing Law"
@@ -506,6 +506,10 @@
 "2ea109ca": {
 "de": "Rechtliche Hinweise · Surava Capital",
 "en": "Disclosures — Surava Capital"
+},
+"2ef1478d": {
+"de": "Auf dieser Website gezeigte Gebühren, Mindestbeträge oder Planbeschreibungen sind unverbindlich und veranschaulichen unser beabsichtigtes künftiges Modell. Sie sind keine Angebote und stellen keine tatsächlichen Ergebnisse dar. Im Bereich Analysen veröffentlichte Markteinschätzungen sind unsere eigenen, öffentlich dokumentierten Ansichten und keine Empfehlungen an irgendjemanden.",
+"en": "Any fee figures, account minimums, or plan descriptions shown on this Site are indicative and illustrate our intended future model. They are not offers, and they do not represent actual results. Market calls published in the Insights section are our own published views, documented in public, and are not recommendations to anyone."
 },
 "2f5ea6a3": {
 "de": "Vermögenssteuer und Verrechnungssteuer, erklärt · Surava Capital",
@@ -759,10 +763,6 @@
 "de": "<strong>Verlustaversion</strong> Verluste schmerzen meist deutlich stärker, als gleich hohe Gewinne Freude machen. Das kann dazu führen, dass Gewinner zu früh verkauft werden, um Gewinne zu «sichern», während Verlierer viel zu lange gehalten werden, in der Hoffnung, «wieder auf null zu kommen».",
 "en": "<strong>Loss aversion</strong> Losses tend to feel considerably more painful than equivalent gains feel good. This can push people to sell winners too early to \"lock in\" gains, while holding onto losers far too long hoping to \"get back to even.\""
 },
-"49a75a81": {
-"de": "Klare Guides, ehrliche Analysen und ein öffentliches Protokoll unserer eigenen Trades, für alle, die gerade anfangen.",
-"en": "Clear guides, honest analysis and a public record of our own trades, built for people starting out."
-},
 "49d353e3": {
 "de": "Entspricht der frühen Studie",
 "en": "Matches the early trial"
@@ -951,10 +951,6 @@
 "de": "Bildungsinhalte",
 "en": "Educational Content"
 },
-"5aadaacc": {
-"de": "Die Kosten eines falschen Timings sind nicht symmetrisch: Die besten Tage zu verpassen, schadet viel mehr, als es hilft, ein paar schlechte zu vermeiden. Auch deshalb zählt ein dokumentiertes, öffentliches Protokoll von Einschätzungen, wie unser Trading-Journal, mehr als jede einzelne Prognose.",
-"en": "The cost of being wrong about market timing is not symmetric, missing the best days does far more damage than avoiding a few bad ones helps. This is part of why a documented, public record of calls, like our own Trades journal, matters more than any single prediction."
-},
 "5acc6a4c": {
 "de": "Wir können diese Datenschutzerklärung von Zeit zu Zeit anpassen. Das Datum «Letzte Aktualisierung» oben auf dieser Seite zeigt die jüngste Überarbeitung.",
 "en": "We may update this Privacy Policy from time to time. The \"Last updated\" date at the top of this page reflects the most recent revision."
@@ -1002,6 +998,10 @@
 "5e4e301c": {
 "de": "Bevor du entscheidest, worin du anlegst, lohnt sich die Frage, wo. Jede Kontoart bietet eine andere Mischung aus Steuervorteil und Flexibilität. Geld am falschen Ort kostet dich entweder unnötig Steuern oder den Zugriff, wenn du es brauchst.",
 "en": "Before deciding what to invest in, it's worth deciding where. Each account type below trades off tax treatment against flexibility differently, and money in the wrong place can cost you either in taxes paid or in access when you need it."
+},
+"5e56134d": {
+"de": "Unsere Analysen zu den Unternehmen und Makrothemen, die wir verfolgen, und wie es wirklich ausgegangen ist.",
+"en": "Our analysis of the companies and macro events we follow, and how things actually turned out."
 },
 "5e946134": {
 "de": "Zürcher Oberland",
@@ -1131,10 +1131,6 @@
 "de": "Unternehmen im Fokus",
 "en": "Company Focus"
 },
-"6977e0db": {
-"de": "<a href=\"/insights/\" class=\"btn btn-accent btn-sm\">Zu den Analysen</a> <a href=\"/trades/\" class=\"btn btn-secondary btn-sm\">Zum Trading-Journal</a>",
-"en": "<a href=\"/insights/\" class=\"btn btn-accent btn-sm\">Read the Insights</a> <a href=\"/trades/\" class=\"btn btn-secondary btn-sm\">See the Trades journal</a>"
-},
 "6a05fc72": {
 "de": "S&amp;P 500 Total Return Index, 2005&ndash;2024. Wer nur die 10 besten Tage verpasste, kam auf weniger als die Hälfte des Endwerts. Quelle: Analyse von J.P. Morgan Asset Management (Daten von Morningstar).",
 "en": "S&P 500 Total Return Index, 2005&ndash;2024. Missing just the 10 best days cut the final value by more than half. Source: J.P. Morgan Asset Management analysis (Morningstar data)."
@@ -1190,10 +1186,6 @@
 "6cf763e8": {
 "de": "Das Schweizer Drei-Säulen-System, erklärt",
 "en": "The Swiss three-pillar system, explained"
-},
-"6d11e994": {
-"de": "Daten und ein öffentliches Protokoll.",
-"en": "Data and a public record."
 },
 "6d68264b": {
 "de": "Wirtschaftskalender",
@@ -1407,10 +1399,6 @@
 "de": "Von Studenten, für Einsteiger.",
 "en": "Built by students, for first-time investors."
 },
-"7d360009": {
-"de": "Alle abgeschlossenen Trades",
-"en": "Every trade we closed"
-},
 "7d70247b": {
 "de": "Umsatz klein und weitgehend vorhersehbar",
 "en": "Revenue small and mostly predictable"
@@ -1442,6 +1430,10 @@
 "7f2aa3be": {
 "de": "Unsere Website kann Cookies und ähnliche Technologien verwenden, um zu verstehen, wie Besucher unsere Website nutzen, und um das Surferlebnis zu verbessern. Sie können Cookies über Ihre Browsereinstellungen steuern.",
 "en": "Our website may use cookies and similar technologies to understand how visitors use our site and to improve the browsing experience. You can control cookies through your browser settings."
+},
+"7f5a0148": {
+"de": "Daten und unsere Analysen.",
+"en": "Data and our analysis."
 },
 "7f602295": {
 "de": "Das Urteil des Marktes",
@@ -2035,10 +2027,6 @@
 "de": "Wir antworten innerhalb von 1–2 Arbeitstagen per E-Mail.",
 "en": "We reply by email within 1–2 working days."
 },
-"b17bc545": {
-"de": "Zum Journal",
-"en": "See the journal"
-},
 "b183c48b": {
 "de": "Arbeitslosenquote",
 "en": "Unemployment Rate"
@@ -2287,13 +2275,13 @@
 "de": "Nachricht senden",
 "en": "Send message"
 },
-"c743186b": {
-"de": "Direkt aus dem Export unseres Brokers, auch die Trades, die nicht aufgegangen sind.",
-"en": "Straight from the broker's export, including the ones that did not work."
-},
 "c75cd3fb": {
 "de": "<span class=\"tb-head\"> <span class=\"tb-title\">Nächstes Unternehmen</span> <span class=\"tb-sub\">Trades auf das nächste Unternehmen im Fokus erscheinen hier.</span> </span> <span class=\"tb-next\">Als Nächstes</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
 "en": "<span class=\"tb-head\"> <span class=\"tb-title\">Next company</span> <span class=\"tb-sub\">Trades on the next company in our focus will appear here.</span> </span> <span class=\"tb-next\">Next</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
+},
+"c77760c3": {
+"de": "<a href=\"/education/\">Bildung</a> <a href=\"/markets/\">Märkte</a> <a href=\"/insights/\">Analysen</a> <a href=\"/about/\">Über uns</a> <a data-feature=\"pricing\" href=\"/parked/pricing.html\">Preise</a>",
+"en": "<a href=\"/education/\">Education</a> <a href=\"/markets/\">Markets</a> <a href=\"/insights/\">Insights</a> <a href=\"/about/\">About</a> <a data-feature=\"pricing\" href=\"/parked/pricing.html\">Pricing</a>"
 },
 "c77f8fe3": {
 "de": "Alles, was wir veröffentlichen, ist kostenlos und frei zugänglich. Am schnellsten erreichst du uns per E-Mail an info@suravacapital.ch.",
@@ -2338,6 +2326,10 @@
 "c97bce56": {
 "de": "Sieh den Faktor 25 als groben Anhaltspunkt für ein Gespräch, nicht als präzises Ziel. Deine tatsächliche Zahl hängt von deinen erwarteten Renten aus AHV und BVG, deinem Pensionierungsalter, der Flexibilität deiner Ausgaben und der Dauer ab, für die du das Geld voraussichtlich brauchst.",
 "en": "Treat the 25x figure as a rough anchor for a conversation, not a precise target. Your actual number depends on your expected AHV and BVG income, your retirement age, how flexible your spending can be, and how long you expect to need the money for."
+},
+"ca91a814": {
+"de": "Wie es weiterging",
+"en": "What happened next"
 },
 "cac7bbb6": {
 "de": "Anna Muster",
@@ -2526,6 +2518,10 @@
 "d860d3e4": {
 "de": "Die Gründer",
 "en": "The founders"
+},
+"d868c785": {
+"de": "Die Kosten eines falschen Timings sind nicht symmetrisch: Die besten Tage zu verpassen, schadet viel mehr, als es hilft, ein paar schlechte zu vermeiden. Auch deshalb zählt ein dokumentiertes, öffentliches Protokoll von Einschätzungen mehr als jede einzelne Prognose.",
+"en": "The cost of being wrong about market timing is not symmetric, missing the best days does far more damage than avoiding a few bad ones helps. This is part of why a documented, public record of calls matters more than any single prediction."
 },
 "d86e48c1": {
 "de": "Grundlagen des Anlegens",
@@ -2734,10 +2730,6 @@
 "e8b808e1": {
 "de": "Dein grösster Gegner beim Anlegen ist oft deine eigene Psychologie. Der Bestätigungsfehler lässt einen Gewinn wie Können aussehen, Verlustaversion und FOMO bringen dich dazu, tief zu verkaufen und hoch zurückzukaufen, und Anchoring lässt einen fallenden Kurs günstig wirken. Diese Muster bei dir selbst zu erkennen, ist der Anfang von Finanzkompetenz.",
 "en": "Your biggest opponent in investing is often your own psychology. Confirmation bias makes one win feel like mastery, loss aversion and FOMO push you to sell low and buy back high, and anchoring makes a falling price look cheap. Spotting these patterns in yourself is where financial literacy starts."
-},
-"e96e39d9": {
-"de": "Trading-Journal",
-"en": "Trades Journal"
 },
 "e9716d6f": {
 "de": "Analysten erwarteten einen Verlust von über einem Dollar pro Aktie. Moderna verdiente 38 Cent. Elf Tage später steht die Aktie tiefer als vor dem Bericht.",

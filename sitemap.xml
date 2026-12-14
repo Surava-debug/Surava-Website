@@ -21,10 +21,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://suravacapital.ch/trades/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://suravacapital.ch/education/investing-basics/guide-why-start-early.html</loc>
     <priority>0.6</priority>
   </url>
@@ -87,9 +83,6 @@
   </url>
   <url>
     <loc>https://suravacapital.ch/de/education/</loc>
-  </url>
-  <url>
-    <loc>https://suravacapital.ch/de/trades/</loc>
   </url>
   <url>
     <loc>https://suravacapital.ch/de/education/investing-basics/guide-why-start-early.html</loc>
