@@ -627,6 +627,10 @@ footer {
   padding: 24px;
 }
 
+/* Behavioral Finance row: taller pictures so the portrait photos show more of the scene */
+#behavioral-finance .article-card .thumb { height: 270px; }
+@media (max-width: 600px) { #behavioral-finance .article-card .thumb { height: 250px; } }
+
 .article-card .meta {
   font-size: 0.78rem;
   color: var(--color-accent-dark);
