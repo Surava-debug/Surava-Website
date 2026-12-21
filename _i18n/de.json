@@ -23,6 +23,10 @@
 "de": "Unabhängige Beratung auf Honorarbasis für junge Anleger",
 "en": "Independent, fee-only advice for young investors"
 },
+"02303a34": {
+"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> Aktualisiert Nov. 2026 &middot; Guide &middot; 6 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
+"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> Updated Nov 2026 &middot; Guide &middot; 6 min read &middot; Expanded with AI assistance (Claude)"
+},
 "02468935": {
 "de": "Wer hinter dem Leck steckt, ist noch unklar, und ESMO untersucht den Fall. Eine interessante Randgeschichte, die wir hier aber nicht weiterverfolgen. Der nächste echte Test ist der <a href=\"https://investors.modernatx.com\" target=\"_blank\" rel=\"noopener\">Quartalsbericht vom 6. November</a>.",
 "en": "Who was behind the leak is still unclear, and ESMO is investigating. It is an interesting side story, but we won't pursue it further here. The next real test is the <a href=\"https://investors.modernatx.com\" target=\"_blank\" rel=\"noopener\">quarterly earnings report on 6 November</a>."
@@ -62,6 +66,10 @@
 "04617829": {
 "de": "Nimm zwei Personen. Beide legen bis 65 jeden Monat CHF 200 an, und beide erzielen dieselbe angenommene Durchschnittsrendite von 6% pro Jahr. Der einzige Unterschied: Eine beginnt mit 18, die andere mit 25.",
 "en": "Take two people. Both invest CHF 200 every month until they turn 65, and both earn the same assumed average return of 6% per year. The only difference: one starts at 18, the other at 25."
+},
+"0470f4f7": {
+"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> Aktualisiert Nov. 2026 &middot; Guide &middot; 4 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
+"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> Updated Nov 2026 &middot; Guide &middot; 4 min read &middot; Expanded with AI assistance (Claude)"
 },
 "04aae186": {
 "de": "Woher der Gewinn kam",
@@ -779,10 +787,6 @@
 "de": "Etwas anderes",
 "en": "Something else"
 },
-"4905016f": {
-"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 3. Nov. 2026 &middot; Guide &middot; 6 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
-"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 3 Nov 2026 &middot; Guide &middot; 6 min read &middot; Expanded with AI assistance (Claude)"
-},
 "490bb42f": {
 "de": "<strong>Verlustaversion</strong> Verluste schmerzen meist deutlich stärker, als gleich hohe Gewinne Freude machen. Das kann dazu führen, dass Gewinner zu früh verkauft werden, um Gewinne zu «sichern», während Verlierer viel zu lange gehalten werden, in der Hoffnung, «wieder auf null zu kommen».",
 "en": "<strong>Loss aversion</strong> Losses tend to feel considerably more painful than equivalent gains feel good. This can push people to sell winners too early to \"lock in\" gains, while holding onto losers far too long hoping to \"get back to even.\""
@@ -1078,10 +1082,6 @@
 "63e601d2": {
 "de": "Steuerbehandlung",
 "en": "Tax treatment"
-},
-"6513d024": {
-"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 3. Nov. 2026 &middot; Guide &middot; 5 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
-"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 3 Nov 2026 &middot; Guide &middot; 5 min read &middot; Expanded with AI assistance (Claude)"
 },
 "652d39fd": {
 "de": "Diese Bedingungen unterstehen dem Schweizer Recht unter Ausschluss seiner Kollisionsnormen. Ausschliesslicher Gerichtsstand ist Zürich, Schweiz, soweit gesetzlich zulässig.",
@@ -1607,6 +1607,10 @@
 "de": "Beurteile einen Preis nach dem Unternehmen dahinter, nicht nach dem alten Hoch.",
 "en": "Judge a price by the business behind it, not by its old high."
 },
+"8da39ffe": {
+"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> Aktualisiert Nov. 2026 &middot; Guide &middot; 5 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
+"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> Updated Nov 2026 &middot; Guide &middot; 5 min read &middot; Expanded with AI assistance (Claude)"
+},
 "8dbc77d0": {
 "de": "Anchoring",
 "en": "Anchoring"
@@ -1778,10 +1782,6 @@
 "9b06fac1": {
 "de": "Dienstleistungen (geplant)",
 "en": "Services (Planned)"
-},
-"9b29d2fc": {
-"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> 29. Nov. 2026 &middot; Guide &middot; 4 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
-"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> 29 Nov 2026 &middot; Guide &middot; 4 min read &middot; Expanded with AI assistance (Claude)"
 },
 "9cfa38f6": {
 "de": "Die 1. Säule verhindert, dass du ins Bodenlose fällst. Die 2. Säule leistet über deinen Arbeitgeber den Grossteil des Einkommensersatzes. Die 3. Säule ist die einzige, die du ganz selbst steuerst, und dort entscheidet sich die Höhe deines späteren Einkommens wirklich.",
