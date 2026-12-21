@@ -1667,22 +1667,10 @@ footer {
   .feature-link, .feature-card { transition: none; }
 }
 
-/* ==========================================================
-   FEATURE SWITCH: Services and Pricing are switched OFF.
-   They are hidden from the menu and footer on every page.
-   The pages themselves still exist (services.html, pricing.html).
-
-   TO SWITCH THEM BACK ON: delete everything from this comment
-   down to the END FEATURE SWITCH line.
-   ========================================================== */
-[data-feature="services"],
-[data-feature="pricing"] {
-  display: none !important;
-}
+/* Footer: brand plus three link columns (Services and Pricing removed Dec 2026) */
 @media (min-width: 901px) {
   .footer-grid { grid-template-columns: 2fr 1fr 1fr 1fr; }
 }
-/* ===== END FEATURE SWITCH ===== */
 
 /* ============ PHONE POLISH (max 720px) ============
    Tighter spacing, smaller headings and a cleaner header

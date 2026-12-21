@@ -33,12 +33,10 @@ CODE = I18N / "de-code.json"
 
 # Pages with no German version yet. The toggle sends these to the German Insights page.
 ENGLISH_ONLY = {
-    "parked/pricing.html",
-    "parked/services.html",
     "insights/insight-01-iran-oil-markets.html",
 }
 NOT_INDEXED = {"404.html", "insights/insight-06-moderna-conclusion.html"}  # the second only forwards old links
-SECTIONS = ["about", "contact", "education", "insights", "legal", "markets", "parked", "trades"]
+SECTIONS = ["about", "contact", "education", "insights", "legal", "markets", "trades"]
 JS_FILES = ["script.js", "articles.js", "catalysts.js", "focus-archive.js", "trades.js", "economy-glance.js"]
 
 # Data fields in the js/ files that hold reader-facing text

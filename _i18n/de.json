@@ -35,13 +35,13 @@
 "de": "Das durchschnittliche Kursziel der Analysten liegt bei rund <strong>124 Dollar</strong>, etwa der Hälfte des aktuellen Kurses.",
 "en": "The average analyst price target is about <strong>124 dollars</strong>, roughly half the current price."
 },
+"02920830": {
+"de": "<a href=\"/education/\">Bildung</a> <a href=\"/markets/\">Märkte</a> <a href=\"/insights/\">Analysen</a> <a href=\"/about/\">Über uns</a>",
+"en": "<a href=\"/education/\">Education</a> <a href=\"/markets/\">Markets</a> <a href=\"/insights/\">Insights</a> <a href=\"/about/\">About</a>"
+},
 "0298ce6f": {
 "de": "<a href=\"/education/\">Bildung</a> / Steuern &amp; Konten",
 "en": "<a href=\"/education/\">Education</a> / Taxes &amp; Accounts"
-},
-"02e6da0b": {
-"de": "Altersvorsorge",
-"en": "Retirement Strategy"
 },
 "02f49ead": {
 "de": "Wie der Zinseszins funktioniert, was ein Start mit 18 statt 25 wert ist und was du vor dem Start klären solltest.",
@@ -979,10 +979,6 @@
 "de": "Die eigenen Denkfehler als Anleger erkennen",
 "en": "Recognizing Your Own Biases as an Investor"
 },
-"5cbd5840": {
-"de": "Dienstleistungen",
-"en": "Services"
-},
 "5cf49e5a": {
 "de": "Gleicher Startpunkt, ähnliche Gesamtrichtung. Der Weg der konzentrierten Position ist deutlich holpriger. Hypothetisches Beispiel.",
 "en": "Same starting point, similar overall drift. The concentrated position's path is dramatically rougher. Hypothetical example."
@@ -1278,10 +1274,6 @@
 "765e05cc": {
 "de": "Statt zu fragen, ob eine Beratung vertrauenswürdig ist, frag einfach: Wie genau werden Sie für genau diese Empfehlung bezahlt? Eine Fee-only-Beratung sollte das in einem Satz beantworten können, ohne Unklarheit darüber, wer sie sonst noch bezahlen könnte.",
 "en": "Rather than asking whether an advisor is trustworthy, a more useful question is simply: how exactly do you get paid, on this specific recommendation? A fee-only advisor should be able to answer that in one sentence, with no ambiguity about who else might be compensating them."
-},
-"76830f97": {
-"de": "<a href=\"/parked/services.html#advisory\">Anlageberatung <small>Geplant: unabhängige Beratung gegen Honorar</small></a> <a href=\"/parked/services.html#planning\">Finanzplanung <small>Geplant: zielorientierte Pläne für wichtige Lebensetappen</small></a> <a href=\"/parked/services.html#retirement\">Altersvorsorge <small>Geplant: Einkommensplanung auf lange Sicht</small></a> <a href=\"/parked/services.html#wealth\">Vermögensverwaltung <small>Geplant: sobald wir dafür bereit sind</small></a>",
-"en": "<a href=\"/parked/services.html#advisory\">Investment Advisory <small>Planned: independent, fee-only guidance</small></a> <a href=\"/parked/services.html#planning\">Financial Planning <small>Planned: goals-based plans for life's milestones</small></a> <a href=\"/parked/services.html#retirement\">Retirement Strategy <small>Planned: income planning for the long run</small></a> <a href=\"/parked/services.html#wealth\">Wealth Management <small>Planned: as we grow into it</small></a>"
 },
 "76b1b665": {
 "de": "Q3-2026-Ergebnisse",
@@ -1735,10 +1727,6 @@
 "de": "Eine Hand im Handschuh hält ein COVID-19-Impfstofffläschchen, aus dem eine Spritze aufzieht",
 "en": "A gloved hand holding a COVID-19 vaccine vial while a syringe draws from it"
 },
-"99df0a52": {
-"de": "Vermögensverwaltung",
-"en": "Wealth Management"
-},
 "99f751c4": {
 "de": "Wichtige rechtliche Hinweise zu Surava Capital und den Inhalten dieser Website.",
 "en": "Important disclosures about Surava Capital and the content on this site."
@@ -1758,10 +1746,6 @@
 "9ad0ccff": {
 "de": "Kontakt",
 "en": "Contact Us"
-},
-"9b06fac1": {
-"de": "Dienstleistungen (geplant)",
-"en": "Services (Planned)"
 },
 "9cfa38f6": {
 "de": "Die 1. Säule verhindert, dass du ins Bodenlose fällst. Die 2. Säule leistet über deinen Arbeitgeber den Grossteil des Einkommensersatzes. Die 3. Säule ist die einzige, die du ganz selbst steuerst, und dort entscheidet sich die Höhe deines späteren Einkommens wirklich.",
@@ -1798,10 +1782,6 @@
 "a0984afd": {
 "de": "Wo wir stehen und wohin wir wollen",
 "en": "Where we are, and where we're headed"
-},
-"a0d9bbad": {
-"de": "Preise",
-"en": "Pricing"
 },
 "a0dcb460": {
 "de": "Die gesuchte Seite gibt es nicht oder sie ist umgezogen. Wir bringen dich zurück auf Kurs.",
@@ -1894,10 +1874,6 @@
 "a78b3dda": {
 "de": "Surava Capital ist ein unabhängiges Projekt für Finanzbildung und Marktkommentare. Nichts auf dieser Website stellt eine persönliche Anlage-, Steuer- oder Rechtsberatung oder ein Angebot für regulierte Finanzdienstleistungen dar. Anlagen sind mit Risiken verbunden, einschliesslich des möglichen Verlusts des eingesetzten Kapitals, und vergangene Wertentwicklungen sind keine Garantie für künftige Ergebnisse. Surava Capital ist noch nicht im Schweizer Beraterregister nach FIDLEG eingetragen und bietet derzeit keine persönliche Anlageberatung und keine Vermögensverwaltung an. Marktdaten stammen von öffentlichen Schnittstellen Dritter (Frankfurter, Weltbank) und können verzögert sein oder nachträglich angepasst werden.",
 "en": "Surava Capital is an independent financial education and market-commentary venture. Nothing on this website constitutes personalized investment, tax, or legal advice, or an offer to provide regulated financial services. Investing involves risk, including the possible loss of principal, and past performance does not guarantee future results. Surava Capital is not yet entered in the Swiss adviser register under FIDLEG and does not currently provide personal investment advice or portfolio management. Market data is sourced from third-party public APIs (Frankfurter, World Bank) and may be delayed or revised."
-},
-"a899a0d6": {
-"de": "Anlageberatung",
-"en": "Investment Advisory"
 },
 "a8d6a863": {
 "de": "Wer versteht, wie Anlegen funktioniert, trifft bessere Entscheidungen, mit oder ohne Berater. Kostenlos und ohne Fachjargon.",
@@ -2242,10 +2218,6 @@
 "c75cd3fb": {
 "de": "<span class=\"tb-head\"> <span class=\"tb-title\">Nächstes Unternehmen</span> <span class=\"tb-sub\">Trades auf das nächste Unternehmen im Fokus erscheinen hier.</span> </span> <span class=\"tb-next\">Als Nächstes</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
 "en": "<span class=\"tb-head\"> <span class=\"tb-title\">Next company</span> <span class=\"tb-sub\">Trades on the next company in our focus will appear here.</span> </span> <span class=\"tb-next\">Next</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
-},
-"c77760c3": {
-"de": "<a href=\"/education/\">Bildung</a> <a href=\"/markets/\">Märkte</a> <a href=\"/insights/\">Analysen</a> <a href=\"/about/\">Über uns</a> <a data-feature=\"pricing\" href=\"/parked/pricing.html\">Preise</a>",
-"en": "<a href=\"/education/\">Education</a> <a href=\"/markets/\">Markets</a> <a href=\"/insights/\">Insights</a> <a href=\"/about/\">About</a> <a data-feature=\"pricing\" href=\"/parked/pricing.html\">Pricing</a>"
 },
 "c77f8fe3": {
 "de": "Alles, was wir veröffentlichen, ist kostenlos und frei zugänglich. Am schnellsten erreichst du uns per E-Mail an info@suravacapital.ch.",
@@ -2902,10 +2874,6 @@
 "f5c58836": {
 "de": "Deshalb sind frühe Einzahlungen in die Säule 3a auch wichtiger, als der Steuerabzug allein vermuten lässt. Das Geld wird über Jahrzehnte angelegt, und zehn Jahre früher zu beginnen, bringt fürs Endguthaben viel mehr, als später pro Jahr mehr einzuzahlen.",
 "en": "This is also why starting Pillar 3a contributions early matters more than the tax deduction alone suggests. The money is invested over decades, and starting ten years earlier does far more for the final balance than contributing more per year later on."
-},
-"f64e56a0": {
-"de": "Finanzplanung",
-"en": "Financial Planning"
 },
 "f6a0d60d": {
 "de": "Änderungen dieser Erklärung",
