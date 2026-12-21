@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Das Schweizer Drei-Säulen-System, erklärt · Surava Capital</title>
-  <meta name="description" content="Wie AHV, Pensionskasse und Säule 3a die Altersvorsorge in der Schweiz finanzieren, in einfacher Sprache erklärt." />
+  <meta name="description" content="AHV, Pensionskasse und Säule 3a verständlich erklärt: was jede Säule leistet, was du zahlst, was du bekommst und was das in jungen Jahren für dich heisst. Mit den Zahlen für 2027." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
@@ -32,6 +32,16 @@
     font-size:0.95rem; line-height:1.6;
   }
   .pit-note strong { color:#1B2A3F; }
+  .bias-list { margin:0 0 20px; padding-left:0; list-style:none; }
+  .bias-list li { margin-bottom:18px; padding-left:20px; border-left:3px solid #E2E6EA; }
+  .bias-list strong { color:#1B2A3F; display:block; margin-bottom:4px; }
+  .plain-list { margin:0 0 20px; padding-left:20px; }
+  .plain-list li { margin-bottom:12px; font-size:1.06rem; line-height:1.7; color:#33404F; }
+  .plain-list strong { color:#1B2A3F; }
+  .fig-note { font-size:0.9rem !important; color:#56657A !important; margin:0 0 8px !important; }
+  .fig-table { width:100%; border-collapse:collapse; margin:8px 0 24px; font-size:0.98rem; }
+  .fig-table th, .fig-table td { text-align:left; padding:10px 12px 10px 0; border-bottom:1px solid #DCE1E6; vertical-align:top; }
+  .fig-table th { font-size:0.85rem; font-weight:600; color:#56657A; border-bottom-color:#1B2A3F; }
 </style>
 <!-- i18n:head --><link rel="alternate" hreflang="en" href="https://suravacapital.ch/education/retirement-planning/guide-three-pillar-system.html" /><link rel="alternate" hreflang="de" href="https://suravacapital.ch/de/education/retirement-planning/guide-three-pillar-system.html" /><link rel="alternate" hreflang="x-default" href="https://suravacapital.ch/education/retirement-planning/guide-three-pillar-system.html" /><!-- /i18n:head -->
 </head>
@@ -47,7 +57,7 @@
       </nav>
       <div class="nav-actions">
         <!-- i18n:toggle --><div class="lang-switch" data-lang="de" role="group" aria-label="Sprache"><a href="/education/retirement-planning/guide-three-pillar-system.html" hreflang="en" lang="en" onclick="try{localStorage.setItem('surava-lang','en')}catch(e){}">EN</a><a href="/de/education/retirement-planning/guide-three-pillar-system.html" hreflang="de" lang="de" class="is-active" aria-current="true" onclick="try{localStorage.setItem('surava-lang','de')}catch(e){}">DE</a></div><!-- /i18n:toggle -->
-        <a href="/de/contact/" class="btn btn-primary btn-sm">Kontakt</a>
+        <a href="/de/contact/#courses" class="btn btn-primary btn-sm">Kontakt</a>
         <button class="nav-toggle" aria-label="Navigation ein- und ausblenden">☰</button>
       </div>
     </div>
@@ -59,41 +69,63 @@
       <div class="breadcrumb"><a href="/de/education/">Bildung</a> / Altersvorsorge</div>
       <span class="tag">Altersvorsorge</span>
       <h1>Das Schweizer Drei-Säulen-System, erklärt</h1>
-      <p class="lead">Die Schweiz finanziert die Altersvorsorge über drei getrennte Systeme, die zusammenspielen, nicht über eines. Zu verstehen, wie sie zusammenpassen, ist das Nützlichste, was du lernen kannst, bevor du über deine eigene Vorsorge nachdenkst.</p>
-      <div class="article-meta">Guide &middot; 6 Min. Lesezeit</div>
-      <div class="ai-notice"><span class="ai-badge">KI-generiert (Claude) &middot; Test</span> Dieser Guide wurde als Test mit Claude, einem KI-Modell, geschrieben. Betrachte ihn als Entwurf, nicht als von uns geprüftes Material.</div>
+      <p class="lead">Deine Altersvorsorge in der Schweiz steht auf drei Säulen: dem Staat, deinem Arbeitgeber und dir selbst. Was jede davon leistet, was sie dich kostet und warum die dritte gerade in jungen Jahren am meisten zählt.</p>
+      <div class="article-meta"><span class="human-badge">Autor: Yves H&uuml;ppi</span> Aktualisiert Dez. 2026 &middot; Guide &middot; 7 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet</div>
     </div>
   </section>
 
-  <!-- ===== ARTICLE BODY ===== -->
   <section style="padding-top:0;">
     <div class="container article-body">
 
-      <h2>Warum drei Systeme statt einem</h2>
-      <p>Die meisten Länder finanzieren die Altersvorsorge über eine einzige staatliche Rente oder überlassen sie fast ganz dem privaten Sparen. Die Schweiz macht weder das eine noch das andere. Sie teilt die Aufgabe auf drei getrennte Systeme auf, die Säulen, jede mit eigenem Zweck und eigenem Risiko. Die Idee: Keine Säule muss alles allein leisten, und kein einzelner Ausfall kann deine Altersvorsorge auslöschen.</p>
+      <p class="fig-note">Alle Zahlen gelten ab dem 1. Januar 2027.</p>
 
-      <figure style="margin:32px 0;">
-        <img src="/assets/charts/de/three-pillar-system.png" alt="Diagramm des Schweizer Drei-Säulen-Systems: 1. Säule AHV/IV, 2. Säule berufliche Vorsorge BVG, 3. Säule private Vorsorge 3a/3b, zusammen das gesamte Einkommen im Ruhestand" style="width:100%; height:auto; border:1px solid #E2E6EA; border-radius:10px; display:block;" />
-        <figcaption style="margin-top:10px; font-size:0.85rem; color:#56657A;">Jede Säule hat eine andere Aufgabe. Zusammen sollen sie rund 60% oder mehr deines bisherigen Einkommens ersetzen.</figcaption>
+      <h2>Warum drei Säulen</h2>
+      <p>Die Schweiz verlässt sich im Alter nicht auf ein einziges System. Sie teilt die Aufgabe auf: Staat, Arbeitgeber und du selbst. Jeder Teil hat seine eigene Rolle, und zusammen tragen sie dein Einkommen, sobald du nicht mehr arbeitest.</p>
+      <figure style="margin:28px 0 32px;">
+        <img src="/assets/charts/de/three-pillar-temple.png" alt="Grafik eines Tempels: Das Dach trägt die Aufschrift «Dein Leben nach der Pensionierung» und ruht auf drei Säulen, I AHV, II BVG und III Privat" width="1254" height="830" style="width:100%; height:auto; display:block;" />
+        <figcaption style="margin-top:10px; font-size:0.85rem; color:#56657A;">Das Dach hält nur, wenn alle drei Säulen ihren Teil tragen.</figcaption>
       </figure>
+      <p>Die ersten beiden Säulen sollen zusammen rund 60 Prozent deines letzten Lohns ersetzen. Das ist das oft genannte Ziel, kein Versprechen. Alles darüber und jede Lücke darunter ist Sache der dritten Säule.</p>
 
-      <h2>1. Säule: die AHV, das Sicherheitsnetz für alle</h2>
-      <p>Die AHV (Alters- und Hinterlassenenversicherung), auf Französisch AVS, ist die staatliche Rente. Sie ist für alle obligatorisch, die in der Schweiz arbeiten, wird über Lohnbeiträge von Arbeitnehmenden und Arbeitgebern finanziert und funktioniert im Umlageverfahren: Die heute Erwerbstätigen finanzieren die heutigen Rentnerinnen und Rentner, nicht ihre eigene Zukunft.</p>
-      <p>Die 1. Säule soll den Existenzbedarf decken, nicht deinen Lebensstil. Die Rente ist nach oben begrenzt und hängt von deinen Beitragsjahren und deinem Durchschnittseinkommen ab, sie ist aber bewusst bescheiden. Ihre Aufgabe ist es, dass in der Schweiz niemand mit leeren Händen in Pension geht, nicht deinen Lohn zu ersetzen.</p>
+      <h2>1. Säule: die AHV, das Fundament für alle</h2>
+      <p>Die AHV (Alters- und Hinterlassenenversicherung) soll im Alter deinen Grundbedarf decken. Sie funktioniert im Umlageverfahren: Was die Erwerbstätigen heute einzahlen, geht direkt an die heutigen Rentnerinnen und Rentner. Du sparst hier also nicht in einen eigenen Topf.</p>
+      <ul class="plain-list">
+        <li><strong>Was du zahlst:</strong> 5,3 Prozent deines Lohns gehen an AHV, IV (Invalidenversicherung) und EO (Erwerbsersatz, zum Beispiel im Militärdienst). Dein Arbeitgeber legt noch einmal gleich viel drauf.</li>
+        <li><strong>Ab wann:</strong> Wenn du Geld verdienst, ab dem 1. Januar nach deinem 17. Geburtstag. Wenn nicht, zum Beispiel im Vollzeitstudium, ab dem 1. Januar nach deinem 20. Geburtstag. Dann zahlst du mindestens 541 Franken pro Jahr und musst dich selbst bei der Ausgleichskasse deines Wohnkantons anmelden.</li>
+        <li><strong>Was du bekommst:</strong> zwischen 1'280 und 2'560 Franken im Monat, wenn du jedes Jahr eingezahlt hast. Ehepaare erhalten zusammen höchstens 3'840 Franken. Seit Dezember 2026 kommt jedes Jahr im Dezember eine 13. AHV-Rente dazu.</li>
+      </ul>
+      <p>Jedes fehlende Beitragsjahr kürzt deine Rente lebenslang, um rund 2,3 Prozent pro Jahr. Ob bei dir alles stimmt, siehst du im individuellen Kontoauszug (IK-Auszug), den du kostenlos über <a href="https://www.ahv-iv.ch" target="_blank" rel="noopener">ahv-iv.ch</a> bestellen kannst.</p>
 
-      <h2>2. Säule: die berufliche Vorsorge, die die Hauptlast trägt</h2>
-      <p>Die 2. Säule, das BVG (Berufliche Vorsorge), auf Französisch LPP, ist die Pensionskasse, die an deinen Arbeitgeber gebunden ist. Sobald dein Lohn eine gesetzliche Schwelle überschreitet, müssen du und dein Arbeitgeber einen Prozentsatz davon in eine Pensionskasse einzahlen, die dieses Geld über dein Erwerbsleben hinweg anlegt.</p>
-      <p>Hier wird der Grossteil wirklich gespart. Zusammen sollen die 1. und 2. Säule rund 60 Prozent deines bisherigen Einkommens ersetzen, das ist die Richtgrösse der Schweizer Vorsorgepolitik. Wechselst du die Stelle, zieht dein Guthaben der 2. Säule mit: auf ein Freizügigkeitskonto oder in die Pensionskasse des neuen Arbeitgebers. Es verschwindet nicht.</p>
+      <h2>2. Säule: das BVG, deine Pensionskasse</h2>
+      <p>Die berufliche Vorsorge (BVG) läuft über deinen Arbeitgeber. Anders als bei der AHV sparst du hier dein eigenes Guthaben an, und zwar in einer Pensionskasse.</p>
+      <ul class="plain-list">
+        <li><strong>Wer dabei ist:</strong> Angestellte, die bei einem Arbeitgeber mehr als 23'040 Franken im Jahr verdienen. Darunter gibt es keine obligatorische Pensionskasse.</li>
+        <li><strong>Was versichert ist:</strong> nicht dein ganzer Lohn. Zuerst wird ein fester Betrag von 26'880 Franken abgezogen (der Koordinationsabzug), weil die AHV diesen Teil schon abdeckt.</li>
+        <li><strong>Ab wann gespart wird:</strong> Ab dem 1. Januar nach deinem 17. Geburtstag bist du gegen Tod und Invalidität versichert. Das Sparen fürs Alter beginnt erst mit 25.</li>
+        <li><strong>Wie viel hineinfliesst:</strong> gesetzlich mindestens 7 Prozent des versicherten Lohns ab 25, bis zu 18 Prozent ab 55. Dein Arbeitgeber zahlt mindestens die Hälfte. Viele Pensionskassen zahlen mehr als das Minimum ein.</li>
+        <li><strong>Was es abwirft:</strong> Der gesetzlich garantierte Zins auf dem obligatorischen Teil steigt 2027 von 1,25 auf 2 Prozent.</li>
+      </ul>
+      <p>Bei der Pensionierung wird dein Guthaben in eine lebenslange Rente umgewandelt. Für den obligatorischen Teil gilt ein Satz von 6,8 Prozent: Aus 100'000 Franken Guthaben werden 6'800 Franken Rente pro Jahr. Je nach Pensionskasse kannst du dir einen Teil stattdessen als Kapital auszahlen lassen. Wechselst du die Stelle, nimmst du dein Guthaben mit. Zwischen zwei Jobs wartet es auf einem Freizügigkeitskonto.</p>
 
       <h2>3. Säule: was du selbst aufbaust</h2>
-      <p>In der 3. Säule zählen deine eigenen Entscheidungen am meisten. Sie teilt sich in zwei Teile.</p>
-      <p><strong>Säule 3a</strong> ist steuerbegünstigtes privates Vorsorgesparen. Einzahlungen kannst du bis zu einem vom Bund festgelegten Jahresbetrag vom steuerbaren Einkommen abziehen, was sie zu einem der wirksamsten Wege macht, in der Schweiz Steuern zu sparen. Im Gegenzug ist das Geld gebunden: Vor der Pensionierung kannst du es grundsätzlich nicht beziehen, ausser in bestimmten Fällen wie dem Kauf von selbstgenutztem Wohneigentum oder der definitiven Auswanderung.</p>
-      <p><strong>Säule 3b</strong> ist normales privates Sparen und Anlegen, ohne besondere Steuervorteile, aber auch ohne Einschränkungen. Es ist einfach Geld, das du für die Zukunft zur Seite legst und anlegst, zusätzlich zur 3a oder an ihrer Stelle.</p>
+      <p>Die dritte Säule ist freiwillig und die einzige, die du vollständig selbst steuerst. Es gibt sie in zwei Formen.</p>
+      <p><strong>Die Säule 3a</strong> ist das gebundene Vorsorgesparen. Was du einzahlst, kannst du bis zu einem jährlichen Maximum vom steuerbaren Einkommen abziehen:</p>
+      <table class="fig-table">
+        <tr><th>Deine Situation</th><th>Maximum pro Jahr (2027)</th></tr>
+        <tr><td>Angestellt mit Pensionskasse</td><td>CHF 7'373</td></tr>
+        <tr><td>Ohne Pensionskasse, zum Beispiel selbständig</td><td>20% des Einkommens, höchstens CHF 36'864</td></tr>
+      </table>
+      <p>Dafür ist das Geld gebunden, und zwar bis frühestens fünf Jahre vor dem AHV-Referenzalter. Es gibt wenige Ausnahmen, etwa der Kauf von selbst bewohntem Wohneigentum, der Schritt in die Selbständigkeit oder die endgültige Auswanderung. In die 3a einzahlen kannst du nur mit AHV-pflichtigem Einkommen. Ein Lehrlingslohn zählt dazu.</p>
+      <p>Neu seit 2026: Hast du in einem Jahr weniger als das Maximum eingezahlt, kannst du diese Lücke später schliessen, bis zu zehn Jahre rückwirkend. Das gilt nur für Lücken ab 2025, erst nachdem du den vollen Betrag fürs laufende Jahr eingezahlt hast, und auch die Nachzahlung ist steuerlich abziehbar.</p>
+      <p>Innerhalb der 3a hast du die Wahl zwischen einem verzinsten Sparkonto und Fonds, die in Aktien und Obligationen investieren. Fonds können über Jahrzehnte mehr wachsen, aber unterwegs auch an Wert verlieren.</p>
+      <p><strong>Die Säule 3b</strong> ist alles andere, was du für später sparst oder anlegst: ein normales Sparkonto, ein ETF-Portfolio oder bestimmte Lebensversicherungen. Steuervorteile gibt es keine, dafür kannst du jederzeit über das Geld verfügen.</p>
 
-      <h2>Warum die Lücke zu deinen eigenen Zielen zählt</h2>
-      <p>60 Prozent Einkommensersatz sind eine vernünftige Untergrenze, aber selten das, was sich Menschen für den Ruhestand wünschen, besonders wenn du früher aufhören, mehr reisen oder einfach deinen Lebensstil ohne Einbusse halten willst. Genau diese Lücke zwischen dem, was die 1. und 2. Säule leisten, und dem, was du wirklich willst, soll die 3. Säule schliessen.</p>
-      <p>Deshalb sind frühe Einzahlungen in die Säule 3a auch wichtiger, als der Steuerabzug allein vermuten lässt. Das Geld wird über Jahrzehnte angelegt, und zehn Jahre früher zu beginnen, bringt fürs Endguthaben viel mehr, als später pro Jahr mehr einzuzahlen.</p>
-
+      <h2>Was das für dich in jungen Jahren heisst</h2>
+      <ul class="plain-list">
+        <li><strong>Im Studium ohne Job?</strong> Melde dich ab 20 bei der AHV an und zahl den Mindestbeitrag. Fehlende Jahre lassen sich später kaum noch nachholen.</li>
+        <li><strong>Unter 25?</strong> Der obligatorische Teil deiner Pensionskasse spart noch nicht fürs Alter. Die dritte Säule ist die einzige, in der dein Geld schon jetzt wachsen kann.</li>
+        <li><strong>Erster Lohn?</strong> Schon ein kleiner Betrag pro Jahr in die 3a summiert sich. Die Zeit leistet mehr als die Höhe des Betrags, wie unser Guide <a href="/de/education/investing-basics/guide-why-start-early.html">Warum früh starten mehr bringt</a> zeigt. Ausprobieren kannst du es mit unserem <a href="/de/education/retirement-planning/tool-growth-calculator.html">Wachstumsrechner</a>.</li>
+      </ul>
 
       <h2>Ein Hinweis für Eltern</h2>
       <p>Eltern können ihren Kindern etwas Wertvolleres geben als Geld: einen frühen Start und das Verständnis dafür, wie Geld funktioniert.</p>
@@ -106,13 +138,13 @@
 
       <aside class="tldr">
         <span class="tldr-label">Das Wichtigste</span>
-        <p>Die 1. Säule verhindert, dass du ins Bodenlose fällst. Die 2. Säule leistet über deinen Arbeitgeber den Grossteil des Einkommensersatzes. Die 3. Säule ist die einzige, die du ganz selbst steuerst, und dort entscheidet sich die Höhe deines späteren Einkommens wirklich.</p>
+        <p>Die AHV deckt den Grundbedarf, solange du jedes Jahr einzahlst. Die Pensionskasse spart über deinen Arbeitgeber, aber erst ab 25 und ab einem Mindestlohn. Die dritte Säule ist der einzige Teil, den du ganz selbst in der Hand hast, und je früher du beginnst, desto mehr Arbeit übernimmt die Zeit.</p>
       </aside>
 
       <aside class="article-disclaimer">
         <span class="article-disclaimer-label">Haftungsausschluss</span>
         <p>Dieser Artikel dient ausschliesslich der allgemeinen Bildung und Information. Er ist weder Anlage-, Steuer- oder Rechtsberatung noch eine Empfehlung zum Kauf oder Verkauf von Wertpapieren oder ein Angebot für regulierte Finanzdienstleistungen. Anlagen sind mit Risiken verbunden, einschliesslich des möglichen Verlusts des eingesetzten Kapitals, und vergangene Wertentwicklungen lassen keine Rückschlüsse auf künftige Ergebnisse zu. Die geäusserten Ansichten sind jene von Surava Capital.</p>
-        <p>Beitragsgrenzen, Schwellenwerte und Regeln für AHV, BVG und Säule 3a ändern regelmässig. Prüfe vor Entscheidungen immer die aktuellen Zahlen bei einer offiziellen Quelle (z. B. ahv-iv.ch) oder einer Fachperson.</p>
+        <p>Zahlen gemäss Bundesamt für Sozialversicherungen (BSV) und Informationsstelle AHV/IV, gültig ab 1. Januar 2027. Die Regeln ändern sich regelmässig. Prüfe die aktuellen Zahlen deshalb auf <a href="https://www.ahv-iv.ch" target="_blank" rel="noopener">ahv-iv.ch</a> oder bei einer Fachperson, bevor du Entscheidungen triffst.</p>
       </aside>
 
       <a href="/de/education/#retirement-planning" class="back-link">&larr; Zurück zu Bildung</a>
