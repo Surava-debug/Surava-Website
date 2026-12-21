@@ -3436,6 +3436,7 @@ body.pg .pg-toc { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6p
 body.pg .pg-toc span { font-size: .82rem; color: var(--color-ink-soft); }
 body.pg .pg-toc a { color: var(--color-ink); font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 body.pg .pg-intro + section { padding-top: 56px; }
+body.pg .pg-intro:not(:has(.pg-toc)) { padding-bottom: 56px; }
 html:has(body.pg) { scroll-padding-top: 90px; }
 /* section heads: thick line, big title, short line beside it */
 body.pg .pg-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 32px; padding-top: 16px; border-top: 2px solid var(--color-ink); margin: 0 0 28px; text-align: left; }
