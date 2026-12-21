@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261221b" />
+  <link rel="stylesheet" href="/css/style.css?v=20261221c" />
   <link rel="icon" type="image/png" href="/assets/brand/favicon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
@@ -23,7 +23,7 @@
 </script>
 <!-- i18n:head --><link rel="alternate" hreflang="en" href="https://suravacapital.ch/education/" /><link rel="alternate" hreflang="de" href="https://suravacapital.ch/de/education/" /><link rel="alternate" hreflang="x-default" href="https://suravacapital.ch/education/" /><!-- /i18n:head -->
 </head>
-<body>
+<body class="pg">
 
   <!-- ===== NAVBAR ===== -->
   <header class="navbar">
@@ -48,51 +48,18 @@
   </header>
 
   <!-- ===== HERO ===== -->
-  <section class="hero-page">
+  <section class="hero-page pg-intro">
     <div class="container">
-      <span class="tag">Bildung</span>
-      <h1>Finanzbildung für alle.</h1>
-      <p class="lead">Wer versteht, wie Anlegen funktioniert, trifft bessere Entscheidungen, mit oder ohne Berater. Kostenlos und ohne Fachjargon.</p>
-    </div>
-  </section>
-
-  <!-- ===== TOPIC CATEGORIES ===== -->
-  <section>
-    <div class="container">
-      <div class="section-head">
-        <span class="tag">Nach Thema stöbern</span>
-        <h2>Wo möchtest du anfangen?</h2>
-      </div>
-      <div class="grid grid-3">
-        <div class="card">
-          <div class="icon"><img src="/assets/icons/icon-behavioral-finance.svg" alt="" style="width:24px; height:24px; object-fit:contain;"></div>
-          <h3>Behavioral Finance</h3>
-          <p>Warum Anleger teure Fehler machen und welche Gewohnheiten dagegen helfen.</p>
-          <a href="#behavioral-finance" class="card-link" data-count-for="behavioral-finance">1 Guide →</a>
-        </div>
-        <div class="card">
-          <div class="icon"><img src="/assets/icons/icon-investing-basics.svg" alt="" style="width:24px; height:24px; object-fit:contain;"></div>
-          <h3>Grundlagen des Anlegens</h3>
-          <p>Die Kernthemen: Anlageklassen, Diversifikation, Indexfonds und wie Märkte wirklich funktionieren.</p>
-          <a href="#investing-basics" class="card-link" data-count-for="investing-basics">2 Guides →</a>
-        </div>
-        <div class="card">
-          <div class="icon"><img src="/assets/icons/icon-retirement-planning.svg" alt="" style="width:24px; height:24px; object-fit:contain;"></div>
-          <h3>Altersvorsorge</h3>
-          <p>Sparziele, das Drei-Säulen-System, AHV und das Einkommen im Ruhestand.</p>
-          <a href="#retirement-planning" class="card-link" data-count-for="retirement-planning">2 Guides, 1 Tool →</a>
-        </div>
-      </div>
+      <div class="pg-intro-row"><div class="pg-intro-txt"><h1>Finanzbildung für alle.</h1>
+      <p class="lead">Wer versteht, wie Anlegen funktioniert, trifft bessere Entscheidungen, mit oder ohne Berater. Kostenlos und ohne Fachjargon.</p></div><div class="pg-intro-pic"><img src="/assets/photos/education-students.webp" alt="Drei junge Menschen im Gespräch auf Bänken im Freien, eine Person arbeitet am Laptop" width="768" height="576" decoding="async"></div></div>
+      <nav class="pg-toc" aria-label="Auf dieser Seite"><span>Auf dieser Seite</span><a href="#behavioral-finance">Behavioral Finance</a><a href="#investing-basics">Grundlagen des Anlegens</a><a href="#retirement-planning">Altersvorsorge</a></nav>
     </div>
   </section>
 
   <!-- ===== BEHAVIORAL FINANCE ===== -->
   <section id="behavioral-finance" class="section-alt">
     <div class="container">
-      <div class="section-head left">
-        <span class="tag">Behavioral Finance</span>
-        <h2>Das grösste Risiko für dein Portfolio bist oft du selbst</h2>
-      </div>
+      <div class="pg-head"><h2>Behavioral Finance</h2><p>Das grösste Risiko für dein Portfolio bist oft du selbst</p></div>
       <div class="grid grid-3">
         <div class="article-card">
           <div class="thumb" role="img" aria-label="Eine junge Frau betrachtet ihr Spiegelbild im Badezimmerspiegel" style="background-image:url('/assets/photos/investor-in-the-mirror.jpg?v=3'); background-size:cover; background-position:center 35%;"></div>
@@ -101,7 +68,7 @@
             <div class="meta">Guide · 5 Min. Lesezeit</div>
             <h3>Der Anleger im Spiegel</h3>
             <p>Bestätigungsfehler, Verlustaversion, FOMO und Anchoring: drei Fehler, die ich bei mir selbst ertappt habe, und die Gewohnheiten, die helfen.</p>
-            <a href="/de/education/behavioral-finance/guide-investor-in-the-mirror.html" class="card-link">Guide lesen →</a>
+            <a href="/de/education/behavioral-finance/guide-investor-in-the-mirror.html" class="card-link">Guide lesen</a>
           </div>
         </div>
         <div class="article-card">
@@ -111,7 +78,7 @@
             <div class="meta">Guide · 4 Min. Lesezeit</div>
             <h3>Warum Finfluencer so überzeugend klingen</h3>
             <p>Sicherheit, sichtbarer Erfolg und der Algorithmus: warum Finanz-Influencer so überzeugend wirken, und fünf Fragen, um Information von einem Verkaufsgespräch zu unterscheiden.</p>
-            <a href="/de/education/behavioral-finance/guide-finfluencers.html" class="card-link">Guide lesen →</a>
+            <a href="/de/education/behavioral-finance/guide-finfluencers.html" class="card-link">Guide lesen</a>
           </div>
         </div>
         <div class="coming-soon-box coming-soon-single">
@@ -125,10 +92,7 @@
   <!-- ===== INVESTING BASICS ===== -->
   <section id="investing-basics">
     <div class="container">
-      <div class="section-head left">
-        <span class="tag">Grundlagen des Anlegens</span>
-        <h2>Neu beim Anlegen? Fang hier an</h2>
-      </div>
+      <div class="pg-head"><h2>Grundlagen des Anlegens</h2><p>Neu beim Anlegen? Fang hier an</p></div>
       <div class="grid grid-3">
         <div class="article-card">
           <div class="thumb" style="background-image:url('/assets/charts/de/chart-compounding-18-vs-25.jpg'); background-size:contain; background-repeat:no-repeat; background-position:center; background-color:#fff;"></div>
@@ -137,7 +101,7 @@
             <div class="meta">Guide · 6 Min. Lesezeit</div>
             <h3>Warum früh anfangen wichtiger ist als gross anfangen</h3>
             <p>Wie der Zinseszins funktioniert, was ein Start mit 18 statt 25 wert ist und was du vor dem Start klären solltest.</p>
-            <a href="/de/education/investing-basics/guide-why-start-early.html" class="card-link">Guide lesen →</a>
+            <a href="/de/education/investing-basics/guide-why-start-early.html" class="card-link">Guide lesen</a>
           </div>
         </div>
                 <div class="coming-soon-box coming-soon-single">
@@ -155,10 +119,7 @@
   <!-- ===== RETIREMENT PLANNING ===== -->
   <section id="retirement-planning" class="section-alt">
     <div class="container">
-      <div class="section-head left">
-        <span class="tag">Altersvorsorge</span>
-        <h2>Mit Zuversicht planen, in jeder Lebensphase</h2>
-      </div>
+      <div class="pg-head"><h2>Altersvorsorge</h2><p>Mit Zuversicht planen, in jeder Lebensphase</p></div>
       <div class="grid grid-3">
         <div class="article-card">
           <div class="body">
@@ -167,7 +128,7 @@
             <div class="meta">Tool</div>
             <h3>Rechner für dein Anlagewachstum</h3>
             <p>Sieh, was aus regelmässigem monatlichem Anlegen werden könnte und wie viel davon allein der Zinseszins beisteuert.</p>
-            <a href="/de/education/retirement-planning/tool-growth-calculator.html" class="card-link">Tool öffnen →</a>
+            <a href="/de/education/retirement-planning/tool-growth-calculator.html" class="card-link">Tool öffnen</a>
           </div>
         </div>
                 <div class="coming-soon-box coming-soon-single">
@@ -252,20 +213,5 @@
   </footer>
 
   <script src="/de/js/script.js?v=45aca511"></script>
-  <script>
-    // Topic cards: count the published guides and tools in each section (coming-soon cards are skipped)
-    document.querySelectorAll('[data-count-for]').forEach(function (link) {
-      var sec = document.getElementById(link.getAttribute('data-count-for'));
-      if (!sec) return;
-      var g = 0, t = 0;
-      sec.querySelectorAll('.article-card:not(.is-coming-soon) a.card-link[href]').forEach(function (a) {
-        if (/(^|\/)tool-[^\/]*$/.test(a.getAttribute('href'))) t++; else g++;
-      });
-      var parts = [];
-      if (g) parts.push(g + (g === 1 ? ' Guide' : ' Guides'));
-      if (t) parts.push(t + (t === 1 ? ' Tool' : ' Tools'));
-      if (parts.length) link.textContent = parts.join(', ') + ' \u2192';
-    });
-  </script>
 </body>
 </html>

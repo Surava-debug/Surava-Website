@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261221b" />
+  <link rel="stylesheet" href="/css/style.css?v=20261221c" />
   <link rel="icon" type="image/png" href="/assets/brand/favicon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
@@ -22,7 +22,7 @@
 </script>
 <!-- i18n:head --><link rel="alternate" hreflang="en" href="https://suravacapital.ch/contact/" /><link rel="alternate" hreflang="de" href="https://suravacapital.ch/de/contact/" /><link rel="alternate" hreflang="x-default" href="https://suravacapital.ch/contact/" /><!-- /i18n:head -->
 </head>
-<body>
+<body class="pg">
 
   <!-- ===== NAVBAR ===== -->
   <header class="navbar">
@@ -56,16 +56,16 @@
   </header>
 
   <!-- ===== HERO ===== -->
-  <section class="hero-page">
+  <section class="hero-page pg-intro">
     <div class="container">
-      <span class="tag">Contact</span>
-      <h1>Questions, feedback or ideas? Write to us.</h1>
-      <p class="lead">Send us a message and we will reply by email within 1–2 working days. Please note that we cannot give personal investment advice.</p>
+      <div class="pg-intro-txt"><h1>Questions, feedback or ideas? Write to us.</h1>
+      <p class="lead">Send us a message and we will reply by email within 1–2 working days. Please note that we cannot give personal investment advice.</p></div>
+      <nav class="pg-toc" aria-label="On this page"><span>On this page</span><a href="#message">Send us a message</a><a href="#other-ways">Other ways to reach us</a></nav>
     </div>
   </section>
 
   <!-- ===== CONTACT GRID ===== -->
-  <section>
+  <section id="message">
     <div class="container split">
       <div class="form-card">
         <h2 style="font-size:1.5rem;">Send us a message</h2>
@@ -95,12 +95,13 @@
             <textarea id="message" name="message" placeholder="Your message"></textarea>
           </div>
           <div class="h-captcha" data-captcha="true" style="margin-bottom:16px;"></div>
+          <p class="pg-form-note">We use your name and email only to answer your message. See our <a href="/legal/privacy.html">privacy policy</a>.</p>
           <button type="submit" class="btn btn-primary" style="width:100%;">Send message</button>
           <p id="form-note" style="display:none; margin-top:16px; color: var(--color-accent-dark); font-weight:600; font-size:0.9rem;"></p>
         </form>
       </div>
 
-      <div class="contact-info">
+      <div class="contact-info" id="other-ways">
         <div class="card scam-card">
           <h3>Beware of fake accounts</h3>
           <p>We never contact you first on WhatsApp, Telegram or social media, we do not manage money and we never ask you to transfer funds. Anyone who does is not us. Our only email address is info@suravacapital.ch.</p>

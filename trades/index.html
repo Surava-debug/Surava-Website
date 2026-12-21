@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261221b" />
+  <link rel="stylesheet" href="/css/style.css?v=20261221c" />
   <link rel="icon" type="image/png" href="/assets/brand/favicon.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
@@ -23,7 +23,7 @@
 </script>
 <!-- i18n:head --><link rel="alternate" hreflang="en" href="https://suravacapital.ch/trades/" /><link rel="alternate" hreflang="de" href="https://suravacapital.ch/de/trades/" /><link rel="alternate" hreflang="x-default" href="https://suravacapital.ch/trades/" /><!-- /i18n:head -->
 </head>
-<body>
+<body class="pg">
 
   <!-- ===== NAVBAR ===== -->
   <header class="navbar">
@@ -57,22 +57,18 @@
   </header>
 
   <!-- ===== HERO ===== -->
-  <section class="hero-page">
+  <section class="hero-page pg-intro">
     <div class="container">
-      <span class="tag">Trades</span>
-      <h1>Where our analysis meets real trades.</h1>
-      <p class="lead">We're students learning to read the markets. We trade on the signals we see in our own analysis, and we log every call here, right or wrong, to find out how well it actually works. A public experiment, not a recommendation.</p>
+      <div class="pg-intro-txt"><h1>Where our analysis meets real trades.</h1>
+      <p class="lead">We're students learning to read the markets. We trade on the signals we see in our own analysis, and we log every call here, right or wrong, to find out how well it actually works. A public experiment, not a recommendation.</p></div>
+      <nav class="pg-toc" aria-label="On this page"><span>On this page</span><a href="#journal">The journal</a><a href="#how-it-works">How this journal works</a></nav>
     </div>
   </section>
 
   <!-- ===== THE JOURNAL (filled in from js/trades.js) ===== -->
-  <section>
+  <section id="journal">
     <div class="container">
-      <div class="section-head left">
-        <span class="tag">The journal</span>
-        <h2>Every trade we have closed.</h2>
-        <p class="journal-intro">Straight from our broker's export, wins and losses alike. Traded as CFDs (leveraged contracts) on Trading 212. The move shown is the change in the share price in the trade's favour, before leverage and fees.</p>
-      </div>
+      <div class="pg-head"><h2>The journal</h2><p>Every trade we have closed.</p></div><p class="pg-note">Straight from our broker's export, wins and losses alike. Traded as CFDs (leveraged contracts) on Trading 212. The move shown is the change in the share price in the trade's favour, before leverage and fees.</p>
 
 
       <details class="trade-box trade-box-next" id="next-trades">
@@ -92,7 +88,7 @@
         <summary>
           <span class="tb-head">
             <span class="tb-title">Our Moderna trades</span>
-            <span class="tb-sub">Moderna was our company in focus from October to November 2026. Our coverage of it is over. <a href="/insights/insight-05-moderna-hazard-ratio.html">Read the analysis &rarr;</a></span>
+            <span class="tb-sub">Moderna was our company in focus from October to November 2026. Our coverage of it is over. <a href="/insights/insight-05-moderna-hazard-ratio.html">Read the analysis</a></span>
           </span>
           <span class="tb-past">Past focus</span>
           <span class="tb-count">4 trades</span>
@@ -120,7 +116,7 @@
         </div>
       </details>
 
-      <div class="journal-rules">
+      <div class="journal-rules" id="how-it-works">
         <h3>How this journal works</h3>
         <ul>
           <li><strong>Everything, not a selection.</strong> Every closed trade on the company in our focus goes in, losses included. Nothing gets deleted. The full list is available as a CSV <a href="/contact/">on request</a>.</li>

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261221b" />
+  <link rel="stylesheet" href="/css/style.css?v=20261221c" />
   <link rel="icon" type="image/png" href="/assets/brand/favicon.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
@@ -22,7 +22,7 @@
 </script>
 <!-- i18n:head --><link rel="alternate" hreflang="en" href="https://suravacapital.ch/markets/" /><link rel="alternate" hreflang="de" href="https://suravacapital.ch/de/markets/" /><link rel="alternate" hreflang="x-default" href="https://suravacapital.ch/markets/" /><!-- /i18n:head -->
 </head>
-<body>
+<body class="pg">
 
   <!-- ===== NAVBAR ===== -->
   <header class="navbar">
@@ -56,21 +56,18 @@
   </header>
 
   <!-- ===== HERO ===== -->
-  <section class="hero-page">
+  <section class="hero-page pg-intro">
     <div class="container">
-      <span class="tag">Markets</span>
-      <h1>The company we follow, and the economy in numbers.</h1>
-      <p class="lead">Context, not recommendations.</p>
+      <div class="pg-intro-txt"><h1>The company we follow, and the economy in numbers.</h1>
+      <p class="lead">Context, not recommendations.</p></div>
+      <nav class="pg-toc" aria-label="On this page"><span>On this page</span><a href="#in-focus">In focus</a><a href="#macro">Macro</a></nav>
     </div>
   </section>
 
   <!-- ===== COMPANY IN FOCUS ===== -->
-  <section>
+  <section id="in-focus">
     <div class="container">
-      <div class="section-head left">
-        <span class="tag">In focus</span>
-        <h2>The company in our focus</h2>
-      </div>
+      <div class="pg-head"><h2>In focus</h2><p>The company in our focus</p></div>
       <details class="trade-box trade-box-next" id="next-focus">
         <summary>
           <span class="tb-head">
@@ -88,7 +85,7 @@
         <summary>
           <span class="tb-head">
             <span class="tb-title">Moderna <span class="focus-ticker">NASDAQ: MRNA</span></span>
-            <span class="tb-sub">Moderna was our company in focus from October to November 2026. Our coverage of it is over. <a href="/insights/insight-07-moderna-q3-earnings.html">Read our last analysis &rarr;</a></span>
+            <span class="tb-sub">Moderna was our company in focus from October to November 2026. Our coverage of it is over. <a href="/insights/insight-07-moderna-q3-earnings.html">Read our last analysis</a></span>
           </span>
           <span class="tb-past">Past focus</span>
           <span class="tb-chev" aria-hidden="true"></span>
@@ -145,13 +142,10 @@
 
   <!-- ===== ECONOMY AT A GLANCE + ECONOMIC CALENDAR (side by side) ===== -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
-  <section class="econ-glance macro-row section-alt">
+  <section class="econ-glance macro-row section-alt" id="macro">
     <div class="container">
       <div class="macro-title-row">
-        <div class="section-head left macro-title">
-          <span class="tag">Macro</span>
-          <h2>Our look at the macro</h2>
-        </div>
+        <div class="pg-head"><h2>Macro</h2><p>Our look at the macro</p></div>
       <div class="macro-quotes">
         <span class="macro-quotes-label">Live prices</span>
         <!-- TradingView: WTI crude and silver, one widget each so phones can stack them -->

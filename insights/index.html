@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261221b" />
+  <link rel="stylesheet" href="/css/style.css?v=20261221c" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9474E9Z4GK"></script>
 <script>
@@ -19,7 +19,7 @@
 </script>
 <!-- i18n:head --><link rel="alternate" hreflang="en" href="https://suravacapital.ch/insights/" /><link rel="alternate" hreflang="de" href="https://suravacapital.ch/de/insights/" /><link rel="alternate" hreflang="x-default" href="https://suravacapital.ch/insights/" /><!-- /i18n:head -->
 </head>
-<body>
+<body class="pg">
 
   <!-- ===== NAVBAR ===== -->
   <header class="navbar">
@@ -53,22 +53,34 @@
   </header>
 
   <!-- ===== HERO ===== -->
-  <section class="hero-page">
+  <section class="hero-page pg-intro">
     <div class="container">
-      <span class="tag">Insights</span>
-      <h1>Our follow-up on Markets.</h1>
-      <p class="lead">The companies and macro stories from our Markets page, and what happened next.</p>
+      <div class="pg-intro-txt"><h1>Our follow-up on Markets.</h1>
+      <p class="lead">The companies and macro stories from our Markets page, and what happened next.</p></div>
+      <nav class="pg-toc" aria-label="On this page"><span>On this page</span><a href="#latest">Latest</a><a href="#company-in-focus">Company in focus</a><a href="#macro-analysis">Macro analysis</a></nav>
+    </div>
+  </section>
+
+  <!-- ===== LATEST ===== -->
+  <section id="latest">
+    <div class="container">
+      <div class="pg-head"><h2>Latest</h2></div>
+      <div class="pg-lead">
+        <div class="pg-lead-txt">
+          <p class="pg-meta">Company in focus &middot; 17 November 2026 &middot; 3 min read</p>
+          <h3><a href="/insights/insight-07-moderna-q3-earnings.html">Moderna Q3 2026: results and market reaction</a></h3>
+          <p>Analysts expected a loss of more than a dollar per share. Moderna earned 38 cents. Eleven days later, the stock traded below where it was before the report.</p>
+          <a class="pg-link" href="/insights/insight-07-moderna-q3-earnings.html">Read the analysis</a>
+        </div>
+        <figure class="pg-lead-fig"><a href="/insights/insight-07-moderna-q3-earnings.html"><img src="/assets/charts/moderna-q3-earnings.png?v=1" alt="Moderna share price from 21 October to 17 November 2026 in percent: down about 18% after the data leak, up to about 26% above the start around the Q3 report on 6 November, then about 6% below the start by 17 November" decoding="async"></a></figure>
+      </div>
     </div>
   </section>
 
   <!-- ===== THREAD 1: COMPANY IN FOCUS ARCHIVE (auto-filled from js/focus-archive.js) ===== -->
   <section id="company-in-focus" class="insights-thread">
     <div class="container">
-      <div class="section-head left">
-        <span class="tag">Company in focus</span>
-        <h2>Every company we have followed</h2>
-        <p class="focus-intro">The company in focus on our Markets page changes over time. This is the record of each one: why we started watching, and what happened.</p>
-      </div>
+      <div class="pg-head"><h2>Company in focus</h2><p>Every company we have followed</p></div><p class="pg-note">The company in focus on our Markets page changes over time. This is the record of each one: why we started watching, and what happened.</p>
       <div class="focus-grid" id="focus-archive-grid"></div>
     </div>
   </section>
@@ -76,11 +88,7 @@
   <!-- ===== THREAD 2: MACRO ANALYSIS (auto-filled from js/articles.js) ===== -->
   <section id="macro-analysis" class="section-alt insights-thread">
     <div class="container">
-      <div class="section-head left">
-        <span class="tag">Macro analysis</span>
-        <h2>Every macro piece we have written</h2>
-        <p class="focus-intro">Our articles on central banks, the economy and the world events moving markets. Newest first.</p>
-      </div>
+      <div class="pg-head"><h2>Macro analysis</h2><p>Every macro piece we have written</p></div><p class="pg-note">Our articles on central banks, the economy and the world events moving markets. Newest first.</p>
       <div class="focus-grid" id="macro-archive-grid"></div>
       <div class="see-further-wrap" id="macro-more-wrap" hidden>
         <button type="button" class="btn btn-secondary btn-sm" id="macro-more-btn" aria-expanded="false" aria-controls="macro-archive-grid">See further</button>
@@ -186,7 +194,7 @@
             (a.author ? '<div class="card-author"><span class="human-badge">Author: ' + esc(a.author) + '</span></div>' : '') +
             '<div class="focus-label">In short</div>' +
             '<p>' + esc(a.excerpt) + '</p>' +
-            '<a class="card-link" href="' + esc(a.url) + '">Read the article →</a>' +
+            '<a class="card-link" href="' + esc(a.url) + '">Read the article</a>' +
           '</article>';
       }).join('') +
       '<div class="focus-card focus-card-next"' + (articles.length >= SHOW ? ' data-extra hidden' : '') + '>' +

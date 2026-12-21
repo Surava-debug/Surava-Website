@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261221b" />
+  <link rel="stylesheet" href="/css/style.css?v=20261221c" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9474E9Z4GK"></script>
 <script>
@@ -20,7 +20,7 @@
 </script>
 <!-- i18n:head --><link rel="alternate" hreflang="en" href="https://suravacapital.ch/insights/" /><link rel="alternate" hreflang="de" href="https://suravacapital.ch/de/insights/" /><link rel="alternate" hreflang="x-default" href="https://suravacapital.ch/insights/" /><!-- /i18n:head -->
 </head>
-<body>
+<body class="pg">
 
   <!-- ===== NAVBAR ===== -->
   <header class="navbar">
@@ -45,22 +45,34 @@
   </header>
 
   <!-- ===== HERO ===== -->
-  <section class="hero-page">
+  <section class="hero-page pg-intro">
     <div class="container">
-      <span class="tag">Analysen</span>
-      <h1>Die Fortsetzung unserer Seite Märkte.</h1>
-      <p class="lead">Die Unternehmen und Makrothemen von unserer Seite Märkte und wie es danach weiterging.</p>
+      <div class="pg-intro-txt"><h1>Die Fortsetzung unserer Seite Märkte.</h1>
+      <p class="lead">Die Unternehmen und Makrothemen von unserer Seite Märkte und wie es danach weiterging.</p></div>
+      <nav class="pg-toc" aria-label="Auf dieser Seite"><span>Auf dieser Seite</span><a href="#latest">Neueste Analyse</a><a href="#company-in-focus">Unternehmen im Fokus</a><a href="#macro-analysis">Makroanalyse</a></nav>
+    </div>
+  </section>
+
+  <!-- ===== LATEST ===== -->
+  <section id="latest">
+    <div class="container">
+      <div class="pg-head"><h2>Neueste Analyse</h2></div>
+      <div class="pg-lead">
+        <div class="pg-lead-txt">
+          <p class="pg-meta">Unternehmen im Fokus &middot; 17. November 2026 &middot; 3 Min. Lesezeit</p>
+          <h3><a href="/de/insights/insight-07-moderna-q3-earnings.html">Moderna Q3 2026: Zahlen und Reaktion des Markts</a></h3>
+          <p>Analysten erwarteten einen Verlust von mehr als einem Dollar pro Aktie. Moderna verdiente 38 Cent. Elf Tage später lag die Aktie unter dem Kurs vor dem Bericht.</p>
+          <a class="pg-link" href="/de/insights/insight-07-moderna-q3-earnings.html">Zur Analyse</a>
+        </div>
+        <figure class="pg-lead-fig"><a href="/de/insights/insight-07-moderna-q3-earnings.html"><img src="/assets/charts/de/moderna-q3-earnings.png?v=1" alt="Aktienkurs von Moderna vom 21. Oktober bis 17. November 2026 in Prozent: rund 18% tiefer nach dem Daten-Leak, um den Q3-Bericht am 6. November rund 26% über dem Start, am 17. November rund 6% unter dem Start" decoding="async"></a></figure>
+      </div>
     </div>
   </section>
 
   <!-- ===== THREAD 1: COMPANY IN FOCUS ARCHIVE (auto-filled from js/focus-archive.js) ===== -->
   <section id="company-in-focus" class="insights-thread">
     <div class="container">
-      <div class="section-head left">
-        <span class="tag">Unternehmen im Fokus</span>
-        <h2>Alle Unternehmen, die wir verfolgt haben</h2>
-        <p class="focus-intro">Das Unternehmen im Fokus auf unserer Seite Märkte wechselt mit der Zeit. Hier ist das Archiv: warum wir jeweils hingeschaut haben und was passiert ist.</p>
-      </div>
+      <div class="pg-head"><h2>Unternehmen im Fokus</h2><p>Alle Unternehmen, die wir verfolgt haben</p></div><p class="pg-note">Das Unternehmen im Fokus auf unserer Seite Märkte wechselt mit der Zeit. Hier ist das Archiv: warum wir jeweils hingeschaut haben und was passiert ist.</p>
       <div class="focus-grid" id="focus-archive-grid"></div>
     </div>
   </section>
@@ -68,11 +80,7 @@
   <!-- ===== THREAD 2: MACRO ANALYSIS (auto-filled from js/articles.js) ===== -->
   <section id="macro-analysis" class="section-alt insights-thread">
     <div class="container">
-      <div class="section-head left">
-        <span class="tag">Makroanalyse</span>
-        <h2>Alle unsere Makroanalysen</h2>
-        <p class="focus-intro">Unsere Artikel zu Zentralbanken, Wirtschaft und Ereignissen, die die Märkte bewegen. Die neusten zuerst.</p>
-      </div>
+      <div class="pg-head"><h2>Makroanalyse</h2><p>Alle unsere Makroanalysen</p></div><p class="pg-note">Unsere Artikel zu Zentralbanken, Wirtschaft und Ereignissen, die die Märkte bewegen. Die neusten zuerst.</p>
       <div class="focus-grid" id="macro-archive-grid"></div>
       <div class="see-further-wrap" id="macro-more-wrap" hidden>
         <button type="button" class="btn btn-secondary btn-sm" id="macro-more-btn" aria-expanded="false" aria-controls="macro-archive-grid">Mehr anzeigen</button>
@@ -173,7 +181,7 @@
             (a.author ? '<div class="card-author"><span class="human-badge">Autor: ' + esc(a.author) + '</span></div>' : '') +
             '<div class="focus-label">Kurz gesagt</div>' +
             '<p>' + esc(a.excerpt) + '</p>' +
-            '<a class="card-link" href="' + esc(a.url) + '">Artikel lesen →</a>' +
+            '<a class="card-link" href="' + esc(a.url) + '">Artikel lesen</a>' +
           '</article>';
       }).join('') +
       '<div class="focus-card focus-card-next"' + (articles.length >= SHOW ? ' data-extra hidden' : '') + '>' +

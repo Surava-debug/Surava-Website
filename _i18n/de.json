@@ -95,6 +95,10 @@
 "de": "<a href=\"/legal/privacy.html\">Datenschutz</a> <a href=\"/legal/terms.html\">Nutzungsbedingungen</a> <a href=\"/legal/disclosures.html\">Rechtliche Hinweise</a>",
 "en": "<a href=\"/legal/privacy.html\">Privacy</a> <a href=\"/legal/terms.html\">Terms</a> <a href=\"/legal/disclosures.html\">Disclosures</a>"
 },
+"0788ee5d": {
+"de": "<span>Auf dieser Seite</span><a href=\"#in-focus\">Im Fokus</a><a href=\"#macro\">Makro</a>",
+"en": "<span>On this page</span><a href=\"#in-focus\">In focus</a><a href=\"#macro\">Macro</a>"
+},
 "07bcdb62": {
 "de": "Aktiv verwaltete Fonds werben damit, dass ein fähiger Manager den Markt schlagen kann, indem er bessere Aktien auswählt als der Durchschnitt. Einige schaffen das in einzelnen Jahren. Das Problem ist die Beständigkeit: Die grosse Mehrheit der aktiv verwalteten Fonds bleibt nach Gebühren langfristig hinter ihrem Vergleichsindex zurück, und es gibt keinen verlässlichen Weg, im Voraus zu erkennen, welcher Fonds die Ausnahme sein wird.",
 "en": "The pitch for actively managed funds is that a skilled manager can beat the market by picking better stocks than the average investor. Some do, in any given year. The problem is consistency: the vast majority of actively managed funds underperform their benchmark index over long periods, once fees are accounted for, and there is no reliable way to identify in advance which fund will be the exception."
@@ -118,6 +122,10 @@
 "097cbafd": {
 "de": "Fee-only-Modell",
 "en": "Fee-Only Model"
+},
+"09b35620": {
+"de": "<span>Auf dieser Seite</span><a href=\"#behavioral-finance\">Behavioral Finance</a><a href=\"#investing-basics\">Grundlagen des Anlegens</a><a href=\"#retirement-planning\">Altersvorsorge</a>",
+"en": "<span>On this page</span><a href=\"#behavioral-finance\">Behavioral Finance</a><a href=\"#investing-basics\">Investing Basics</a><a href=\"#retirement-planning\">Retirement Planning</a>"
 },
 "09d01cae": {
 "de": "Was du wirklich fragen solltest",
@@ -219,6 +227,10 @@
 "de": "&minus;0.51 Dollar",
 "en": "&minus;0.51 dollars"
 },
+"1289d2c7": {
+"de": "<span>Auf dieser Seite</span><a href=\"#roadmap\">Unsere Roadmap</a><a href=\"#founders\">Die Gründer</a>",
+"en": "<span>On this page</span><a href=\"#roadmap\">Our roadmap</a><a href=\"#founders\">The founders</a>"
+},
 "13505e01": {
 "de": "Früh anfangen funktioniert nur, wenn du investiert bleibst. Wer ein- und aussteigt, um schlechte Tage zu vermeiden, verpasst meist auch die besten Tage, und das ist teuer.",
 "en": "Starting early only works if you stay invested. Trying to jump in and out to avoid the bad days usually means missing the best days too, and that is expensive."
@@ -266,6 +278,10 @@
 "1851cbe5": {
 "de": "Über uns · Surava Capital",
 "en": "About — Surava Capital"
+},
+"18de0b47": {
+"de": "<span class=\"tb-head\"> <span class=\"tb-title\">Unsere Moderna-Trades</span> <span class=\"tb-sub\">Moderna war von Oktober bis November 2026 unser Unternehmen im Fokus. Unsere Berichterstattung dazu ist abgeschlossen. <a href=\"/insights/insight-05-moderna-hazard-ratio.html\">Zur Analyse</a></span> </span> <span class=\"tb-past\">Früherer Fokus</span> <span class=\"tb-count\">4 Trades</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
+"en": "<span class=\"tb-head\"> <span class=\"tb-title\">Our Moderna trades</span> <span class=\"tb-sub\">Moderna was our company in focus from October to November 2026. Our coverage of it is over. <a href=\"/insights/insight-05-moderna-hazard-ratio.html\">Read the analysis</a></span> </span> <span class=\"tb-past\">Past focus</span> <span class=\"tb-count\">4 trades</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
 },
 "19172e9e": {
 "de": "Einstieg",
@@ -723,6 +739,10 @@
 "de": "Das wahrscheinlichste Ergebnis ist die zweite Zeile: eine HR <strong>zwischen 0.56 und 0.65</strong>. Das wäre ein sehr gutes Medikament. Ob es für die Aktie gut genug ist, ist eine andere Frage.",
 "en": "The most likely outcome is the second row: an HR somewhere <strong>between 0.56 and 0.65</strong>. That would describe a very good drug. Whether it is good enough for the stock is a different question."
 },
+"3f08ba53": {
+"de": "<span class=\"pg-road-when\">Das Ziel</span><span class=\"pg-road-what\">Unabhängige Beratung auf Honorarbasis für junge Anleger</span>",
+"en": "<span class=\"pg-road-when\">The goal</span><span class=\"pg-road-what\">Independent, fee-only advice for young investors</span>"
+},
 "3fc23feb": {
 "de": "<strong>Säule 3a</strong> ist steuerbegünstigtes privates Vorsorgesparen. Einzahlungen kannst du bis zu einem vom Bund festgelegten Jahresbetrag vom steuerbaren Einkommen abziehen, was sie zu einem der wirksamsten Wege macht, in der Schweiz Steuern zu sparen. Im Gegenzug ist das Geld gebunden: Vor der Pensionierung kannst du es grundsätzlich nicht beziehen, ausser in bestimmten Fällen wie dem Kauf von selbstgenutztem Wohneigentum oder der definitiven Auswanderung.",
 "en": "<strong>Pillar 3a</strong> is tax-advantaged private retirement savings. Contributions are deductible from your taxable income up to an annual limit set by the federal government, which makes it one of the most efficient ways to reduce your tax bill in Switzerland. In exchange for that tax benefit, the money is restricted: you generally cannot withdraw it before retirement, except for specific cases like buying a primary home or emigrating permanently."
@@ -770,6 +790,10 @@
 "45be7fee": {
 "de": "Vermögenssteuer und Verrechnungssteuer, erklärt",
 "en": "Wealth Tax and Withholding Tax, Explained"
+},
+"4635195c": {
+"de": "<span>Auf dieser Seite</span><a href=\"#journal\">Das Journal</a><a href=\"#how-it-works\">So funktioniert dieses Journal</a>",
+"en": "<span>On this page</span><a href=\"#journal\">The journal</a><a href=\"#how-it-works\">How this journal works</a>"
 },
 "46cfc596": {
 "de": "In der Schweiz kannst du über mehrere Kontoarten sparen und anlegen, jede mit eigenen Regeln. Für jeden Teil deiner Ersparnisse die richtige zu wählen, ist wichtiger, als die meisten denken.",
@@ -902,6 +926,10 @@
 "53a3ad48": {
 "de": "Interesse an unseren Kursen",
 "en": "Interest in our courses"
+},
+"53c0b476": {
+"de": "Wir nutzen deinen Namen und deine E-Mail nur, um deine Nachricht zu beantworten. Mehr in unserer <a href=\"/legal/privacy.html\">Datenschutzerklärung</a>.",
+"en": "We use your name and email only to answer your message. See our <a href=\"/legal/privacy.html\">privacy policy</a>."
 },
 "53e7996d": {
 "de": "Unser Blick auf die Makrolage",
@@ -1046,6 +1074,10 @@
 "5d13b0dd": {
 "de": "Das Leck veränderte nur den Zeitpunkt, nicht das Resultat. Die Daten waren gut. Der Kursrückgang war eine klassische «Sell the News»-Reaktion: Anleger verkaufen, sobald lang erwartete gute Nachrichten eintreffen, besonders nach einer Rally von über 500% seit Jahresbeginn. Jetzt zählen die Q3-Ergebnisse vom 6. November.",
 "en": "The leak only moved the timing, not the result. The data was good. The price drop was a classic &ldquo;sell the news&rdquo; reaction: investors sell as soon as long-awaited good news arrives, especially after a rally of over 500% since the start of the year. What matters now are the Q3 results on 6 November."
+},
+"5ddb74e9": {
+"de": "<span>Auf dieser Seite</span><a href=\"#latest\">Neueste Analyse</a><a href=\"#company-in-focus\">Unternehmen im Fokus</a><a href=\"#macro-analysis\">Makroanalyse</a>",
+"en": "<span>On this page</span><a href=\"#latest\">Latest</a><a href=\"#company-in-focus\">Company in focus</a><a href=\"#macro-analysis\">Macro analysis</a>"
 },
 "5e23a1cf": {
 "de": "Die meisten Anlagefehler entstehen nicht aus Mangel an Informationen. Sie entstehen aus vorhersehbaren, gut dokumentierten Mustern, wie Menschen unter Unsicherheit denken.",
@@ -1483,6 +1515,10 @@
 "de": "Die Zahlen vom Samstag",
 "en": "Saturday's numbers"
 },
+"7e439c35": {
+"de": "Auf dieser Seite",
+"en": "On this page"
+},
 "7e50af18": {
 "de": "Wer einen ganzen Index kauft, ist automatisch über alle Unternehmen darin diversifiziert. Hat ein Unternehmen im SMI ein schreckliches Jahr, ist sein Gewicht im Index klein genug, dass es nicht deine ganze Anlage versenkt. Du wettest nie auf das Schicksal eines einzelnen Unternehmens, sondern auf die gemeinsame Entwicklung eines ganzen Marktes.",
 "en": "Buying an entire index also means you are automatically diversified across every company in it. If one company in the SMI has a terrible year, its weight in the index is small enough that it does not sink your entire investment. You are never betting on a single company's fortune, you are betting on the combined performance of an entire market."
@@ -1683,6 +1719,10 @@
 "de": "Jede Säule hat eine andere Aufgabe. Zusammen sollen sie rund 60% oder mehr deines bisherigen Einkommens ersetzen.",
 "en": "Each pillar has a different job. Together, they are designed to replace roughly 60% or more of your pre-retirement income."
 },
+"8e4bf6d9": {
+"de": "<span class=\"pg-road-when\">Als Nächstes</span><span class=\"pg-road-what\">Studium, CFA und FIDLEG-Registrierung</span>",
+"en": "<span class=\"pg-road-when\">Next</span><span class=\"pg-road-what\">Studies, CFA and FIDLEG registration</span>"
+},
 "8e9f75cd": {
 "de": "1 Guide →",
 "en": "1 guide →"
@@ -1746,6 +1786,10 @@
 "930ec2d7": {
 "de": "Mehr anzeigen",
 "en": "See further"
+},
+"9430b78a": {
+"de": "<span class=\"pg-road-when\">Als Nächstes</span><span class=\"pg-road-what\">Eine lange, öffentliche Bilanz unserer Analysen</span>",
+"en": "<span class=\"pg-road-when\">Next</span><span class=\"pg-road-what\">A long public record of our analysis</span>"
 },
 "944b8395": {
 "de": "Die Verrechnungssteuer ist eine Steuer von 35 Prozent, die direkt an der Quelle von Dividenden und Zinsen Schweizer Unternehmen und Banken abgezogen wird. Anders als die Vermögenssteuer ist sie dazu gedacht, zurückgefordert zu werden: Ihr ursprünglicher Zweck ist es, Steuerhinterziehung zu verhindern, nicht Personen mit Wohnsitz in der Schweiz dauerhaft mit 35 Prozent zu besteuern.",
@@ -1951,6 +1995,10 @@
 "de": "Alle unsere Makroanalysen",
 "en": "Every macro piece we have written"
 },
+"a565909e": {
+"de": "Tool öffnen",
+"en": "Open tool"
+},
 "a5fa5dd4": {
 "de": "Moderna übertraf die Prognosen mit einem überraschenden Q3-Gewinn, doch die Aktie steht heute tiefer als vor den Zahlen. Was das Quartal antrieb, warum der Sprung verpuffte und warum es kein Short Squeeze war.",
 "en": "Moderna beat forecasts with a surprise Q3 profit, yet the stock now trades below its pre-earnings level. What drove the quarter, why the jump faded, and why it was not a short squeeze."
@@ -2042,6 +2090,10 @@
 "ab704ed1": {
 "de": "Starker Kurssturz, &minus;30 bis 40%",
 "en": "Sharp gap down, &minus;30 to 40%"
+},
+"aba5c8de": {
+"de": "<span class=\"tb-head\"> <span class=\"tb-title\">Moderna <span class=\"focus-ticker\">NASDAQ: MRNA</span></span> <span class=\"tb-sub\">Moderna war von Oktober bis November 2026 unser Unternehmen im Fokus. Unsere Berichterstattung dazu ist abgeschlossen. <a href=\"/insights/insight-07-moderna-q3-earnings.html\">Zu unserer letzten Analyse</a></span> </span> <span class=\"tb-past\">Früherer Fokus</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
+"en": "<span class=\"tb-head\"> <span class=\"tb-title\">Moderna <span class=\"focus-ticker\">NASDAQ: MRNA</span></span> <span class=\"tb-sub\">Moderna was our company in focus from October to November 2026. Our coverage of it is over. <a href=\"/insights/insight-07-moderna-q3-earnings.html\">Read our last analysis</a></span> </span> <span class=\"tb-past\">Past focus</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
 },
 "abd3cb7a": {
 "de": "Die 2. Säule, das BVG (Berufliche Vorsorge), auf Französisch LPP, ist die Pensionskasse, die an deinen Arbeitgeber gebunden ist. Sobald dein Lohn eine gesetzliche Schwelle überschreitet, müssen du und dein Arbeitgeber einen Prozentsatz davon in eine Pensionskasse einzahlen, die dieses Geld über dein Erwerbsleben hinweg anlegt.",
@@ -2459,6 +2511,10 @@
 "de": "1.31 Milliarden Dollar",
 "en": "1.31 billion dollars"
 },
+"cf34ec51": {
+"de": "Guide lesen",
+"en": "Read guide"
+},
 "cf3e3b49": {
 "de": "<span class=\"rn-num\" aria-hidden=\"true\">2</span><span class=\"rn-text\">Mit KI-Unterstützung (<strong>Claude</strong>) ausgearbeitet und übersetzt</span>",
 "en": "<span class=\"rn-num\" aria-hidden=\"true\">2</span><span class=\"rn-text\">Expanded with AI assistance (<strong>Claude</strong>)</span>"
@@ -2687,6 +2743,10 @@
 "de": "Zu den Guides",
 "en": "Discover the guides"
 },
+"decd7ca8": {
+"de": "Neueste Analyse",
+"en": "Latest"
+},
 "df168a53": {
 "de": "In der Schweiz zuhause und fasziniert von Märkten und davon, wie Geld funktioniert. Wir erklären es in einfacher Sprache, sagen, wo wir selbst noch lernen, und geben keine Anlageberatung.",
 "en": "Based in Switzerland and hooked on markets and how money works. We explain it in plain language, say when we're still learning, and don't give investment advice."
@@ -2722,6 +2782,10 @@
 "e262d5fe": {
 "de": "Kurze Freude gegen langfristige Freiheit",
 "en": "Temporary satisfaction versus long-term freedom"
+},
+"e2a6dcfb": {
+"de": "<span class=\"pg-road-when\">Heute</span><span class=\"pg-road-what\">Wir bauen öffentlich auf</span>",
+"en": "<span class=\"pg-road-when\">Today</span><span class=\"pg-road-what\">Building in the open</span>"
 },
 "e342b6fa": {
 "de": "Letzte Aktualisierung: 4. November 2026. Übersetzung aus dem Englischen; massgebend ist die englische Fassung.",
@@ -2762,6 +2826,10 @@
 "e5b7508b": {
 "de": "Die Zahlen oben stammen aus einer viel zitierten Analyse von J.P. Morgan zum S&amp;P 500, dem Index der 500 grossen US-Unternehmen, über die 20 Jahre bis Ende 2024. Wer durchgehend investiert blieb, machte aus 10'000 Dollar rund 71'750 Dollar. Wer nur die 10 besten Einzeltage verpasste, hatte am Ende weniger als die Hälfte davon. Der Grund: Ein grosser Teil der besten Börsentage liegt sehr nahe bei den schlechtesten, oft in derselben unruhigen Phase. Das ergibt Sinn: Starke Erholungen entstehen oft gerade deshalb, weil die Stimmung kurz zuvor so schlecht war. Wer im beängstigenden Teil eines Einbruchs verkauft und wieder einsteigen will, sobald es sich sicherer anfühlt, verpasst häufig den stärksten Teil der Erholung, denn der kommt, bevor es sich wieder sicher anfühlt.",
 "en": "The figures above come from a widely-cited J.P. Morgan analysis of the S&amp;P 500, the index of 500 large US companies, over the 20 years to the end of 2024. An investor who stayed fully invested turned $10,000 into roughly $71,750. One who missed only the 10 single best days ended with less than half that. The reason is that a large share of a market's best days tend to cluster very close to its worst days, often within the same volatile stretch. This makes intuitive sense: sharp rebounds often happen precisely because sentiment was so negative just before. An investor who sells during the scary part of a downturn, intending to buy back in once things feel safer, frequently ends up missing the sharpest part of the recovery, because it happens before things feel safe again."
+},
+"e5cfbbbf": {
+"de": "<span class=\"pg-road-when\">Heute</span><span class=\"pg-road-what\">Ein Geldkurs für Kinder und Jugendliche</span>",
+"en": "<span class=\"pg-road-when\">Today</span><span class=\"pg-road-what\">A money course for kids and teens</span>"
 },
 "e5e8caea": {
 "de": "Alle Anlagen sind mit Risiken verbunden, einschliesslich des möglichen Verlusts des eingesetzten Kapitals. Diversifikation und Vermögensaufteilung sichern weder Gewinne noch schützen sie vor Verlusten. Vergangene Wertentwicklungen lassen keine Rückschlüsse auf künftige Ergebnisse zu, und es gibt keine Garantie, dass eine Anlagestrategie ihre Ziele erreicht.",
@@ -2882,6 +2950,10 @@
 "ee0ab639": {
 "de": "<strong>Patienten in früheren Stadien:</strong> ob er auch bei weniger fortgeschrittenem Krebs wirkt, denn diese Gruppe macht einen grossen Teil des Marktes aus.",
 "en": "<strong>Earlier-stage patients:</strong> whether it also works for people whose cancer was less advanced, since they make up a big part of the market."
+},
+"ee0dac23": {
+"de": "<span>Auf dieser Seite</span><a href=\"#message\">Schick uns eine Nachricht</a><a href=\"#other-ways\">Weitere Kontaktwege</a>",
+"en": "<span>On this page</span><a href=\"#message\">Send us a message</a><a href=\"#other-ways\">Other ways to reach us</a>"
 },
 "ee1041fd": {
 "de": "Wo unsere Analyse auf echte Trades trifft.",
