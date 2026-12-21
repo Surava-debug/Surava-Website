@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261221e" />
+  <link rel="stylesheet" href="/css/style.css?v=20261221f" />
   <link rel="icon" type="image/png" href="/assets/brand/favicon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
@@ -23,7 +23,7 @@
 </script>
 <!-- i18n:head --><link rel="alternate" hreflang="en" href="https://suravacapital.ch/" /><link rel="alternate" hreflang="de" href="https://suravacapital.ch/de/" /><link rel="alternate" hreflang="x-default" href="https://suravacapital.ch/" /><!-- /i18n:head -->
 </head>
-<body>
+<body class="pg">
 
   <!-- ===== NAVBAR ===== -->
   <header class="navbar">
@@ -48,53 +48,85 @@
   </header>
 
   <!-- ===== HOMEPAGE (editorial layout) ===== -->
-  <main class="ed">
-    <div class="container">
-      <p class="ed-strap">Kostenlose Finanzbildung und Marktanalysen, geschrieben von Studierenden aus dem Zürcher Oberland.</p>
-
-      <section class="ed-lead">
-        <div class="ed-lead-txt">
-          <p class="ed-meta">Unternehmen im Fokus &middot; 17. November 2026 &middot; 3 Min. Lesezeit</p>
-          <h1><a href="/de/insights/insight-07-moderna-q3-earnings.html">Moderna Q3 2026: Zahlen und Reaktion des Markts</a></h1>
-          <p class="ed-dek">Analysten erwarteten einen Verlust von mehr als einem Dollar pro Aktie. Moderna verdiente 38 Cent. Elf Tage später lag die Aktie unter dem Kurs vor dem Bericht.</p>
-          <a class="ed-link" href="/de/insights/insight-07-moderna-q3-earnings.html">Zur Analyse</a>
+  <main class="home">
+    <!-- ===== OPENER: education first ===== -->
+    <section class="hero-page pg-intro">
+      <div class="container">
+        <div class="pg-intro-row">
+          <div class="pg-intro-txt">
+            <h1>Dein Einstieg ins Investieren.</h1>
+            <p class="lead">Klare Guides und ehrliche Analysen, für alle, die gerade anfangen.</p>
+            <div class="home-cta"><a class="btn btn-primary" href="/de/education/">Hier starten</a><a class="pg-link" href="/de/insights/">Zur Analyse</a></div>
+          </div>
+          <div class="pg-intro-pic"><img src="/assets/photos/education-students.webp" alt="Drei junge Menschen im Gespräch auf Bänken im Freien, eine Person arbeitet am Laptop" width="768" height="576" decoding="async"></div>
         </div>
-        <figure class="ed-lead-fig">
-          <a href="/de/insights/insight-07-moderna-q3-earnings.html"><img src="/assets/charts/de/moderna-q3-earnings.png?v=1" alt="Aktienkurs von Moderna vom 21. Oktober bis 17. November 2026 in Prozent: rund 18% tiefer nach dem Daten-Leak, um den Q3-Bericht am 6. November rund 26% über dem Start, am 17. November rund 6% unter dem Start" loading="eager" decoding="async"></a>
-          <figcaption>Moderna, 21. Oktober bis 17. November 2026, Veränderung in Prozent.</figcaption>
-        </figure>
-      </section>
+      </div>
+    </section>
 
-      <section class="ed-row" aria-label="Weitere Analysen und Ratgeber">
-        <article>
-          <p class="ed-meta">Unternehmen im Fokus &middot; 30. Oktober 2026</p>
-          <h2><a href="/de/insights/insight-06-moderna-conclusion.html">Das Leak, das Moderna zwei Tage zu früh bewegte</a></h2>
-          <p>Die Melanom-Daten sickerten vor der Konferenz durch, und der Ausverkauf begann früher. Unser Fazit zum Leak und zu den Zahlen.</p>
-        </article>
-        <article>
-          <p class="ed-meta">Unternehmen im Fokus &middot; 21. Oktober 2026</p>
-          <h2><a href="/de/insights/insight-05-moderna-hazard-ratio.html">Der Krebsimpfstoff wirkt. Reicht das für Modernas Aktie?</a></h2>
-          <p>Die wichtigste Zahl der Phase-3-Studie einfach erklärt, und warum gute Daten einen hohen Aktienkurs trotzdem enttäuschen können.</p>
-        </article>
-        <article>
-          <p class="ed-meta">Ratgeber &middot; Verhaltensökonomie</p>
-          <h2><a href="/de/education/behavioral-finance/guide-investor-in-the-mirror.html">Der Anleger im Spiegel</a></h2>
-          <p>Bestätigungsfehler, Verlustaversion und FOMO: drei häufige Fehler und einfache Gewohnheiten, mit denen du sie bei dir selbst erkennst.</p>
-        </article>
-      </section>
-
-      <section class="ed-basics">
-        <div class="ed-basics-head"><h2>Starte mit den Grundlagen</h2><a href="/de/education/"><img src="/assets/photos/education-students.webp" alt="Drei junge Menschen im Gespräch auf Bänken im Freien, eine Person arbeitet am Laptop" width="768" height="576" loading="lazy" decoding="async"></a></div>
-        <div class="ed-list">
-          <a href="/de/education/#investing-basics"><span>Grundlagen des Investierens</span><span>Warum früh beginnen mehr bringt als gross beginnen</span></a> <a href="/de/education/#retirement-planning"><span>Vorsorge</span><span>Ein Rechner für regelmässiges monatliches Investieren</span></a> <a href="/de/education/#behavioral-finance"><span>Verhaltensökonomie</span><span>Unsere eigenen Fehler, und warum Finfluencer überzeugen</span></a>
+    <!-- ===== EDUCATION ===== -->
+    <section id="guides">
+      <div class="container">
+        <div class="pg-head"><h2>Starte mit den Grundlagen</h2><p>Kostenlose Guides dazu, wie Investieren funktioniert, ohne Fachchinesisch.</p></div>
+        <div class="pg-grid">
+          <article>
+            <a href="/de/education/behavioral-finance/guide-investor-in-the-mirror.html"><img src="/assets/photos/investor-in-the-mirror.jpg?v=3" alt="Eine junge Frau betrachtet ihr Spiegelbild im Badezimmerspiegel" loading="lazy" decoding="async"></a>
+            <p class="pg-meta">Guide &middot; Verhaltensökonomie &middot; 5 Min. Lesezeit</p>
+            <h3><a href="/de/education/behavioral-finance/guide-investor-in-the-mirror.html">Der Anleger im Spiegel</a></h3>
+            <p>Bestätigungsfehler, Verlustaversion und FOMO: drei häufige Fehler und einfache Gewohnheiten, mit denen du sie bei dir selbst erkennst.</p>
+          </article>
+          <article>
+            <a href="/de/education/investing-basics/guide-why-start-early.html"><img class="is-chart" src="/assets/charts/de/chart-compounding-18-vs-25.jpg" alt="Grafik: ein Portfolio mit Start mit 18 im Vergleich zu einem mit Start mit 25" loading="lazy" decoding="async"></a>
+            <p class="pg-meta">Guide &middot; Grundlagen des Anlegens &middot; 6 Min. Lesezeit</p>
+            <h3><a href="/de/education/investing-basics/guide-why-start-early.html">Warum früh anfangen wichtiger ist als gross anfangen</a></h3>
+            <p>Wie der Zinseszins funktioniert, was ein Start mit 18 statt 25 wert ist und was du vor dem Start klären solltest.</p>
+          </article>
+          <article>
+            <a href="/de/education/behavioral-finance/guide-finfluencers.html"><img src="/assets/photos/finfluencer-desk.webp" alt="Ein junger Anleger mit Kopfhörern am Schreibtisch, der auf dem Laptop ein Trading-Video schaut" loading="lazy" decoding="async"></a>
+            <p class="pg-meta">Guide &middot; Verhaltensökonomie &middot; 4 Min. Lesezeit</p>
+            <h3><a href="/de/education/behavioral-finance/guide-finfluencers.html">Warum Finfluencer so überzeugend klingen</a></h3>
+            <p>Selbstsicherheit, sichtbarer Erfolg und der Algorithmus, und fünf Fragen, mit denen du Information von Verkaufsgespräch unterscheidest.</p>
+          </article>
         </div>
-      </section>
+        <div class="home-more">
+          <a class="pg-link" href="/de/education/">Zu den Guides</a>
+          <p>Für Eltern: Wir bauen Präsenzkurse für Kinder und Jugendliche auf.</p>
+        </div>
+      </div>
+    </section>
 
-      <section class="ed-about">
+    <!-- ===== LATEST ANALYSIS ===== -->
+    <section id="analysis" class="section-alt">
+      <div class="container">
+        <div class="pg-head"><h2>Neueste Analysen</h2><p>Die Unternehmen, die wir verfolgen, und was danach passiert ist.</p></div>
+        <div class="pg-lead">
+          <div class="pg-lead-txt">
+            <p class="pg-meta">Unternehmen im Fokus &middot; 17. November 2026 &middot; 3 Min. Lesezeit</p>
+            <h3><a href="/de/insights/insight-07-moderna-q3-earnings.html">Moderna Q3 2026: Zahlen und Reaktion des Markts</a></h3>
+            <p>Analysten erwarteten einen Verlust von mehr als einem Dollar pro Aktie. Moderna verdiente 38 Cent. Elf Tage später lag die Aktie unter dem Kurs vor dem Bericht.</p>
+            <a class="pg-link" href="/de/insights/insight-07-moderna-q3-earnings.html">Zur Analyse</a>
+          </div>
+          <figure class="pg-lead-fig"><a href="/de/insights/insight-07-moderna-q3-earnings.html"><img src="/assets/charts/de/moderna-q3-earnings.png?v=1" alt="Aktienkurs von Moderna vom 21. Oktober bis 17. November 2026 in Prozent: rund 18% tiefer nach dem Daten-Leak, um den Q3-Bericht am 6. November rund 26% über dem Start, am 17. November rund 6% unter dem Start" loading="lazy" decoding="async"></a></figure>
+        </div>
+        <div class="home-earlier">
+          <article>
+            <p class="pg-meta">Unternehmen im Fokus &middot; 30. Oktober 2026</p>
+            <h3><a href="/de/insights/insight-06-moderna-conclusion.html">Das Leak, das Moderna zwei Tage zu früh bewegte</a></h3>
+          </article>
+          <article>
+            <p class="pg-meta">Unternehmen im Fokus &middot; 21. Oktober 2026</p>
+            <h3><a href="/de/insights/insight-05-moderna-hazard-ratio.html">Der Krebsimpfstoff wirkt. Reicht das für Modernas Aktie?</a></h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHO WE ARE ===== -->
+    <section>
+      <div class="container home-about">
         <p>Gemacht von Studierenden, die ihre Überlegungen vor dem Trade aufschreiben, und danach, was passiert ist.</p>
-        <div class="ed-about-links"><a class="ed-link" href="/de/trades/">Zum Trade-Journal</a><a class="ed-link" href="/de/about/">Über uns</a></div>
-      </section>
-    </div>
+        <div><a class="pg-link" href="/de/trades/">Zum Trade-Journal</a><a class="pg-link" href="/de/about/">Über uns</a></div>
+      </div>
+    </section>
   </main>
 
   <!-- ===== FOOTER ===== -->

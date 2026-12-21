@@ -95,6 +95,10 @@
 "de": "<a href=\"/legal/privacy.html\">Datenschutz</a> <a href=\"/legal/terms.html\">Nutzungsbedingungen</a> <a href=\"/legal/disclosures.html\">Rechtliche Hinweise</a>",
 "en": "<a href=\"/legal/privacy.html\">Privacy</a> <a href=\"/legal/terms.html\">Terms</a> <a href=\"/legal/disclosures.html\">Disclosures</a>"
 },
+"071d46bc": {
+"de": "Die Unternehmen, die wir verfolgen, und was danach passiert ist.",
+"en": "The companies we follow, and what happened next."
+},
 "0788ee5d": {
 "de": "<span>Auf dieser Seite</span><a href=\"#in-focus\">Im Fokus</a><a href=\"#macro\">Makro</a>",
 "en": "<span>On this page</span><a href=\"#in-focus\">In focus</a><a href=\"#macro\">Macro</a>"
@@ -695,6 +699,10 @@
 "de": "Unsere Artikel zu Zentralbanken, Wirtschaft und Ereignissen, die die Märkte bewegen. Die neusten zuerst.",
 "en": "Our articles on central banks, the economy and the world events moving markets. Newest first."
 },
+"39329ca0": {
+"de": "Grafik: ein Portfolio mit Start mit 18 im Vergleich zu einem mit Start mit 25",
+"en": "Chart comparing a portfolio started at 18 with one started at 25"
+},
 "39e88f3e": {
 "de": "Auf das Wachstum deines Portfolios ausgerichtet, aber die Beratung verdient an CHF 500'000 mehr als an CHF 100'000, unabhängig vom Aufwand, und verdient meist weiter, ob in diesem Jahr neu beraten wurde oder nicht.",
 "en": "Aligned with growing your portfolio, but the advisor earns more from a CHF 500,000 portfolio than a CHF 100,000 one, regardless of the effort involved, and typically continues earning whether or not new advice is given that year."
@@ -862,6 +870,10 @@
 "4c4a2e80": {
 "de": "Haftungsausschluss",
 "en": "Disclaimer"
+},
+"4c972a3a": {
+"de": "Guide &middot; Grundlagen des Anlegens &middot; 6 Min. Lesezeit",
+"en": "Guide &middot; Investing basics &middot; 6 min read"
 },
 "4ccaddfe": {
 "de": "Trades · Surava Capital",
@@ -1511,6 +1523,10 @@
 "de": "Neu beim Anlegen? Fang hier an",
 "en": "Start here if you're new to investing"
 },
+"7dbc9f56": {
+"de": "Neueste Analysen",
+"en": "Latest analysis"
+},
 "7dc0f484": {
 "de": "<a href=\"/\">Startseite</a> / Datenschutzerklärung",
 "en": "<a href=\"/\">Home</a> / Privacy Policy"
@@ -1611,6 +1627,10 @@
 "de": "Rechner für dein Anlagewachstum · Surava Capital",
 "en": "Investment Growth Calculator — Surava Capital"
 },
+"844fc05b": {
+"de": "<a class=\"btn btn-primary\" href=\"/education/\">Hier starten</a><a class=\"pg-link\" href=\"/insights/\">Zur Analyse</a>",
+"en": "<a class=\"btn btn-primary\" href=\"/education/\">Start here</a><a class=\"pg-link\" href=\"/insights/\">Read the analysis</a>"
+},
 "84c5b876": {
 "de": "Reingewinn",
 "en": "Net income"
@@ -1690,6 +1710,10 @@
 "8bc6ba57": {
 "de": "Säule 3a, Freizügigkeit und freies Depot: Was wohin gehört · Surava Capital",
 "en": "Pillar 3a, Vested Benefits, and Taxable Accounts, What Goes Where — Surava Capital"
+},
+"8bdefdad": {
+"de": "Kostenlose Guides dazu, wie Investieren funktioniert, ohne Fachchinesisch.",
+"en": "Free guides on how investing works, no jargon."
 },
 "8be30a72": {
 "de": "FOMO und Verlustaversion",
@@ -2475,6 +2499,10 @@
 "de": "<span class=\"tb-head\"> <span class=\"tb-title\">Nächstes Unternehmen</span> <span class=\"tb-sub\">Das nächste Unternehmen erscheint hier, sobald uns etwas auffällt.</span> </span> <span class=\"tb-next\">Als Nächstes</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
 "en": "<span class=\"tb-head\"> <span class=\"tb-title\">Next company</span> <span class=\"tb-sub\">The next company goes here once something catches our attention.</span> </span> <span class=\"tb-next\">Next</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
 },
+"cc0f7305": {
+"de": "Guide &middot; Verhaltensökonomie &middot; 4 Min. Lesezeit",
+"en": "Guide &middot; Behavioral finance &middot; 4 min read"
+},
 "cc11b3a2": {
 "de": "Kontext",
 "en": "Context"
@@ -2498,6 +2526,10 @@
 "ce30c5a7": {
 "de": "Die 4%-Regel, rückwärts angewendet: Multipliziere deine Jahresausgaben mit 25, um ein erstes Ziel zu schätzen.",
 "en": "The 4% rule, worked in reverse: multiply annual spending by 25 to estimate a starting target."
+},
+"ce9e6bec": {
+"de": "Guide &middot; Verhaltensökonomie &middot; 5 Min. Lesezeit",
+"en": "Guide &middot; Behavioral finance &middot; 5 min read"
 },
 "cecf55a1": {
 "de": "Keiner dieser Denkfehler verschwindet, nur weil du ihn kennst. Das Wissen macht dich nicht immun, aber es bereitet dich vor. Die eigenen Schwächen und Neigungen zu erkennen, ist der erste Schritt zu finanzieller Verantwortung und echter Finanzkompetenz.",
@@ -2614,6 +2646,10 @@
 "d561d95d": {
 "de": "Fee-only garantiert keine bessere Beratung, beseitigt aber eine ganze Kategorie von Interessenkonflikten, die andere Modelle von Haus aus mitbringen. Es geht um die Bezahlung, nicht um den Charakter, und anders als Vertrauen lässt sich das überprüfen.",
 "en": "Fee-only doesn't guarantee better advice, but it removes an entire category of conflict of interest that other structures build in by default. It's a fact about compensation, not a claim about character, and it's verifiable in a way that trust alone isn't."
+},
+"d5740019": {
+"de": "<a class=\"pg-link\" href=\"/trades/\">Zum Trade-Journal</a><a class=\"pg-link\" href=\"/about/\">Über uns</a>",
+"en": "<a class=\"pg-link\" href=\"/trades/\">See the trade journal</a><a class=\"pg-link\" href=\"/about/\">About us</a>"
 },
 "d5975e8c": {
 "de": "<a href=\"https://www.linkedin.com/in/surava-capital-b2545b3b6/\" target=\"_blank\" rel=\"noopener\" class=\"btn btn-accent btn-sm\">Auf LinkedIn folgen</a> <a href=\"/contact/\" class=\"btn btn-secondary btn-sm\">Kontakt</a>",
@@ -2883,6 +2919,10 @@
 "de": "Dein grösster Gegner beim Anlegen ist oft deine eigene Psychologie. Der Bestätigungsfehler lässt einen Gewinn wie Können aussehen, Verlustaversion und FOMO bringen dich dazu, tief zu verkaufen und hoch zurückzukaufen, und Anchoring lässt einen fallenden Kurs günstig wirken. Diese Muster bei dir selbst zu erkennen, ist der Anfang von Finanzkompetenz.",
 "en": "Your biggest opponent in investing is often your own psychology. Confirmation bias makes one win feel like mastery, loss aversion and FOMO push you to sell low and buy back high, and anchoring makes a falling price look cheap. Spotting these patterns in yourself is where financial literacy starts."
 },
+"e9337881": {
+"de": "Selbstsicherheit, sichtbarer Erfolg und der Algorithmus, und fünf Fragen, mit denen du Information von Verkaufsgespräch unterscheidest.",
+"en": "Certainty, visible success and the algorithm, and five questions to tell information from a sales pitch."
+},
 "e9716d6f": {
 "de": "Analysten erwarteten einen Verlust von über einem Dollar pro Aktie. Moderna verdiente 38 Cent. Elf Tage später steht die Aktie tiefer als vor dem Bericht.",
 "en": "Analysts expected a loss of more than a dollar per share. Moderna earned 38 cents. Eleven days later, the stock trades below where it was before the report."
@@ -2982,6 +3022,10 @@
 "eeded13f": {
 "de": "Vollständige Daten: Grösse und Dauer des Effekts",
 "en": "Full data: size and durability of the effect"
+},
+"ef599876": {
+"de": "Ein junger Anleger mit Kopfhörern am Schreibtisch, der auf dem Laptop ein Trading-Video schaut",
+"en": "A young investor with headphones at his desk, watching a trading video on his laptop"
 },
 "ef7c7d86": {
 "de": "<strong>Einen Notgroschen halten.</strong> Ein paar Monatsausgaben auf dem Konto bedeuten, dass du nie zu einem schlechten Zeitpunkt Anlagen verkaufen musst, nur weil etwas Unerwartetes passiert.",
