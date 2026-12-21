@@ -173,34 +173,25 @@
   <script src="/js/script.js?v=20261104a"></script>
 
   <!-- Article list is shared with the homepage. Edit js/articles.js to publish. -->
-  <script src="/js/focus-archive.js?v=20261117d"></script>
+  <script src="/js/focus-archive.js?v=20261221a"></script>
   <script src="/js/articles.js"></script>
   <script>
     (function renderMacro() {
       var grid = document.getElementById('macro-archive-grid');
       if (!grid || typeof articles === 'undefined') return;
       var SHOW = 3;
+      var LANG = '';
       function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
       grid.innerHTML = articles.map(function (a, i) {
-        var latest = i === 0;
         return '' +
-          '<article class="focus-card' + (latest ? ' is-current' : '') + '"' + (i >= SHOW ? ' data-extra hidden' : '') + '>' +
-            '<div class="focus-card-top">' +
-              '<span class="focus-status">' + (latest ? 'Latest' : 'Earlier') + '</span>' +
-              '<span class="focus-period">' + esc(a.category) + ' &middot; ' + esc(a.readTime) + '</span>' +
-            '</div>' +
-            (a.aiTest ? '<div><span class="ai-badge">AI-generated (Claude) &middot; Test</span></div>' : '') +
-            '<h3>' + esc(a.title) + '</h3>' +
-            (a.author ? '<div class="card-author"><span class="human-badge">Author: ' + esc(a.author) + '</span></div>' : '') +
-            '<div class="focus-label">In short</div>' +
+          '<article class="mac-row"' + (i >= SHOW ? ' data-extra hidden' : '') + '>' +
+            (a.aiTest ? '<p class="mac-flag"><span class="ai-badge">AI-generated (Claude) &middot; Test</span></p>' : '') +
+            '<h3><a href="' + esc(a.url) + '">' + esc(a.title) + '</a>' + (a.url.indexOf('/de/') === 0 ? '' : LANG) + '</h3>' +
             '<p>' + esc(a.excerpt) + '</p>' +
-            '<a class="card-link" href="' + esc(a.url) + '">Read the article</a>' +
+            (a.author ? '<p class="mac-by"><span class="human-badge">Author: ' + esc(a.author) + '</span></p>' : '') +
           '</article>';
       }).join('') +
-      '<div class="focus-card focus-card-next"' + (articles.length >= SHOW ? ' data-extra hidden' : '') + '>' +
-        '<span class="coming-soon-pill">Coming soon</span>' +
-        '<p>New macro developments that catch our attention will be covered here.</p>' +
-      '</div>';
+      '<div class="mac-next"' + (articles.length >= SHOW ? ' data-extra hidden' : '') + '><p>New macro developments that catch our attention will be covered here.</p></div>';
 
       var extras = grid.querySelectorAll('[data-extra]');
       var wrap = document.getElementById('macro-more-wrap');
