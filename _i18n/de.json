@@ -1187,6 +1187,10 @@
 "de": "Unternehmen im Fokus",
 "en": "Company Focus"
 },
+"69b0a717": {
+"de": "<a href=\"/education/#investing-basics\"><span>Grundlagen des Investierens</span><span>Warum früh beginnen mehr bringt als gross beginnen</span></a> <a href=\"/education/#retirement-planning\"><span>Vorsorge</span><span>Ein Rechner für regelmässiges monatliches Investieren</span></a> <a href=\"/education/#behavioral-finance\"><span>Verhaltensökonomie</span><span>Unsere eigenen Fehler, und warum Finfluencer überzeugen</span></a>",
+"en": "<a href=\"/education/#investing-basics\"><span>Investing basics</span><span>Why starting early matters more than starting big</span></a> <a href=\"/education/#retirement-planning\"><span>Retirement planning</span><span>A calculator for regular monthly investing</span></a> <a href=\"/education/#behavioral-finance\"><span>Behavioral finance</span><span>Our own mistakes, and why finfluencers convince</span></a>"
+},
 "6a05fc72": {
 "de": "S&amp;P 500 Total Return Index, 2005&ndash;2024. Wer nur die 10 besten Tage verpasste, kam auf weniger als die Hälfte des Endwerts. Quelle: Analyse von J.P. Morgan Asset Management (Daten von Morningstar).",
 "en": "S&P 500 Total Return Index, 2005&ndash;2024. Missing just the 10 best days cut the final value by more than half. Source: J.P. Morgan Asset Management analysis (Morningstar data)."
