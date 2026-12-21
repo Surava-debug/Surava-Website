@@ -3551,3 +3551,8 @@ body.pg .pg-lead-fig figcaption, body.pg .pg-credit { margin: 6px 0 0; font-size
 body.pg .home-earlier img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 14px; border: 1px solid var(--color-line); background: #fff; }
 body.pg .home-earlier article { display: flex; flex-direction: column; }
 body.pg .home-earlier .pg-credit { margin: -8px 0 10px; }
+
+/* Insights archive: analysis links as plain text links, like the rest of the site (no bar, no moving shine) */
+body.pg .focus-analysis .fa-cta { display: inline-block; margin-top: 0; padding: 6px 0; overflow: visible; background: none; border-radius: 0; box-shadow: none; color: var(--color-ink) !important; font-size: .95rem; text-decoration: underline; text-underline-offset: 4px; }
+body.pg .focus-analysis .fa-cta::after { content: none; }
+body.pg .focus-analysis .fa-cta:hover { transform: none; box-shadow: none; text-decoration-thickness: 2px; }
