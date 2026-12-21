@@ -3367,7 +3367,7 @@ footer .scam-note { margin: 10px 0 0; padding-left: 9px; border-left: 2px solid 
 .article-card.is-coming-soon .coming-soon-pill.cs-inline { margin-top: 4px; }
 
 /* Roadmap with 5 steps (Nov 2026): 5 columns, "we are here" between step 2 and 3 */
-.ms-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (min-width: 861px) { .ms-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 .ms-fill { width: 37.5%; }
 .ms-here { left: 37.5%; }
 @media (min-width: 861px) {
@@ -3500,6 +3500,7 @@ body.pg .macro-title-row { display: flex; flex-wrap: wrap; }
 body.pg .macro-title-row .macro-quotes { flex: 1 1 100%; max-width: 560px; }
 body.pg .macro-title-row > .pg-head { flex: 1 1 100%; margin-bottom: 0; }
 body.pg .contact-info { grid-auto-rows: auto; }
+body.pg .ms-step.goal::after { background: #F6F7F8; }
 body.pg .contact-info .card { justify-content: flex-start; min-height: 0; height: auto; padding-bottom: 4px; }
 body.pg .split:has(> .contact-info) { align-items: start; }
 /* About: bigger founder photos */
