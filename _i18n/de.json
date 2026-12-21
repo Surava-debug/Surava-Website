@@ -11,10 +11,6 @@
 "de": "Ein Verkaufsgespräch sagt dir, was du tun sollst, und zwar schnell.",
 "en": "A pitch tells you what to do, and fast."
 },
-"01e9b75b": {
-"de": "<span>Zum Fazit</span><span class=\"fa-cta-arrow\" aria-hidden=\"true\">&rarr;</span>",
-"en": "<span>Read the conclusion</span><span class=\"fa-cta-arrow\" aria-hidden=\"true\">&rarr;</span>"
-},
 "0211518c": {
 "de": "Üblich ist, sich eine riesige Summe vorzustellen und von dort rückwärts in Panik zu rechnen. Bodenständiger ist eine einfachere Frage: Wie viel brauchst du pro Jahr für deinen Lebensstil im Ruhestand? Kennst du diese Zahl, ergibt sich das gesamte Sparziel aus einer bekannten Regel.",
 "en": "The common approach is to imagine some large lump sum and work backward into panic. A more grounded approach starts with a simpler question: how much would you need each year to cover your lifestyle in retirement? Once you know that number, the total savings target follows from a well-known rule."
@@ -62,6 +58,10 @@
 "041bbc4f": {
 "de": "Gibt es Zeitdruck?",
 "en": "Is there time pressure?"
+},
+"044d75ef": {
+"de": "Update vom 30. Oktober: das Leak, das Moderna zwei Tage zu früh bewegte",
+"en": "Update, 30 October: the leak that moved Moderna two days early"
 },
 "04617829": {
 "de": "Nimm zwei Personen. Beide legen bis 65 jeden Monat CHF 200 an, und beide erzielen dieselbe angenommene Durchschnittsrendite von 6% pro Jahr. Der einzige Unterschied: Eine beginnt mit 18, die andere mit 25.",
@@ -315,6 +315,10 @@
 "de": "Unternehmen im Fokus",
 "en": "Company in focus"
 },
+"1cf7eba0": {
+"de": "Alle Analysen ansehen",
+"en": "See all analysis"
+},
 "1deed406": {
 "de": "Kerzen in Zürcher Zeit, bei 15m und 1H inklusive vor- und nachbörslichem Handel. Wechsle den Zeitrahmen über dem Chart und zieh nach links für die Historie: 15-Minuten-Kerzen reichen 60 Tage zurück, Stundenkerzen ein Jahr, Tages- und Wochenkerzen fünf Jahre. Kurse: Yahoo Finance, gespeichert am 22. Oktober 2026, der Chart endet also dort. Unsere CFD-Kurse können leicht vom Börsenkurs abweichen. Unterstützungs- und Widerstandslinien sind die Niveaus aus unserer früheren Chartanalyse, gezeichnet vor diesen Trades. Chart: <a href=\"https://www.tradingview.com/lightweight-charts/\" target=\"_blank\" rel=\"noopener\">TradingView Lightweight Charts</a>.",
 "en": "Candles in Zurich time, including pre- and after-market trading for 15m and 1H. Switch the timeframe above the chart and drag left for the history: 15-minute candles go back 60 days, hourly one year, daily and weekly five years. Prices: Yahoo Finance, saved on 22 October 2026, so the chart ends there. Our CFD prices can differ slightly from the exchange price. Support and resistance lines are the levels from our earlier chart analysis, drawn before these trades. Chart: <a href=\"https://www.tradingview.com/lightweight-charts/\" target=\"_blank\" rel=\"noopener\">TradingView Lightweight Charts</a>."
@@ -395,10 +399,6 @@
 "de": "Unterstützung $135–160",
 "en": "Support $135–160"
 },
-"224ca745": {
-"de": "Er spiegelt den Stand vom 30. Oktober 2026 und kann von den Ereignissen überholt werden. Datenquellen: Mitteilungen von Moderna und Merck, ESMO, CNBC, Benzinga, EMJ, StockAnalysis, Yahoo Finance und Nasdaq.",
-"en": "It reflects conditions as of 30 October 2026 and may be overtaken by events. Data cited from Moderna and Merck company releases, ESMO, CNBC, Benzinga, EMJ, StockAnalysis, Yahoo Finance and Nasdaq."
-},
 "235534d7": {
 "de": "Links, Rabattcodes, Kurse, «Partner».",
 "en": "Links, discount codes, courses, \"partners\"."
@@ -434,6 +434,10 @@
 "2572742e": {
 "de": "unsere Bildungsinhalte bereitzustellen, zu pflegen und zu verbessern",
 "en": "Provide, maintain, and improve our educational content"
+},
+"25ffa6b9": {
+"de": "Am 30. Oktober mit unserem Fazit aktualisiert",
+"en": "Updated 30 October with our conclusion"
 },
 "2675db21": {
 "de": "Wirtschaft auf einen Blick",
@@ -483,10 +487,6 @@
 "de": "Das Journal",
 "en": "The journal"
 },
-"2bfaf747": {
-"de": "Aktienkurs von Moderna vom 21. Oktober bis 17. November 2026 in Prozent: rund 18% tiefer nach dem Daten-Leak, um den Q3-Bericht am 6. November rund 26% über dem Start, am 17. November rund 6% unter dem Start",
-"en": "Moderna share price from 21 October to 17 November 2026 in percent: down about 18% after the data leak, up to about 26% above the start around the Q3 report on 6 November, then about 6% below the start by 17 November"
-},
 "2c2091ab": {
 "de": "Die frühere Phase-2-Studie mit 157 Patienten mit Hautkrebs (Melanom) im Stadium 3 und 4 erreichte eine HR von rund <strong>0.51</strong>. Das Risiko sank gegenüber Keytruda allein also etwa um die Hälfte.",
 "en": "The earlier Phase 2 trial, run on 157 patients with stage 3 and 4 skin cancer (melanoma), scored an HR of about <strong>0.51</strong>, roughly halving the risk compared with Keytruda alone."
@@ -506,10 +506,6 @@
 "2dd6807d": {
 "de": "Fee-only (pauschal oder pro Stunde)",
 "en": "Fee-only (flat or hourly)"
-},
-"2deb02ba": {
-"de": "Er spiegelt den Stand vom 21. Oktober 2026 und kann von den Ereignissen überholt werden. Datenquellen: Mitteilungen von Moderna und Merck, ESMO, S&amp;P Global (über StockAnalysis), CNBC und SEC-Berichte. Die Chancen zur Hazard Ratio sind unsere eigene Schätzung.",
-"en": "It reflects conditions as of 21 October 2026 and may be overtaken by events. Data cited from Moderna and Merck company releases, ESMO, S&amp;P Global (via StockAnalysis), CNBC and SEC filings. Hazard ratio odds are our own estimate."
 },
 "2e458053": {
 "de": "Warum es funktioniert",
@@ -751,9 +747,9 @@
 "de": "Möchtest du sehen, wie wir denken?",
 "en": "Want to see how we think?"
 },
-"44e68eb3": {
-"de": "Bild: National Cancer Institute / Unsplash",
-"en": "Image: National Cancer Institute / Unsplash"
+"450f1a8e": {
+"de": "Dieser Artikel ist jetzt Teil unserer Moderna-Analyse. Weiter zum Update.",
+"en": "This article is now part of our Moderna analysis. Continue to the update."
 },
 "45be7fee": {
 "de": "Vermögenssteuer und Verrechnungssteuer, erklärt",
@@ -843,10 +839,6 @@
 "de": "Insider haben Aktien im Umfang von rund 0.05% des Unternehmens verkauft, ein kleiner Betrag, und zwar über Verkaufsprogramme, die Monate im Voraus eingerichtet wurden. Gekauft hat niemand, doch das sagt derzeit wenig aus: Vor Ergebnissen und mit unveröffentlichten Studiendaten in der Hand dürfen Insider nicht kaufen.",
 "en": "Insiders have sold shares worth around 0.05% of the company, a small amount, through sale programs set up months in advance. None have bought, but that tells us little right now: before results and with unpublished trial data in hand, insiders are not allowed to buy."
 },
-"522cf174": {
-"de": "Unternehmen im Fokus &middot; 2 Min. Lesezeit &middot; 30. Oktober 2026",
-"en": "Company Focus &middot; 2 min read &middot; 30 October 2026"
-},
 "524cf50b": {
 "de": "Cookies",
 "en": "Cookies"
@@ -886,10 +878,6 @@
 "55e08773": {
 "de": "Einzahlungen sind bis zur jährlichen Höchstgrenze des Bundes vom steuerbaren Einkommen abziehbar. Das Wachstum bleibt bis zum Bezug steuerfrei.",
 "en": "Contributions deductible from taxable income, up to the annual federal limit. Growth is untaxed until withdrawal."
-},
-"563479a0": {
-"de": "Die stärkste jüngste Unterstützung hielt. Die Zone von 209 bis 217 Dollar gab nach, doch die Zone von 183 bis 197 Dollar aus unserer <a href=\"/insights/insight-05-moderna-hazard-ratio.html\">Chartanalyse</a> fing den Fall auf. Im Tagesverlauf rutschte die Aktie kurz auf rund 180 Dollar, aber kein Schlusskurs lag unter 197 Dollar. Der tiefste Schlusskurs waren 198.85 Dollar am 26. Oktober, und bis zum 30. Oktober stand die Aktie wieder bei 221.72 Dollar. Das zeigt, wo Käufer diesmal eingestiegen sind, nicht wo sie es das nächste Mal tun.",
-"en": "The strongest recent floor held. The 209 to 217 dollar zone gave way, but the 183 to 197 dollar zone from our <a href=\"/insights/insight-05-moderna-hazard-ratio.html\">chart analysis</a> caught the fall. During the day the stock briefly dipped to about 180 dollars, yet no close fell below 197 dollars. The lowest close was 198.85 dollars on 26 October, and by 30 October the stock was back at 221.72 dollars. That shows where buyers stepped in this time, not where they will next time."
 },
 "564fdc6d": {
 "de": "Interaktives Tool",
@@ -1251,10 +1239,6 @@
 "de": "Widerstand ~$250 (zuvor bestimmt)",
 "en": "Resistance ~$250 (previously determined)"
 },
-"71cf3b05": {
-"de": "Unternehmen im Fokus &middot; 3 Min. Lesezeit &middot; 21. Oktober 2026",
-"en": "Company Focus &middot; 3 min read &middot; 21 October 2026"
-},
 "73330b22": {
 "de": "2. Säule: die berufliche Vorsorge, die die Hauptlast trägt",
 "en": "Pillar 2: the occupational pension that does the heavy lifting"
@@ -1431,10 +1415,6 @@
 "de": "Surava Capital · Unabhängige Finanzbildung &amp; Marktkommentare",
 "en": "Surava Capital · Independent Financial Education &amp; Market Commentary"
 },
-"809c5cba": {
-"de": "Die Daten kamen früh, der Ausverkauf kam früh, und die durchgesickerten Zahlen waren die echten. Unser Rückblick auf die ESMO-Woche.",
-"en": "The data came out early, the selloff came early, and the leaked numbers were the real ones. Our wrap-up of the ESMO week."
-},
 "809d1866": {
 "de": "rund &minus;1.10 Dollar",
 "en": "about &minus;1.10 dollars"
@@ -1458,6 +1438,10 @@
 "8281f3c4": {
 "de": "Was ist ein Indexfonds, und warum funktioniert er?",
 "en": "What is an index fund, and why do they work?"
+},
+"82af4ae2": {
+"de": "21. Oktober 2026, aktualisiert am 30. Oktober",
+"en": "21 October 2026, updated 30 October"
 },
 "82c5c198": {
 "de": "Wenn sich eine Welt fremd anfühlt, kannst du nicht überprüfen, was man dir erzählt. Und die Leute, die es dir erzählen, scheinen alles zu wissen und damit eine erfolgreiche Karriere aufgebaut zu haben. In einer Umfrage der BaFin, der deutschen Finanzaufsicht, von 2024 gaben rund 60% der 18- bis 45-Jährigen an, Finanz-Influencer (kurz Finfluencer) als Alternative zur professionellen Beratung zu sehen.",
@@ -1494,6 +1478,10 @@
 "84c5b876": {
 "de": "Reingewinn",
 "en": "Net income"
+},
+"85693602": {
+"de": "Unternehmen im Fokus &middot; 5 Min. Lesezeit &middot; 21. Oktober 2026",
+"en": "Company Focus &middot; 5 min read &middot; 21 October 2026"
 },
 "85a6283a": {
 "de": "Die Idee klingt einleuchtend: vor dem Einbruch verkaufen, am Tiefpunkt wieder einsteigen. In der Praxis gehört dieser Reflex zu den zuverlässigsten Kostenfallen für Anleger.",
@@ -1562,10 +1550,6 @@
 "8ae042e9": {
 "de": "Links zu Dritten",
 "en": "Third-Party Links"
-},
-"8b5b3cf7": {
-"de": "Fazit: Das Leck, das Moderna zwei Tage zu früh bewegte",
-"en": "Conclusion: The Leak That Moved Moderna Two Days Early"
 },
 "8bc6ba57": {
 "de": "Säule 3a, Freizügigkeit und freies Depot: Was wohin gehört · Surava Capital",
@@ -1907,10 +1891,6 @@
 "de": "Surava Capital ist ein unabhängiges Projekt für Finanzbildung und Marktkommentare. Nichts auf dieser Website stellt eine persönliche Anlage-, Steuer- oder Rechtsberatung oder ein Angebot für regulierte Finanzdienstleistungen dar. Anlagen sind mit Risiken verbunden, einschliesslich des möglichen Verlusts des eingesetzten Kapitals, und vergangene Wertentwicklungen sind keine Garantie für künftige Ergebnisse. Surava Capital ist noch nicht im Schweizer Beraterregister nach FIDLEG eingetragen und bietet derzeit keine persönliche Anlageberatung und keine Vermögensverwaltung an. Marktdaten stammen von öffentlichen Schnittstellen Dritter (Frankfurter, Weltbank) und können verzögert sein oder nachträglich angepasst werden.",
 "en": "Surava Capital is an independent financial education and market-commentary venture. Nothing on this website constitutes personalized investment, tax, or legal advice, or an offer to provide regulated financial services. Investing involves risk, including the possible loss of principal, and past performance does not guarantee future results. Surava Capital is not yet entered in the Swiss adviser register under FIDLEG and does not currently provide personal investment advice or portfolio management. Market data is sourced from third-party public APIs (Frankfurter, World Bank) and may be delayed or revised."
 },
-"a814f61a": {
-"de": "Fazit: Das Leck, das Moderna zwei Tage zu früh bewegte · Surava Capital",
-"en": "Conclusion: The Leak That Moved Moderna Two Days Early — Surava Capital"
-},
 "a899a0d6": {
 "de": "Anlageberatung",
 "en": "Investment Advisory"
@@ -1922,6 +1902,10 @@
 "a9998268": {
 "de": "Drei junge Menschen im Gespräch auf Bänken im Freien, eine Person arbeitet am Laptop",
 "en": "Three young people talking on benches outside, one working on a laptop"
+},
+"a9b0d5e0": {
+"de": "Dieser Artikel ist umgezogen — Surava Capital",
+"en": "This article has moved — Surava Capital"
 },
 "a9e7cb46": {
 "de": "Quelle: <a href=\"https://fred.stlouisfed.org/series/UNRATE\" target=\"_blank\" rel=\"noopener\">U.S. Bureau of Labor Statistics</a>",
@@ -2010,6 +1994,10 @@
 "aea8f535": {
 "de": "Geld, das du vor der Pensionierung brauchen könntest, oder Ersparnisse über deine jährliche 3a-Grenze hinaus.",
 "en": "Money you might need before retirement, or savings beyond what fits in your annual 3a limit."
+},
+"af2c044d": {
+"de": "Die stärkste jüngste Unterstützung hielt. Die Zone von 209 bis 217 Dollar gab nach, doch die Zone von 183 bis 197 Dollar aus unserer <a href=\"#chart-levels\">Chartanalyse</a> fing den Fall auf. Im Tagesverlauf rutschte die Aktie kurz auf rund 180 Dollar, aber kein Schlusskurs lag unter 197 Dollar. Der tiefste Schlusskurs waren 198.85 Dollar am 26. Oktober, und bis zum 30. Oktober stand die Aktie wieder bei 221.72 Dollar. Das zeigt, wo Käufer diesmal eingestiegen sind, nicht wo sie es das nächste Mal tun.",
+"en": "The strongest recent floor held. The 209 to 217 dollar zone gave way, but the 183 to 197 dollar zone from our <a href=\"#chart-levels\">chart analysis</a> caught the fall. During the day the stock briefly dipped to about 180 dollars, yet no close fell below 197 dollars. The lowest close was 198.85 dollars on 26 October, and by 30 October the stock was back at 221.72 dollars. That shows where buyers stepped in this time, not where they will next time."
 },
 "b037467d": {
 "de": "Gründer &amp; Makroanalyst",
@@ -2102,10 +2090,6 @@
 "b78ebb44": {
 "de": "=",
 "en": "6M"
-},
-"b7c4ed67": {
-"de": "21. Oktober 2026",
-"en": "21 October 2026"
 },
 "b7cb47e2": {
 "de": "Das Kleingedruckte",
@@ -2303,13 +2287,13 @@
 "de": "Sieh den Faktor 25 als groben Anhaltspunkt für ein Gespräch, nicht als präzises Ziel. Deine tatsächliche Zahl hängt von deinen erwarteten Renten aus AHV und BVG, deinem Pensionierungsalter, der Flexibilität deiner Ausgaben und der Dauer ab, für die du das Geld voraussichtlich brauchst.",
 "en": "Treat the 25x figure as a rough anchor for a conversation, not a precise target. Your actual number depends on your expected AHV and BVG income, your retirement age, how flexible your spending can be, and how long you expect to need the money for."
 },
+"c9d1a5f2": {
+"de": "Die Daten kamen früh, der Ausverkauf kam früh, und die durchgesickerten Zahlen waren die echten. Unser Rückblick auf die ESMO-Woche. Der Text oben war am Morgen des 22. Oktober fertig, also vor dem Leak, und wurde seither nicht verändert.",
+"en": "The data came out early, the selloff came early, and the leaked numbers were the real ones. Our wrap-up of the ESMO week. The text above was finished on the morning of 22 October, before the leak, and has not been changed since."
+},
 "cac7bbb6": {
 "de": "Anna Muster",
 "en": "Jane Doe"
-},
-"cb55b15c": {
-"de": "Modernas Phase-3-Melanomdaten sickerten zwei Tage vor dem ESMO durch und der Ausverkauf begann früher. Unser Fazit zum Leck, zu den Zahlen und zu dem, was als Nächstes kommt.",
-"en": "Moderna's Phase 3 melanoma data leaked two days before ESMO and the selloff started early. Our conclusion on the leak, the numbers and what comes next."
 },
 "cbe6dd23": {
 "de": "<span class=\"tb-head\"> <span class=\"tb-title\">Nächstes Unternehmen</span> <span class=\"tb-sub\">Das nächste Unternehmen erscheint hier, sobald uns etwas auffällt.</span> </span> <span class=\"tb-next\">Als Nächstes</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
@@ -2383,13 +2367,13 @@
 "de": "«Sell the News», &minus;15 bis 25%",
 "en": "\"Sell the news\", &minus;15 to 25%"
 },
+"d0b37ec6": {
+"de": "Die Analyse spiegelt den Stand vom 21. Oktober 2026, das Update den Stand vom 30. Oktober 2026. Beide können von den Ereignissen überholt werden. Datenquellen: Mitteilungen von Moderna und Merck, ESMO, S&amp;P Global (über StockAnalysis), CNBC, SEC-Berichte, Benzinga, EMJ, Yahoo Finance und Nasdaq. Die Chancen zur Hazard Ratio sind unsere eigene Schätzung.",
+"en": "The analysis reflects conditions as of 21 October 2026, the update those as of 30 October 2026. Both may be overtaken by events. Data cited from Moderna and Merck company releases, ESMO, S&amp;P Global (via StockAnalysis), CNBC, SEC filings, Benzinga, EMJ, Yahoo Finance and Nasdaq. Hazard ratio odds are our own estimate."
+},
 "d0c28d00": {
 "de": "Erklärt es oder drängt es?",
 "en": "Is it explaining or pushing?"
-},
-"d0dabb8d": {
-"de": "30. Oktober 2026",
-"en": "30 October 2026"
 },
 "d14cdbc1": {
 "de": "Schreib vor dem Kauf auf, warum du kaufst und was dich widerlegen würde.",
@@ -2647,10 +2631,6 @@
 "de": "60 Prozent Einkommensersatz sind eine vernünftige Untergrenze, aber selten das, was sich Menschen für den Ruhestand wünschen, besonders wenn du früher aufhören, mehr reisen oder einfach deinen Lebensstil ohne Einbusse halten willst. Genau diese Lücke zwischen dem, was die 1. und 2. Säule leisten, und dem, was du wirklich willst, soll die 3. Säule schliessen.",
 "en": "Sixty percent income replacement is a reasonable floor, but it is rarely the number people actually want in retirement, especially if you plan to retire early, travel more, or simply maintain your current lifestyle without a pay cut. That gap between what Pillars 1 and 2 provide and what you actually want is exactly what Pillar 3 exists to close."
 },
-"e488309a": {
-"de": "Grafik: Surava Capital",
-"en": "Chart: Surava Capital"
-},
 "e4aca9fc": {
 "de": "Ein Indexfonds umgeht dieses Problem ganz. Er versucht nicht, den Markt zu schlagen, er versucht, der Markt zu sein. Und langfristig war das, zu sehr tiefen Kosten, erfolgreicher als die meisten Versuche, ihn zu schlagen.",
 "en": "An index fund sidesteps that problem entirely. It does not try to beat the market, it tries to be the market. Over long periods, being the market, at a very low cost, has outperformed most attempts to beat it."
@@ -2735,6 +2715,10 @@
 "de": "<strong>Überleben:</strong> jedes frühe Zeichen, dass Patienten mit dem Impfstoff auch länger leben.",
 "en": "<strong>Survival:</strong> any early sign that patients on the vaccine also live longer."
 },
+"ea384692": {
+"de": "Was wir vor den Studiendaten dachten und was danach geschah: das Leak, das Moderna zwei Tage zu früh bewegte.",
+"en": "What we thought before the trial data, and what happened after: the leak that moved Moderna two days early."
+},
 "ea3b51d1": {
 "de": "<a href=\"/\">Startseite</a> / Rechtliche Hinweise",
 "en": "<a href=\"/\">Home</a> / Disclosures"
@@ -2774,10 +2758,6 @@
 "edb0ccb9": {
 "de": "Sicherheit klingt nach Kompetenz",
 "en": "Certainty sounds like competence"
-},
-"edd036ac": {
-"de": "Das Leak, das Moderna zwei Tage zu früh bewegte",
-"en": "The leak that moved Moderna two days early"
 },
 "ee0a5503": {
 "de": "Weltgeschehen",
@@ -2831,10 +2811,6 @@
 "de": "=",
 "en": "Instrument"
 },
-"f077cadc": {
-"de": "Aktienkurs von Moderna rund um das Leak der Melanom-Daten im Oktober 2026",
-"en": "Moderna share price around the leak of the melanoma data in October 2026"
-},
 "f0952e1c": {
 "de": "1.02 Milliarden Dollar",
 "en": "1.02 billion dollars"
@@ -2850,6 +2826,10 @@
 "f1d8b477": {
 "de": "Wahrscheinlichkeit",
 "en": "Odds"
+},
+"f268c3cc": {
+"de": "Fotos: Hakan Nural, National Cancer Institute / Unsplash",
+"en": "Photos: Hakan Nural, National Cancer Institute / Unsplash"
 },
 "f2a6a68d": {
 "de": "Behavioral Finance",
