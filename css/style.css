@@ -910,20 +910,20 @@ footer {
 .econ-card { background: #fff; border: 1px solid #E2E6EA; border-radius: 8px; padding: 20px; }
 .econ-card-label { font-weight: 600; color: #1B2A3F; margin-bottom: 12px; font-size: 0.95rem; }
 .econ-card-stat { font-size: 1.6rem; font-weight: 700; color: #1B2A3F; margin-bottom: 8px; }
-.econ-card-date { font-size: 0.85rem; font-weight: 400; color: #7D8A9D; }
+.econ-card-date { font-size: 0.85rem; font-weight: 400; color: #56657A; }
 .econ-sparkline { width: 100%; height: 60px; display: block; margin-bottom: 8px; }
 .econ-sparkline path { fill: none; stroke: #1B2A3F; stroke-width: 2; }
-.econ-source { font-size: 0.75rem; color: #7D8A9D; }
-.econ-source a { color: #7D8A9D; }
+.econ-source { font-size: 0.75rem; color: #56657A; }
+.econ-source a { color: #56657A; }
 .econ-rate-box { border-top: 3px solid #1B2A3F; padding-top: 12px; }
-.econ-rate-sublabel { font-size: 0.85rem; color: #7D8A9D; border-bottom: 1px solid #E2E6EA; padding-bottom: 4px; margin-bottom: 8px; }
+.econ-rate-sublabel { font-size: 0.85rem; color: #56657A; border-bottom: 1px solid #E2E6EA; padding-bottom: 4px; margin-bottom: 8px; }
 .econ-rate-value { font-size: 1.8rem; font-weight: 700; color: #1B2A3F; }
 .econ-chart-wrap { position: relative; width: 100%; height: 180px; }
 .econ-chart-wrap canvas { width: 100% !important; height: 100% !important; }
 .econ-range-buttons { display: flex; gap: 6px; margin: 10px 0; flex-wrap: wrap; }
 .econ-range-buttons button {
   background: none; border: 1px solid #E2E6EA; border-radius: 4px;
-  padding: 3px 10px; font-size: 0.78rem; color: #7D8A9D; cursor: pointer;
+  padding: 3px 10px; font-size: 0.78rem; color: #56657A; cursor: pointer;
   transition: all 0.15s ease;
 }
 .econ-range-buttons button:hover { border-color: #1B2A3F; color: #1B2A3F; }
@@ -1100,7 +1100,7 @@ footer {
 :root {
   --impact-high: #B3261E;
   --impact-high-soft: #FBE9E7;
-  --impact-medium: #B26A00;
+  --impact-medium: #8F5500;
   --impact-medium-soft: #FDF1DF;
   --impact-low: #5C6B80;
   --impact-low-soft: #E7EAEF;
@@ -2597,7 +2597,7 @@ table.trades { min-width: 820px; }
 }
 .article-disclaimer-label { font-size: 0.68rem; color: var(--color-ink-soft); margin-bottom: 6px; }
 aside.article-disclaimer p,
-.article-body aside.article-disclaimer p { font-size: 0.8rem; line-height: 1.55; color: #7A8696; }
+.article-body aside.article-disclaimer p { font-size: 0.8rem; line-height: 1.55; color: #56657A; }
 .back-link {
   display: inline-block;
   margin-top: 24px;
@@ -3077,7 +3077,7 @@ section.home-pub { padding: 80px 0; }
 /* ---- Homepage body: Julius Baer-style sections (Nov 2026) ---- */
 section.hp-sec { padding: 96px 0 0 !important; }
 section.hp-sec-last { padding-bottom: 104px !important; }
-.hp-eb { display: block; font: 600 0.7rem var(--font-sans); letter-spacing: .11em; text-transform: uppercase; color: #6B7A8F; }
+.hp-eb { display: block; font: 600 0.7rem var(--font-sans); letter-spacing: .11em; text-transform: uppercase; color: #56657A; }
 .hp-more { display: inline-flex; align-items: center; gap: 10px; font-size: .9rem; font-weight: 500; color: #16202D; border-bottom: 1px solid #16202D; padding-bottom: 3px; text-decoration: none; }
 .hp-more::after { content: "\2192"; transition: transform .15s ease; }
 .hp-more:hover::after, a:hover > .hp-more::after { transform: translateX(4px); }
@@ -3169,7 +3169,7 @@ a.hp-link:hover .hp-txt h3 { color: #2C4A72; }
 
 /* ---- About roadmap: progress bar with milestones (Nov 2026) ---- */
 section.ms-sec { padding: 96px 0 !important; }
-.ms-eb, .ms-when { display: block; font: 600 0.7rem var(--font-sans); letter-spacing: .11em; text-transform: uppercase; color: #6B7A8F; }
+.ms-eb, .ms-when { display: block; font: 600 0.7rem var(--font-sans); letter-spacing: .11em; text-transform: uppercase; color: #56657A; }
 .ms-head h2 { font-family: var(--font-serif); font-weight: 300; font-size: 2.7rem; line-height: 1.1; letter-spacing: -.01em; color: #16202D; margin: 12px 0 64px; }
 .ms { --gap: 24px; --col: calc((100% - 5 * var(--gap)) / 6); position: relative; }
 .ms-track { position: absolute; left: 0; right: calc(var(--col) + 0px); top: 0; height: 4px; background: #DDE1E6; border-radius: 4px; }
@@ -3184,7 +3184,7 @@ section.ms-sec { padding: 96px 0 !important; }
 .ms-tick { position: absolute; top: -8px; left: 0; width: 2px; height: 20px; background: #B9C1CC; }
 .ms-step.done .ms-tick { background: #16202D; }
 .ms-step.goal .ms-tick { display: none; }
-.ms-step:not(.done):not(.goal) .ms-when { color: #6B7480; }
+.ms-step:not(.done):not(.goal) .ms-when { color: #56657A; }
 .ms-step h3 { font-family: var(--font-serif); font-weight: 400; font-size: 1.12rem; line-height: 1.25; color: #16202D; margin: 8px 0 6px; }
 
 .ms-step p { margin: 0; font-size: .86rem; line-height: 1.55; color: #4A5666; }
@@ -3230,7 +3230,7 @@ h2:not(footer h2), h3:not(footer h3), h4:not(footer h4) { font-weight: 400 !impo
 .section-head h2, .hp-intro h2, .hp-follow h2, .ms-head h2, .roadmap-head h2,
 .hp-txt h3, .hp-follow-grid h3, .hp-dark-grid h3 { font-weight: 300 !important; letter-spacing: -0.01em; }
 .tag, .hp-eb, .ms-eb, .ms-when { font-family: var(--font-sans); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.11em; text-transform: uppercase; }
-.tag { color: #6B7A8F; }
+.tag { color: #56657A; }
 .focus-label, th, .tb-count, .tb-past, .tb-next { font-weight: 600; letter-spacing: 0.08em; }
 label { font-weight: 600; }
 .tb-title { font-family: var(--font-serif); font-weight: 400; font-size: 1.2rem; }
@@ -3601,3 +3601,6 @@ body.pg .mac-lang { font-family: var(--font-sans); font-size: .85rem; font-weigh
   body.pg .fa-cols { grid-template-columns: 1fr; }
   body.pg .fa-dates li { grid-template-columns: 1fr; }
 }
+
+body.pg .tb-read, .tb-read { margin: 16px 0 0; font-weight: 600; }
+.tb-read a { text-decoration: underline; text-underline-offset: 4px; }

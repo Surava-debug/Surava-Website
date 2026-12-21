@@ -267,10 +267,6 @@
 "de": "Über uns · Surava Capital",
 "en": "About — Surava Capital"
 },
-"18de0b47": {
-"de": "<span class=\"tb-head\"> <span class=\"tb-title\">Unsere Moderna-Trades</span> <span class=\"tb-sub\">Moderna war von Oktober bis November 2026 unser Unternehmen im Fokus. Unsere Berichterstattung dazu ist abgeschlossen. <a href=\"/insights/insight-05-moderna-hazard-ratio.html\">Zur Analyse</a></span> </span> <span class=\"tb-past\">Früherer Fokus</span> <span class=\"tb-count\">4 Trades</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
-"en": "<span class=\"tb-head\"> <span class=\"tb-title\">Our Moderna trades</span> <span class=\"tb-sub\">Moderna was our company in focus from October to November 2026. Our coverage of it is over. <a href=\"/insights/insight-05-moderna-hazard-ratio.html\">Read the analysis</a></span> </span> <span class=\"tb-past\">Past focus</span> <span class=\"tb-count\">4 trades</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
-},
 "19172e9e": {
 "de": "Einstieg",
 "en": "Entry"
@@ -650,6 +646,10 @@
 "3827c1f3": {
 "de": "Innerhalb von 72 Stunden nach den gemeinsamen Angriffen der USA und Israels auf Iran kam der Tankerverkehr durch die Strasse von Hormus praktisch zum Erliegen, und Brent-Rohöl erreichte kurzzeitig 120 Dollar. Wir schauen uns an, was die Bewegung antreibt und wie viel davon Fundamentaldaten und wie viel Narrativ ist.",
 "en": "Within 72 hours of joint US\\u2013Israeli strikes on Iran, tanker traffic through the Strait of Hormuz effectively halted and Brent crude briefly touched $120. We look at what's driving the move, and how much of it is fundamentals versus narrative."
+},
+"38338e6f": {
+"de": "<span class=\"tb-head\"> <span class=\"tb-title\">Moderna <span class=\"focus-ticker\">NASDAQ: MRNA</span></span> <span class=\"tb-sub\">Moderna war von Oktober bis November 2026 unser Unternehmen im Fokus. Unsere Berichterstattung dazu ist abgeschlossen.</span> </span> <span class=\"tb-past\">Früherer Fokus</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
+"en": "<span class=\"tb-head\"> <span class=\"tb-title\">Moderna <span class=\"focus-ticker\">NASDAQ: MRNA</span></span> <span class=\"tb-sub\">Moderna was our company in focus from October to November 2026. Our coverage of it is over.</span> </span> <span class=\"tb-past\">Past focus</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
 },
 "39325db3": {
 "de": "Unsere Artikel zu Zentralbanken, Wirtschaft und Ereignissen, die die Märkte bewegen. Die neusten zuerst.",
@@ -1170,6 +1170,10 @@
 "6cf763e8": {
 "de": "Das Schweizer Drei-Säulen-System, erklärt",
 "en": "The Swiss three-pillar system, explained"
+},
+"6d3b4a6b": {
+"de": "Zu unserer letzten Analyse",
+"en": "Read our last analysis"
 },
 "6d68264b": {
 "de": "Wirtschaftskalender",
@@ -1947,10 +1951,6 @@
 "de": "Starker Kurssturz, &minus;30 bis 40%",
 "en": "Sharp gap down, &minus;30 to 40%"
 },
-"aba5c8de": {
-"de": "<span class=\"tb-head\"> <span class=\"tb-title\">Moderna <span class=\"focus-ticker\">NASDAQ: MRNA</span></span> <span class=\"tb-sub\">Moderna war von Oktober bis November 2026 unser Unternehmen im Fokus. Unsere Berichterstattung dazu ist abgeschlossen. <a href=\"/insights/insight-07-moderna-q3-earnings.html\">Zu unserer letzten Analyse</a></span> </span> <span class=\"tb-past\">Früherer Fokus</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
-"en": "<span class=\"tb-head\"> <span class=\"tb-title\">Moderna <span class=\"focus-ticker\">NASDAQ: MRNA</span></span> <span class=\"tb-sub\">Moderna was our company in focus from October to November 2026. Our coverage of it is over. <a href=\"/insights/insight-07-moderna-q3-earnings.html\">Read our last analysis</a></span> </span> <span class=\"tb-past\">Past focus</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
-},
 "abd3cb7a": {
 "de": "Die 2. Säule, das BVG (Berufliche Vorsorge), auf Französisch LPP, ist die Pensionskasse, die an deinen Arbeitgeber gebunden ist. Sobald dein Lohn eine gesetzliche Schwelle überschreitet, müssen du und dein Arbeitgeber einen Prozentsatz davon in eine Pensionskasse einzahlen, die dieses Geld über dein Erwerbsleben hinweg anlegt.",
 "en": "Pillar 2, the BVG (Berufliche Vorsorge) or LPP in French, is the occupational pension fund tied to your employer. Once your salary crosses a legal threshold, both you and your employer are required to contribute a percentage of it into a pension fund, which invests that money over your working life."
@@ -2606,6 +2606,10 @@
 "e22987f4": {
 "de": "0.66 bis 0.72",
 "en": "0.66 to 0.72"
+},
+"e2620038": {
+"de": "<span class=\"tb-head\"> <span class=\"tb-title\">Unsere Moderna-Trades</span> <span class=\"tb-sub\">Moderna war von Oktober bis November 2026 unser Unternehmen im Fokus. Unsere Berichterstattung dazu ist abgeschlossen.</span> </span> <span class=\"tb-past\">Früherer Fokus</span> <span class=\"tb-count\">4 Trades</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
+"en": "<span class=\"tb-head\"> <span class=\"tb-title\">Our Moderna trades</span> <span class=\"tb-sub\">Moderna was our company in focus from October to November 2026. Our coverage of it is over.</span> </span> <span class=\"tb-past\">Past focus</span> <span class=\"tb-count\">4 trades</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
 },
 "e262d5fe": {
 "de": "Kurze Freude gegen langfristige Freiheit",
