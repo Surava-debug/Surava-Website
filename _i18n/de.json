@@ -115,10 +115,6 @@
 "de": "Aktiv verwaltete Fonds werben damit, dass ein fähiger Manager den Markt schlagen kann, indem er bessere Aktien auswählt als der Durchschnitt. Einige schaffen das in einzelnen Jahren. Das Problem ist die Beständigkeit: Die grosse Mehrheit der aktiv verwalteten Fonds bleibt nach Gebühren langfristig hinter ihrem Vergleichsindex zurück, und es gibt keinen verlässlichen Weg, im Voraus zu erkennen, welcher Fonds die Ausnahme sein wird.",
 "en": "The pitch for actively managed funds is that a skilled manager can beat the market by picking better stocks than the average investor. Some do, in any given year. The problem is consistency: the vast majority of actively managed funds underperform their benchmark index over long periods, once fees are accounted for, and there is no reliable way to identify in advance which fund will be the exception."
 },
-"0829e9ab": {
-"de": "Unternehmen im Fokus &middot; 30. Oktober 2026",
-"en": "Company in focus &middot; 30 October 2026"
-},
 "0831d0e7": {
 "de": "Vermögenssteuer: eine jährliche Steuer auf das, was du besitzt",
 "en": "Wealth tax: an annual tax on what you own"
@@ -455,10 +451,6 @@
 "de": "Moderna teilt sich die Gewinne aus dem Impfstoff 50/50 mit Merck.",
 "en": "Moderna shares the profits from the vaccine 50/50 with Merck."
 },
-"278b4ec0": {
-"de": "Unternehmen im Fokus &middot; 17. November 2026 &middot; 3 Min. Lesezeit",
-"en": "Company in focus &middot; 17 November 2026 &middot; 3 min read"
-},
 "279b4c1f": {
 "de": "auf Anfragen zu antworten und mit Ihnen zu kommunizieren",
 "en": "Respond to inquiries and communicate with you"
@@ -771,10 +763,6 @@
 "de": "Der Impfstoff wirkt, aber wie gut? Unser verständlicher Blick vor den Daten und unser Fazit danach.",
 "en": "The vaccine works, but how well? Our plain-language look before the data, and our conclusion after it."
 },
-"48463e22": {
-"de": "Unternehmen im Fokus &middot; 21. Oktober 2026",
-"en": "Company in focus &middot; 21 October 2026"
-},
 "48625bb8": {
 "de": "Ihr Erfolg beweist das Falsche",
 "en": "Their success proves the wrong thing"
@@ -818,10 +806,6 @@
 "4c4a2e80": {
 "de": "Haftungsausschluss",
 "en": "Disclaimer"
-},
-"4c972a3a": {
-"de": "Guide &middot; Grundlagen des Anlegens &middot; 6 Min. Lesezeit",
-"en": "Guide &middot; Investing basics &middot; 6 min read"
 },
 "4ccaddfe": {
 "de": "Trades · Surava Capital",
@@ -1038,10 +1022,6 @@
 "605c5035": {
 "de": "Frag dich",
 "en": "Ask yourself"
-},
-"60c6f27c": {
-"de": "Guide · 4 Min. Lesezeit",
-"en": "Guide · 4 min read"
 },
 "60eff084": {
 "de": "Diese Website kann Links zu Websites Dritter enthalten. Wir unterstützen diese nicht und sind nicht für Inhalte, Richtigkeit oder Praktiken von Websites Dritter verantwortlich.",
@@ -1262,10 +1242,6 @@
 "71cf3b05": {
 "de": "Unternehmen im Fokus &middot; 3 Min. Lesezeit &middot; 21. Oktober 2026",
 "en": "Company Focus &middot; 3 min read &middot; 21 October 2026"
-},
-"72d96c62": {
-"de": "Guide · 6 Min. Lesezeit",
-"en": "Guide · 6 min read"
 },
 "73330b22": {
 "de": "2. Säule: die berufliche Vorsorge, die die Hauptlast trägt",
@@ -1751,6 +1727,10 @@
 "de": "<strong>Direkt vom Broker.</strong> Zeiten und Kurse stammen aus unserem Export von Trading 212, nicht aus dem Gedächtnis.",
 "en": "<strong>Straight from the broker.</strong> Times and prices are copied from our Trading 212 export, not typed from memory."
 },
+"9913831a": {
+"de": "17. November 2026",
+"en": "17 November 2026"
+},
 "99df0a52": {
 "de": "Vermögensverwaltung",
 "en": "Wealth Management"
@@ -1770,10 +1750,6 @@
 "9a382734": {
 "de": "Sie können uns jederzeit kontaktieren, um zu erfragen, welche Personendaten wir über Sie speichern, um Berichtigungen zu verlangen oder um die Löschung von Informationen zu beantragen, die wir nicht aufgrund von Gesetz oder Vorschriften aufbewahren müssen.",
 "en": "You may contact us at any time to ask what personal information we hold about you, request corrections, or ask that we delete information we are not required to retain by law or regulation."
-},
-"9a830c71": {
-"de": "Tool",
-"en": "Tool"
 },
 "9ad0ccff": {
 "de": "Kontakt",
@@ -2099,10 +2075,6 @@
 "de": "Wie verdient diese Person Geld?",
 "en": "How does this person make money?"
 },
-"b6971edf": {
-"de": "Guide · 5 Min. Lesezeit",
-"en": "Guide · 5 min read"
-},
 "b6aeed68": {
 "de": "Die meisten Länder finanzieren die Altersvorsorge über eine einzige staatliche Rente oder überlassen sie fast ganz dem privaten Sparen. Die Schweiz macht weder das eine noch das andere. Sie teilt die Aufgabe auf drei getrennte Systeme auf, die Säulen, jede mit eigenem Zweck und eigenem Risiko. Die Idee: Keine Säule muss alles allein leisten, und kein einzelner Ausfall kann deine Altersvorsorge auslöschen.",
 "en": "Most countries fund retirement through a single state pension, or leave it almost entirely to private savings. Switzerland does neither. It splits the job across three distinct systems, called pillars, each with a different purpose and a different level of risk. The idea is that no single pillar has to do all the work, and no single failure can wipe out your retirement."
@@ -2114,6 +2086,10 @@
 "b78ebb44": {
 "de": "=",
 "en": "6M"
+},
+"b7c4ed67": {
+"de": "21. Oktober 2026",
+"en": "21 October 2026"
 },
 "b7cb47e2": {
 "de": "Das Kleingedruckte",
@@ -2323,10 +2299,6 @@
 "de": "<span class=\"tb-head\"> <span class=\"tb-title\">Nächstes Unternehmen</span> <span class=\"tb-sub\">Das nächste Unternehmen erscheint hier, sobald uns etwas auffällt.</span> </span> <span class=\"tb-next\">Als Nächstes</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
 "en": "<span class=\"tb-head\"> <span class=\"tb-title\">Next company</span> <span class=\"tb-sub\">The next company goes here once something catches our attention.</span> </span> <span class=\"tb-next\">Next</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
 },
-"cc0f7305": {
-"de": "Guide &middot; Verhaltensökonomie &middot; 4 Min. Lesezeit",
-"en": "Guide &middot; Behavioral finance &middot; 4 min read"
-},
 "cc11b3a2": {
 "de": "Kontext",
 "en": "Context"
@@ -2350,10 +2322,6 @@
 "ce30c5a7": {
 "de": "Die 4%-Regel, rückwärts angewendet: Multipliziere deine Jahresausgaben mit 25, um ein erstes Ziel zu schätzen.",
 "en": "The 4% rule, worked in reverse: multiply annual spending by 25 to estimate a starting target."
-},
-"ce9e6bec": {
-"de": "Guide &middot; Verhaltensökonomie &middot; 5 Min. Lesezeit",
-"en": "Guide &middot; Behavioral finance &middot; 5 min read"
 },
 "cecf55a1": {
 "de": "Keiner dieser Denkfehler verschwindet, nur weil du ihn kennst. Das Wissen macht dich nicht immun, aber es bereitet dich vor. Die eigenen Schwächen und Neigungen zu erkennen, ist der erste Schritt zu finanzieller Verantwortung und echter Finanzkompetenz.",
@@ -2402,6 +2370,10 @@
 "d0c28d00": {
 "de": "Erklärt es oder drängt es?",
 "en": "Is it explaining or pushing?"
+},
+"d0dabb8d": {
+"de": "30. Oktober 2026",
+"en": "30 October 2026"
 },
 "d14cdbc1": {
 "de": "Schreib vor dem Kauf auf, warum du kaufst und was dich widerlegen würde.",

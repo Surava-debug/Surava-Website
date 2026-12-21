@@ -3450,7 +3450,8 @@ body.pg .article-card .thumb { border-radius: 0; height: auto !important; aspect
 body.pg .article-card .body { padding: 14px 0 0; }
 body.pg .article-card .meta { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: .85rem; color: var(--color-ink-soft); margin-bottom: 6px; }
 body.pg .article-card h3 { font-family: var(--font-serif); font-weight: 600; font-size: 1.35rem; line-height: 1.3; margin: 0 0 8px; }
-body.pg .article-card .human-badge, body.pg .article-card .ai-badge { margin-bottom: 8px; }
+body.pg .article-card .human-badge, body.pg .article-card .ai-badge { display: block; background: none !important; padding: 0 !important; margin: 0 0 6px; font-size: .85rem !important; font-weight: 400 !important; letter-spacing: 0 !important; text-transform: none !important; }
+body.pg .article-card .human-badge { color: var(--color-ink-soft) !important; }
 body.pg .card-link { font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 body.pg .coming-soon-box { border: 0; border-radius: 0; padding: 0; background: transparent; }
 body.pg .coming-soon-single { align-self: start; justify-content: flex-start; gap: 4px; }
