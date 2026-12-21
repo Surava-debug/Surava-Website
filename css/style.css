@@ -3544,3 +3544,10 @@ body.pg .home-about div { display: flex; flex-wrap: wrap; gap: 24px; }
   body.pg .home-earlier { grid-template-columns: 1fr; }
   body.pg .home-about p { font-size: 1.2rem; }
 }
+
+/* teaser photos with credit */
+body.pg .pg-lead-fig img { height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+body.pg .pg-lead-fig figcaption, body.pg .pg-credit { margin: 6px 0 0; font-size: .75rem; color: var(--color-ink-soft); }
+body.pg .home-earlier img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 14px; border: 1px solid var(--color-line); background: #fff; }
+body.pg .home-earlier article { display: flex; flex-direction: column; }
+body.pg .home-earlier .pg-credit { margin: -8px 0 10px; }
