@@ -48,9 +48,15 @@ const focusArchive = [
         id: "analysis-esmo-2026",
         date: "Sa, 24. Okt.",
         event: "Phase-3-Melanomdaten am ESMO",
-        text: "Der Impfstoff wirkt, aber wie gut? Unser verständlicher Blick vor den Daten und unser Fazit danach.",
-        url: "/de/insights/insight-05-moderna-hazard-ratio.html",
-        conclusion: true
+        text: "Der Impfstoff wirkt, aber wie gut? Unser verständlicher Blick vor den Daten.",
+        url: "/de/insights/insight-05-moderna-hazard-ratio.html"
+      },
+      {
+        id: "analysis-leak-2026",
+        date: "Fr, 30. Okt.",
+        event: "Unser Fazit zum Daten-Leak",
+        text: "Die Daten sickerten zwei Tage zu früh durch, und der Ausverkauf kam früher. Was die Zahlen zeigten und wo die Aktie Halt fand.",
+        url: "/de/insights/insight-06-moderna-conclusion.html"
       },
       {
         id: "analysis-q3-2026",

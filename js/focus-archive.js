@@ -48,9 +48,15 @@ const focusArchive = [
         id: "analysis-esmo-2026",
         date: "Sat, 24 Oct",
         event: "Phase 3 melanoma data at ESMO",
-        text: "The vaccine works, but how well? Our plain-language look before the data, and our conclusion after it.",
-        url: "/insights/insight-05-moderna-hazard-ratio.html",
-        conclusion: true
+        text: "The vaccine works, but how well? Our plain-language look before the data.",
+        url: "/insights/insight-05-moderna-hazard-ratio.html"
+      },
+      {
+        id: "analysis-leak-2026",
+        date: "Fri, 30 Oct",
+        event: "Our conclusion on the data leak",
+        text: "The data leaked two days early and the selloff came early. What the numbers showed and where the stock held.",
+        url: "/insights/insight-06-moderna-conclusion.html"
       },
       {
         id: "analysis-q3-2026",

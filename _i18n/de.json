@@ -59,10 +59,6 @@
 "de": "Gibt es Zeitdruck?",
 "en": "Is there time pressure?"
 },
-"044d75ef": {
-"de": "Update vom 30. Oktober: das Leak, das Moderna zwei Tage zu früh bewegte",
-"en": "Update, 30 October: the leak that moved Moderna two days early"
-},
 "04617829": {
 "de": "Nimm zwei Personen. Beide legen bis 65 jeden Monat CHF 200 an, und beide erzielen dieselbe angenommene Durchschnittsrendite von 6% pro Jahr. Der einzige Unterschied: Eine beginnt mit 18, die andere mit 25.",
 "en": "Take two people. Both invest CHF 200 every month until they turn 65, and both earn the same assumed average return of 6% per year. The only difference: one starts at 18, the other at 25."
@@ -86,6 +82,10 @@
 "05348d50": {
 "de": "Umsatz 1.31 Milliarden Dollar, Wachstumsziel 2026 auf 15-25% angehoben",
 "en": "Revenue $1.31 billion, 2026 growth target raised to 15-25%"
+},
+"055fb779": {
+"de": "Unternehmen im Fokus &middot; 3 Min. Lesezeit &middot; 30. Oktober 2026",
+"en": "Company Focus &middot; 3 min read &middot; 30 October 2026"
 },
 "05ef5ac9": {
 "de": "Finanzbildung für alle.",
@@ -431,9 +431,9 @@
 "de": "unsere Bildungsinhalte bereitzustellen, zu pflegen und zu verbessern",
 "en": "Provide, maintain, and improve our educational content"
 },
-"25ffa6b9": {
-"de": "Am 30. Oktober mit unserem Fazit aktualisiert",
-"en": "Updated 30 October with our conclusion"
+"25d6ce2f": {
+"de": "Davor: <a href=\"/insights/insight-06-moderna-conclusion.html\">unser Fazit zum Daten-Leak</a>",
+"en": "Earlier: <a href=\"/insights/insight-06-moderna-conclusion.html\">our conclusion on the data leak</a>"
 },
 "2675db21": {
 "de": "Wirtschaft auf einen Blick",
@@ -570,6 +570,10 @@
 "323686ee": {
 "de": "Anlegen 101: Vom ersten Konto zum ersten Portfolio",
 "en": "Investing 101: From your first account to your first portfolio"
+},
+"3239dc91": {
+"de": "Das Leak, das Moderna zwei Tage zu früh bewegte",
+"en": "The Leak That Moved Moderna Two Days Early"
 },
 "32d3ab85": {
 "de": "Surava Capital («Surava Capital», «wir», «uns» oder «unser») respektiert Ihre Privatsphäre. Diese Datenschutzerklärung erläutert, welche Informationen wir erheben, wie wir sie verwenden und welche Wahlmöglichkeiten Sie bezüglich Ihrer Informationen haben, wenn Sie unsere Website besuchen oder uns kontaktieren.",
@@ -747,10 +751,6 @@
 "de": "Möchtest du sehen, wie wir denken?",
 "en": "Want to see how we think?"
 },
-"450f1a8e": {
-"de": "Dieser Artikel ist jetzt Teil unserer Moderna-Analyse. Weiter zum Update.",
-"en": "This article is now part of our Moderna analysis. Continue to the update."
-},
 "45be7fee": {
 "de": "Vermögenssteuer und Verrechnungssteuer, erklärt",
 "en": "Wealth Tax and Withholding Tax, Explained"
@@ -762,10 +762,6 @@
 "47d76530": {
 "de": "1. Säule: die AHV, das Sicherheitsnetz für alle",
 "en": "Pillar 1: AHV, the safety net for everyone"
-},
-"4812fe6d": {
-"de": "Der Impfstoff wirkt, aber wie gut? Unser verständlicher Blick vor den Daten und unser Fazit danach.",
-"en": "The vaccine works, but how well? Our plain-language look before the data, and our conclusion after it."
 },
 "48625bb8": {
 "de": "Ihr Erfolg beweist das Falsche",
@@ -830,6 +826,10 @@
 "4f576584": {
 "de": "ein Verlust",
 "en": "a loss"
+},
+"504c4fcf": {
+"de": "Dies ist der Nachtrag zu <a href=\"/insights/insight-05-moderna-hazard-ratio.html\">unserer Analyse vom 21. Oktober</a>. Wir haben sie am Morgen des 22. Oktober fertiggestellt, also vor dem Leak, und seither nicht verändert.",
+"en": "This is the follow-up to <a href=\"/insights/insight-05-moderna-hazard-ratio.html\">our analysis from 21 October</a>, which we finished on the morning of 22 October, before the leak, and have not changed since."
 },
 "50ab40bd": {
 "de": "Einordnung, keine Empfehlungen.",
@@ -1083,6 +1083,10 @@
 "de": "Altersvorsorge",
 "en": "Retirement Planning"
 },
+"67d62945": {
+"de": "Das Leak, das Moderna zwei Tage zu früh bewegte — Surava Capital",
+"en": "The Leak That Moved Moderna Two Days Early — Surava Capital"
+},
 "67eeed61": {
 "de": "Bei Fragen zu diesen Hinweisen <a href=\"/contact/\" style=\"color:var(--color-accent-dark); font-weight:600;\">kontaktieren Sie uns bitte</a>.",
 "en": "For questions about these disclosures, please <a href=\"/contact/\" style=\"color:var(--color-accent-dark); font-weight:600;\">contact us</a>."
@@ -1275,6 +1279,10 @@
 "de": "Statt zu fragen, ob eine Beratung vertrauenswürdig ist, frag einfach: Wie genau werden Sie für genau diese Empfehlung bezahlt? Eine Fee-only-Beratung sollte das in einem Satz beantworten können, ohne Unklarheit darüber, wer sie sonst noch bezahlen könnte.",
 "en": "Rather than asking whether an advisor is trustworthy, a more useful question is simply: how exactly do you get paid, on this specific recommendation? A fee-only advisor should be able to answer that in one sentence, with no ambiguity about who else might be compensating them."
 },
+"7661e659": {
+"de": "Was passiert ist",
+"en": "What happened"
+},
 "76b1b665": {
 "de": "Q3-2026-Ergebnisse",
 "en": "Q3 2026 results"
@@ -1386,6 +1394,10 @@
 "7e50af18": {
 "de": "Wer einen ganzen Index kauft, ist automatisch über alle Unternehmen darin diversifiziert. Hat ein Unternehmen im SMI ein schreckliches Jahr, ist sein Gewicht im Index klein genug, dass es nicht deine ganze Anlage versenkt. Du wettest nie auf das Schicksal eines einzelnen Unternehmens, sondern auf die gemeinsame Entwicklung eines ganzen Marktes.",
 "en": "Buying an entire index also means you are automatically diversified across every company in it. If one company in the SMI has a terrible year, its weight in the index is small enough that it does not sink your entire investment. You are never betting on a single company's fortune, you are betting on the combined performance of an entire market."
+},
+"7ef33877": {
+"de": "Wie es weiterging: <a href=\"/insights/insight-06-moderna-conclusion.html\">Das Leak, das Moderna zwei Tage zu früh bewegte</a>",
+"en": "What happened next: <a href=\"/insights/insight-06-moderna-conclusion.html\">The leak that moved Moderna two days early</a>"
 },
 "7f0155a6": {
 "de": "Diversifikation, ohne Fachjargon erklärt · Surava Capital",
@@ -1591,6 +1603,10 @@
 "de": "Jede Säule hat eine andere Aufgabe. Zusammen sollen sie rund 60% oder mehr deines bisherigen Einkommens ersetzen.",
 "en": "Each pillar has a different job. Together, they are designed to replace roughly 60% or more of your pre-retirement income."
 },
+"8ed8c0ca": {
+"de": "Die Analyse spiegelt den Stand vom 30. Oktober 2026 und kann von den Ereignissen überholt werden. Datenquellen: Mitteilungen von Moderna und Merck, ESMO, S&amp;P Global (über StockAnalysis), CNBC, SEC-Berichte, Benzinga, EMJ, Yahoo Finance und Nasdaq.",
+"en": "The analysis reflects conditions as of 30 October 2026 and may be overtaken by events. Data cited from Moderna and Merck company releases, ESMO, S&amp;P Global (via StockAnalysis), CNBC, SEC filings, Benzinga, EMJ, Yahoo Finance and Nasdaq."
+},
 "8f3eabab": {
 "de": "Die Beratung hat einen Anreiz, das zu empfehlen, was die höchste Provision bringt, und nicht unbedingt das, was für dich am besten ist.",
 "en": "The advisor is incentivized to recommend whatever pays the highest commission, not necessarily what's best for you."
@@ -1626,6 +1642,10 @@
 "90e60ec0": {
 "de": "Der Markt wird jede dieser Neigungen auf die Probe stellen. Das Ziel ist nicht, sie nie zu spüren. Das Ziel ist, sie zu bemerken, bevor sie für dich entscheiden.",
 "en": "The market will test every one of these tendencies. The goal is not to never feel them. The goal is to notice them before they make the decision for you."
+},
+"911bbd7e": {
+"de": "Der Impfstoff wirkt, aber wie gut? Unser verständlicher Blick vor den Daten.",
+"en": "The vaccine works, but how well? Our plain-language look before the data."
 },
 "914d50ae": {
 "de": "Angenommene Rendite",
@@ -1682,10 +1702,6 @@
 "9680e574": {
 "de": "«Wie viel brauche ich für die Pension?» Die Antwort ist meist eine vage, beängstigende Zahl. Sinnvoller ist es, bei deinen Ausgaben anzusetzen statt bei einer abstrakten Riesensumme.",
 "en": "\"How much do I need to retire?\" usually gets answered with a vague, scary-sounding number. A more useful approach starts with your spending, not a headline figure."
-},
-"96bc6b05": {
-"de": "<span>Lies unser Fazit zum Datenleck</span><span class=\"fa-cta-arrow\" aria-hidden=\"true\">&rarr;</span>",
-"en": "<span>Read our conclusion on the data leak</span><span class=\"fa-cta-arrow\" aria-hidden=\"true\">&rarr;</span>"
 },
 "96cf88cb": {
 "de": "Peloton zeigt, wie das abläuft. Nach dem Boom von 2020 erreichte der Aktienkurs Ende Dezember 2020 seinen Höchststand bei rund 152 Dollar. Bis April 2021 fiel er um 35%, und viele nannten die Aktie günstig. Drei Jahre später stand sie bei 3.11 Dollar, 98% unter dem Höchststand.",
@@ -1747,6 +1763,10 @@
 "de": "Kontakt",
 "en": "Contact Us"
 },
+"9c7c49c4": {
+"de": "Die Daten sickerten zwei Tage zu früh durch, und der Ausverkauf kam früher. Was die Zahlen zeigten und wo die Aktie Halt fand.",
+"en": "The data leaked two days early and the selloff came early. What the numbers showed and where the stock held."
+},
 "9cfa38f6": {
 "de": "Die 1. Säule verhindert, dass du ins Bodenlose fällst. Die 2. Säule leistet über deinen Arbeitgeber den Grossteil des Einkommensersatzes. Die 3. Säule ist die einzige, die du ganz selbst steuerst, und dort entscheidet sich die Höhe deines späteren Einkommens wirklich.",
 "en": "Pillar 1 keeps you from falling through the floor. Pillar 2 does most of the actual replacement work through your employer. Pillar 3 is the only pillar you fully control, and it is where the size of your eventual retirement income is really decided."
@@ -1774,6 +1794,10 @@
 "a03f9046": {
 "de": "Modernas Quartal war wirklich gut: ein überraschender Gewinn, eine höhere Umsatzprognose und tiefere Ausgaben. Doch die Aktie wird nicht auf Quartalszahlen bewertet. Anleger wetten auf den Krebsimpfstoff, und der Analyst Day zeigte, dass diese Wette ab 2027 teurer wird. Der Rückgang sieht nach einer Neubewertung dieser Kosten aus, nicht nach Leerverkäufern im Squeeze.",
 "en": "Moderna's quarter was genuinely good: a surprise profit, a higher sales forecast and lower spending. But the stock is not priced on quarterly earnings. Investors are betting on the cancer vaccine, and Analyst Day showed that this bet gets more expensive from 2027. The pullback looks like investors repricing those costs, not short sellers being squeezed."
+},
+"a0451f42": {
+"de": "Fr, 30. Okt.",
+"en": "Fri, 30 Oct"
 },
 "a058a98e": {
 "de": "<span class=\"ms-tick\" aria-hidden=\"true\"></span><span class=\"ms-when\">Das Ziel</span>",
@@ -1883,13 +1907,13 @@
 "de": "Drei junge Menschen im Gespräch auf Bänken im Freien, eine Person arbeitet am Laptop",
 "en": "Three young people talking on benches outside, one working on a laptop"
 },
-"a9b0d5e0": {
-"de": "Dieser Artikel ist umgezogen — Surava Capital",
-"en": "This article has moved — Surava Capital"
-},
 "a9e7cb46": {
 "de": "Quelle: <a href=\"https://fred.stlouisfed.org/series/UNRATE\" target=\"_blank\" rel=\"noopener\">U.S. Bureau of Labor Statistics</a>",
 "en": "Source: <a href=\"https://fred.stlouisfed.org/series/UNRATE\" target=\"_blank\" rel=\"noopener\">U.S. Bureau of Labor Statistics</a>"
+},
+"a9ea2f93": {
+"de": "Unser Fazit zum Daten-Leak",
+"en": "Our conclusion on the data leak"
 },
 "a9f2cd31": {
 "de": "«Leg nicht alle Eier in einen Korb» ist schon die ganze Idee. Selten erklärt wird, warum das wirklich funktioniert, mathematisch und nicht nur aus dem Bauch heraus.",
@@ -1970,10 +1994,6 @@
 "aea8f535": {
 "de": "Geld, das du vor der Pensionierung brauchen könntest, oder Ersparnisse über deine jährliche 3a-Grenze hinaus.",
 "en": "Money you might need before retirement, or savings beyond what fits in your annual 3a limit."
-},
-"af2c044d": {
-"de": "Die stärkste jüngste Unterstützung hielt. Die Zone von 209 bis 217 Dollar gab nach, doch die Zone von 183 bis 197 Dollar aus unserer <a href=\"#chart-levels\">Chartanalyse</a> fing den Fall auf. Im Tagesverlauf rutschte die Aktie kurz auf rund 180 Dollar, aber kein Schlusskurs lag unter 197 Dollar. Der tiefste Schlusskurs waren 198.85 Dollar am 26. Oktober, und bis zum 30. Oktober stand die Aktie wieder bei 221.72 Dollar. Das zeigt, wo Käufer diesmal eingestiegen sind, nicht wo sie es das nächste Mal tun.",
-"en": "The strongest recent floor held. The 209 to 217 dollar zone gave way, but the 183 to 197 dollar zone from our <a href=\"#chart-levels\">chart analysis</a> caught the fall. During the day the stock briefly dipped to about 180 dollars, yet no close fell below 197 dollars. The lowest close was 198.85 dollars on 26 October, and by 30 October the stock was back at 221.72 dollars. That shows where buyers stepped in this time, not where they will next time."
 },
 "b037467d": {
 "de": "Gründer &amp; Makroanalyst",
@@ -2259,13 +2279,13 @@
 "de": "Sieh den Faktor 25 als groben Anhaltspunkt für ein Gespräch, nicht als präzises Ziel. Deine tatsächliche Zahl hängt von deinen erwarteten Renten aus AHV und BVG, deinem Pensionierungsalter, der Flexibilität deiner Ausgaben und der Dauer ab, für die du das Geld voraussichtlich brauchst.",
 "en": "Treat the 25x figure as a rough anchor for a conversation, not a precise target. Your actual number depends on your expected AHV and BVG income, your retirement age, how flexible your spending can be, and how long you expect to need the money for."
 },
-"c9d1a5f2": {
-"de": "Die Daten kamen früh, der Ausverkauf kam früh, und die durchgesickerten Zahlen waren die echten. Unser Rückblick auf die ESMO-Woche. Der Text oben war am Morgen des 22. Oktober fertig, also vor dem Leak, und wurde seither nicht verändert.",
-"en": "The data came out early, the selloff came early, and the leaked numbers were the real ones. Our wrap-up of the ESMO week. The text above was finished on the morning of 22 October, before the leak, and has not been changed since."
-},
 "cac7bbb6": {
 "de": "Anna Muster",
 "en": "Jane Doe"
+},
+"cb55b15c": {
+"de": "Die Phase-3-Daten zu Modernas Melanom-Impfstoff sickerten zwei Tage vor der ESMO durch, und der Ausverkauf begann früher. Unser Fazit zum Leak, zu den Zahlen und dazu, was als Nächstes kommt.",
+"en": "Moderna's Phase 3 melanoma data leaked two days before ESMO and the selloff started early. Our conclusion on the leak, the numbers and what comes next."
 },
 "cbe6dd23": {
 "de": "<span class=\"tb-head\"> <span class=\"tb-title\">Nächstes Unternehmen</span> <span class=\"tb-sub\">Das nächste Unternehmen erscheint hier, sobald uns etwas auffällt.</span> </span> <span class=\"tb-next\">Als Nächstes</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
@@ -2343,10 +2363,6 @@
 "de": "«Sell the News», &minus;15 bis 25%",
 "en": "\"Sell the news\", &minus;15 to 25%"
 },
-"d0b37ec6": {
-"de": "Die Analyse spiegelt den Stand vom 21. Oktober 2026, das Update den Stand vom 30. Oktober 2026. Beide können von den Ereignissen überholt werden. Datenquellen: Mitteilungen von Moderna und Merck, ESMO, S&amp;P Global (über StockAnalysis), CNBC, SEC-Berichte, Benzinga, EMJ, Yahoo Finance und Nasdaq. Die Chancen zur Hazard Ratio sind unsere eigene Schätzung.",
-"en": "The analysis reflects conditions as of 21 October 2026, the update those as of 30 October 2026. Both may be overtaken by events. Data cited from Moderna and Merck company releases, ESMO, S&amp;P Global (via StockAnalysis), CNBC, SEC filings, Benzinga, EMJ, Yahoo Finance and Nasdaq. Hazard ratio odds are our own estimate."
-},
 "d0c28d00": {
 "de": "Erklärt es oder drängt es?",
 "en": "Is it explaining or pushing?"
@@ -2354,6 +2370,10 @@
 "d14cdbc1": {
 "de": "Schreib vor dem Kauf auf, warum du kaufst und was dich widerlegen würde.",
 "en": "Write down why you are buying before you buy, and what would prove you wrong."
+},
+"d19bf77b": {
+"de": "Die Daten kamen früh, der Ausverkauf kam früh, und die durchgesickerten Zahlen waren die echten. Unser Fazit zur ESMO-Woche.",
+"en": "The data came out early, the selloff came early, and the leaked numbers were the real ones. Our conclusion on the ESMO week."
 },
 "d1a0e1b9": {
 "de": "30-Minuten-Kerzenchart von Moderna vom 21. Oktober bis 17. November 2026 in Prozent. Nach dem Melanom-Datenleck fällt die Aktie um rund 18%, erholt sich, springt rund um die Q3-Zahlen vom 6. November auf etwa 26% über den Start und rutscht bis zum 17. November auf etwa 6% unter den Start",
@@ -2635,6 +2655,10 @@
 "de": "=",
 "en": "Mathias Hinderer"
 },
+"e68c1921": {
+"de": "Die stärkste jüngste Unterstützung hielt. Die Zone von 209 bis 217 Dollar gab nach, doch die Zone von 183 bis 197 Dollar aus unserer <a href=\"/insights/insight-05-moderna-hazard-ratio.html#chart-levels\">Chartanalyse</a> fing den Fall auf. Im Tagesverlauf rutschte die Aktie kurz auf rund 180 Dollar, aber kein Schlusskurs lag unter 197 Dollar. Der tiefste Schlusskurs waren 198.85 Dollar am 26. Oktober, und bis zum 30. Oktober stand die Aktie wieder bei 221.72 Dollar. Das zeigt, wo Käufer diesmal eingestiegen sind, nicht wo sie es das nächste Mal tun.",
+"en": "The strongest recent floor held. The 209 to 217 dollar zone gave way, but the 183 to 197 dollar zone from our <a href=\"/insights/insight-05-moderna-hazard-ratio.html#chart-levels\">chart analysis</a> caught the fall. During the day the stock briefly dipped to about 180 dollars, yet no close fell below 197 dollars. The lowest close was 198.85 dollars on 26 October, and by 30 October the stock was back at 221.72 dollars. That shows where buyers stepped in this time, not where they will next time."
+},
 "e69b795a": {
 "de": "Wir alle kennen das Gefühl. Du triffst eine Einschätzung, der Markt läuft in deine Richtung, und für einen Moment fühlt es sich an, als hättest du die ganze Finanzwelt verstanden. Dann beweist dir der Markt das Gegenteil.",
 "en": "Everyone knows the feeling. You make a call, the market moves your way, and for a moment it feels like you have understood how the whole financial world works. Then the market proves otherwise."
@@ -2662,6 +2686,10 @@
 "e8588c04": {
 "de": "Im August gaben Moderna und Merck bekannt, dass ihr personalisierter Melanom-Impfstoff die Hauptziele in einer Studie der letzten Phase (Phase 3) erreicht hat. Die Aktie sprang an einem einzigen Tag um 177% und notiert jetzt bei rund <strong>246 Dollar</strong>. Damit ist Moderna fast <strong>100 Milliarden Dollar</strong> wert, verkauft aber nur für rund 2 Milliarden Dollar im Jahr und schreibt weiterhin Verluste. Ein Teil der Rally seit diesem Sprung hat nichts mit neuen Daten zu tun: Modernas Rückkehr in den Nasdaq-100 im Oktober zwang Indexfonds, die Aktie zu kaufen, unabhängig von Preis oder Fundamentaldaten.",
 "en": "In August, Moderna and Merck announced that their personalised melanoma vaccine had met its main goals in a final-stage (Phase 3) trial. The stock jumped 177% in a single day and now trades around <strong>246 dollars</strong>. That makes Moderna worth almost <strong>100 billion dollars</strong>, while it sells only about 2 billion dollars a year and still loses money. Part of the rally since that jump has nothing to do with new data: Moderna's return to the Nasdaq-100 in October meant index funds tracking it had to buy the stock, regardless of price or fundamentals."
+},
+"e869b14a": {
+"de": "Die Analyse spiegelt den Stand vom 21. Oktober 2026 und kann von den Ereignissen überholt werden. Datenquellen: Mitteilungen von Moderna und Merck, ESMO, S&amp;P Global (über StockAnalysis), CNBC, SEC-Berichte, Benzinga, EMJ, Yahoo Finance und Nasdaq. Die Chancen zur Hazard Ratio sind unsere eigene Schätzung.",
+"en": "The analysis reflects conditions as of 21 October 2026 and may be overtaken by events. Data cited from Moderna and Merck company releases, ESMO, S&amp;P Global (via StockAnalysis), CNBC, SEC filings, Benzinga, EMJ, Yahoo Finance and Nasdaq. Hazard ratio odds are our own estimate."
 },
 "e88638f2": {
 "de": "Was Diversifikation wirklich bewirkt",
@@ -2918,6 +2946,10 @@
 "f9aecfe1": {
 "de": "Sieh, was aus regelmässigem monatlichem Anlegen über die Zeit werden könnte und wie viel davon vom Zinseszins statt von deinen Einzahlungen kommt.",
 "en": "See what regular monthly investing could grow into over time, and how much of it comes from compounding rather than your own contributions."
+},
+"f9f4fc1d": {
+"de": "Unser Fazit nach den Daten: zum Nachtrag vom 30. Oktober",
+"en": "Our conclusion after the data: read the follow-up from 30 October"
 },
 "f9fd7777": {
 "de": "Wie viel brauchst du wirklich für den Ruhestand?",

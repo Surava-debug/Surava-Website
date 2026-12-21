@@ -35,7 +35,7 @@ CODE = I18N / "de-code.json"
 ENGLISH_ONLY = {
     "insights/insight-01-iran-oil-markets.html",
 }
-NOT_INDEXED = {"404.html", "insights/insight-06-moderna-conclusion.html"}  # the second only forwards old links
+NOT_INDEXED = {"404.html"}
 SECTIONS = ["about", "contact", "education", "insights", "legal", "markets", "trades"]
 JS_FILES = ["script.js", "articles.js", "catalysts.js", "focus-archive.js", "trades.js", "economy-glance.js"]
 

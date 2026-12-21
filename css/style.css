@@ -3592,3 +3592,7 @@ body.pg .mac-lang { font-family: var(--font-sans); font-size: .85rem; font-weigh
 
 body.pg .tb-read, .tb-read { margin: 16px 0 0; font-weight: 600; }
 .tb-read a { text-decoration: underline; text-underline-offset: 4px; }
+
+/* "What happened next" links in articles: plain text link, no pill */
+.article-body .article-next { margin: 8px 0 28px; padding: 0; border: 0; border-radius: 0; background: none; font-size: 1.02rem; }
+.article-body .article-next a { color: var(--color-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
