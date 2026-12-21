@@ -875,6 +875,10 @@
 "de": "Sein Krebsimpfstoff senkte das Risiko, dass das Melanom zurückkehrt. Die Aktie verdoppelte sich an einem Tag.",
 "en": "Its cancer vaccine cut the risk of melanoma returning. The shares doubled in a day."
 },
+"54acc280": {
+"de": "Hier starten",
+"en": "Start here"
+},
 "55e08773": {
 "de": "Einzahlungen sind bis zur jährlichen Höchstgrenze des Bundes vom steuerbaren Einkommen abziehbar. Das Wachstum bleibt bis zum Bezug steuerfrei.",
 "en": "Contributions deductible from taxable income, up to the annual federal limit. Growth is untaxed until withdrawal."
@@ -1478,10 +1482,6 @@
 "8421040f": {
 "de": "Rechner für dein Anlagewachstum · Surava Capital",
 "en": "Investment Growth Calculator — Surava Capital"
-},
-"844fc05b": {
-"de": "<a class=\"btn btn-primary\" href=\"/education/\">Hier starten</a><a class=\"pg-link\" href=\"/insights/\">Zur Analyse</a>",
-"en": "<a class=\"btn btn-primary\" href=\"/education/\">Start here</a><a class=\"pg-link\" href=\"/insights/\">Read the analysis</a>"
 },
 "84c5b876": {
 "de": "Reingewinn",
