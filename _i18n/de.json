@@ -3,6 +3,10 @@
 "de": "<strong>Sicherheit:</strong> ob der Impfstoff neue oder schwere Nebenwirkungen verursacht.",
 "en": "<strong>Safety:</strong> whether the vaccine causes new or serious side effects."
 },
+"0133025b": {
+"de": "<strong>Du zahlst</strong> 5,3% deines Lohns, und dein Arbeitgeber zahlt gleich viel.",
+"en": "<strong>You pay</strong> 5.3% of your salary, and your employer pays the same."
+},
 "01340153": {
 "de": "Surava Capital ist ein unabhängiges Projekt für Finanzbildung und Marktkommentare. Nichts auf dieser Website stellt eine persönliche Anlage-, Steuer- oder Rechtsberatung oder ein Angebot für regulierte Finanzdienstleistungen dar. Anlagen sind mit Risiken verbunden, einschliesslich des möglichen Verlusts des eingesetzten Kapitals, und vergangene Wertentwicklungen sind keine Garantie für künftige Ergebnisse. Surava Capital ist noch nicht im Schweizer Beraterregister nach FIDLEG eingetragen und bietet derzeit keine persönliche Anlageberatung und keine Vermögensverwaltung an.",
 "en": "Surava Capital is an independent financial education and market-commentary venture. Nothing on this website constitutes personalized investment, tax, or legal advice, or an offer to provide regulated financial services. Investing involves risk, including the possible loss of principal, and past performance does not guarantee future results. Surava Capital is not yet entered in the Swiss adviser register under FIDLEG and does not currently provide personal investment advice or portfolio management."
@@ -102,10 +106,6 @@
 "06a9ebe8": {
 "de": "<a href=\"/legal/privacy.html\">Datenschutz</a> <a href=\"/legal/terms.html\">Nutzungsbedingungen</a> <a href=\"/legal/disclosures.html\">Rechtliche Hinweise</a>",
 "en": "<a href=\"/legal/privacy.html\">Privacy</a> <a href=\"/legal/terms.html\">Terms</a> <a href=\"/legal/disclosures.html\">Disclosures</a>"
-},
-"071d46bc": {
-"de": "Die Unternehmen, die wir verfolgen, und was danach passiert ist.",
-"en": "The companies we follow, and what happened next."
 },
 "0788ee5d": {
 "de": "<span>Auf dieser Seite</span><a href=\"#in-focus\">Im Fokus</a><a href=\"#macro\">Makro</a>",
@@ -211,10 +211,6 @@
 "de": "18 gegen 25: sieben Jahre, die viel ausmachen",
 "en": "18 versus 25: seven years that matter a lot"
 },
-"1115c1ca": {
-"de": "Innerhalb der 3a hast du die Wahl zwischen einem verzinsten Sparkonto und Fonds, die in Aktien und Obligationen investieren. Fonds können über Jahrzehnte mehr wachsen, aber unterwegs auch an Wert verlieren.",
-"en": "Inside 3a you can choose between a savings account with interest or funds invested in shares and bonds. Funds can grow more over decades but can also lose value along the way."
-},
 "11444fa7": {
 "de": "Behavioral Finance: Der Anleger im Spiegel · Surava Capital",
 "en": "Behavioural Finance: The Investor in the Mirror — Surava Capital"
@@ -266,10 +262,6 @@
 "16a0f52f": {
 "de": "Nimm Kontakt mit Surava Capital auf: Fragen zu unseren Artikeln, Feedback, Interesse an Kursen oder Zusammenarbeit.",
 "en": "Get in touch with Surava Capital: questions about our articles, feedback, course interest or collaborations."
-},
-"16b0478c": {
-"de": "Was das für dich in jungen Jahren heisst",
-"en": "What this means when you are young"
 },
 "1736ddc2": {
 "de": "Guide &middot; 8 Min. Lesezeit",
@@ -395,10 +387,6 @@
 "de": "Leitzins",
 "en": "Policy Rate"
 },
-"222ae141": {
-"de": "Die dritte Säule ist freiwillig und die einzige, die du vollständig selbst steuerst. Es gibt sie in zwei Formen.",
-"en": "The third pillar is voluntary, and it is the only one you control completely. It comes in two forms."
-},
 "222ae5ac": {
 "de": "Unterstützung $135–160",
 "en": "Support $135–160"
@@ -406,10 +394,6 @@
 "235534d7": {
 "de": "Links, Rabattcodes, Kurse, «Partner».",
 "en": "Links, discount codes, courses, \"partners\"."
-},
-"23ae1dd5": {
-"de": "Angestellt mit Pensionskasse",
-"en": "Employed with a pension fund"
 },
 "23ced9d3": {
 "de": "Niemand wirbt damit, befangen zu sein. Zu jedem dieser Modelle kann jemand gehören, der wirklich das Beste für seine Kundschaft will. Doch Anreize prägen das Verhalten mit der Zeit auf eine Weise, die gute Absichten nicht ganz ausgleichen. Das ist in vielen Bereichen gut belegt, nicht nur in der Finanzwelt. Ein Provisionsmodell belohnt still bestimmte Empfehlungen stärker als andere, selbst wenn niemand etwas Unehrliches im Sinn hat.",
@@ -479,6 +463,10 @@
 "de": "Analysten erwarteten einen Verlust von mehr als einem Dollar pro Aktie. Moderna verdiente 38 Cent. Elf Tage später lag die Aktie unter dem Kurs vor dem Bericht.",
 "en": "Analysts expected a loss of more than a dollar per share. Moderna earned 38 cents. Eleven days later, the stock traded below where it was before the report."
 },
+"2984f9c3": {
+"de": "<strong>Unter 25?</strong> Gesetzlich spart deine Pensionskasse noch nicht für dein Alter. Mit der dritten Säule kannst du selbst früher beginnen.",
+"en": "<strong>Under 25?</strong> By law, your pension fund doesn't save for your retirement yet. Pillar 3 lets you start earlier yourself."
+},
 "29d30351": {
 "de": "Porträt von Mathias Hinderer",
 "en": "Portrait of Mathias Hinderer"
@@ -542,10 +530,6 @@
 "2f81a22d": {
 "de": "Zugriff",
 "en": "Access"
-},
-"2f9e3fb1": {
-"de": "<strong>Erster Lohn?</strong> Schon ein kleiner Betrag pro Jahr in die 3a summiert sich. Die Zeit leistet mehr als die Höhe des Betrags, wie unser Guide <a href=\"/education/investing-basics/guide-why-start-early.html\">Warum früh starten mehr bringt</a> zeigt. Ausprobieren kannst du es mit unserem <a href=\"/education/retirement-planning/tool-growth-calculator.html\">Wachstumsrechner</a>.",
-"en": "<strong>First salary?</strong> Even a small amount into 3a each year adds up. Time does more of the work than the amount, as our guide on <a href=\"/education/investing-basics/guide-why-start-early.html\">why starting early matters</a> shows. You can test it with our <a href=\"/education/retirement-planning/tool-growth-calculator.html\">growth calculator</a>."
 },
 "2fa29b71": {
 "de": "Wir kontaktieren dich nie von uns aus über WhatsApp, Telegram oder Social Media und fordern dich nie auf, Geld zu überweisen. Nachrichten, die etwas anderes behaupten, sind gefälscht.",
@@ -663,10 +647,6 @@
 "de": "Datensicherheit",
 "en": "Data Security"
 },
-"37f3b9bc": {
-"de": "Bei der Pensionierung wird dein Guthaben in eine lebenslange Rente umgewandelt. Für den obligatorischen Teil gilt ein Satz von 6,8 Prozent: Aus 100'000 Franken Guthaben werden 6'800 Franken Rente pro Jahr. Je nach Pensionskasse kannst du dir einen Teil stattdessen als Kapital auszahlen lassen. Wechselst du die Stelle, nimmst du dein Guthaben mit. Zwischen zwei Jobs wartet es auf einem Freizügigkeitskonto.",
-"en": "At retirement, your savings are turned into a lifelong pension. For the compulsory part, the rate is 6.8 percent: CHF 100'000 in savings becomes CHF 6'800 of pension a year. Depending on your fund, you can take part of it as a lump sum instead. If you change jobs, your savings move with you. Between jobs they wait in a vested benefits account (Freizügigkeitskonto)."
-},
 "3827c1f3": {
 "de": "Innerhalb von 72 Stunden nach den gemeinsamen Angriffen der USA und Israels auf Iran kam der Tankerverkehr durch die Strasse von Hormus praktisch zum Erliegen, und Brent-Rohöl erreichte kurzzeitig 120 Dollar. Wir schauen uns an, was die Bewegung antreibt und wie viel davon Fundamentaldaten und wie viel Narrativ ist.",
 "en": "Within 72 hours of joint US\\u2013Israeli strikes on Iran, tanker traffic through the Strait of Hormuz effectively halted and Brent crude briefly touched $120. We look at what's driving the move, and how much of it is fundamentals versus narrative."
@@ -694,10 +674,6 @@
 "3a0497ac": {
 "de": "Auch die Mathematik arbeitet gegen dich. Eine Aktie, die von 100 auf 60 fällt, muss um 67% steigen, nur um wieder am Ausgangspunkt zu stehen. Und fällt sie von dort nochmals um 40%, steht sie bei 36. Wer bei 60 gekauft hat, weil sie «schon 40% tiefer» war, liegt nun selbst 40% im Minus.",
 "en": "The arithmetic also works against you. A stock that falls from 100 to 60 needs to rise 67% just to get back to where it was. And if it falls another 40% from there, it sits at 36. The investor who bought at 60 because it was \"already down 40%\" is now down 40% themselves."
-},
-"3a33664b": {
-"de": "<strong>Wie viel hineinfliesst:</strong> gesetzlich mindestens 7 Prozent des versicherten Lohns ab 25, bis zu 18 Prozent ab 55. Dein Arbeitgeber zahlt mindestens die Hälfte. Viele Pensionskassen zahlen mehr als das Minimum ein.",
-"en": "<strong>How much goes in:</strong> by law at least 7 percent of the insured salary from age 25, rising to 18 percent from age 55. Your employer pays at least half. Many pension funds pay in more than the minimum."
 },
 "3a51df56": {
 "de": "Studiert Wirtschaftsingenieurwesen an der ZHAW und strebt danach einen Master in Quantitative Finance an der ETH sowie den CFA an.",
@@ -738,6 +714,10 @@
 "3fda2add": {
 "de": "Fragen, Feedback oder Ideen? Schreib uns.",
 "en": "Questions, feedback or ideas? Write to us."
+},
+"3fdd7703": {
+"de": "<strong>Ab</strong> dem 1. Januar nach deinem 17. Geburtstag, wenn du Geld verdienst, sonst nach deinem 20. Geburtstag. Studierende zahlen dann mindestens CHF 541 pro Jahr und müssen sich selbst anmelden.",
+"en": "<strong>From</strong> 1 January after you turn 17 if you earn money, or after you turn 20 if you don't. Students then pay at least CHF 541 a year and must register themselves."
 },
 "40650e25": {
 "de": "Weitere Indikatoren anzeigen (PCE, Arbeitslosigkeit, BIP) ▾",
@@ -783,9 +763,9 @@
 "de": "In der Schweiz kannst du über mehrere Kontoarten sparen und anlegen, jede mit eigenen Regeln. Für jeden Teil deiner Ersparnisse die richtige zu wählen, ist wichtiger, als die meisten denken.",
 "en": "Switzerland gives you several account types to save and invest through, each with different rules. Choosing the right one for each part of your savings matters more than most people realize."
 },
-"481e4478": {
-"de": "<strong>Was versichert ist:</strong> nicht dein ganzer Lohn. Zuerst wird ein fester Betrag von 26'880 Franken abgezogen (der Koordinationsabzug), weil die AHV diesen Teil schon abdeckt.",
-"en": "<strong>What gets insured:</strong> not your whole salary. First, a fixed amount of CHF 26'880 (the coordination deduction) is subtracted, because the AHV already covers that part."
+"46daae75": {
+"de": "Jedes fehlende Beitragsjahr kürzt deine Rente um rund 2,3%, und zwar lebenslang. Deinen Kontoauszug kannst du kostenlos über <a href=\"https://www.ahv-iv.ch\" target=\"_blank\" rel=\"noopener\">ahv-iv.ch</a> bestellen.",
+"en": "Each missing year cuts your pension by about 2.3%, for life. You can check your record for free at <a href=\"https://www.ahv-iv.ch\" target=\"_blank\" rel=\"noopener\">ahv-iv.ch</a>."
 },
 "48625bb8": {
 "de": "Ihr Erfolg beweist das Falsche",
@@ -839,6 +819,10 @@
 "de": "<a href=\"/education/\">Bildung</a> / Grundlagen des Anlegens",
 "en": "<a href=\"/education/\">Education</a> / Investing Basics"
 },
+"4e66cbab": {
+"de": "<strong>Du bekommst</strong> CHF 1'280 bis 2'560 im Monat, dazu jeden Dezember eine 13. AHV-Rente.",
+"en": "<strong>You get</strong> CHF 1'280 to 2'560 a month, plus a 13th pension every December."
+},
 "4ec181aa": {
 "de": "Wer nur Chancen zeigt, verschweigt etwas.",
 "en": "Only upside means something is missing."
@@ -855,17 +839,13 @@
 "de": "Einordnung, keine Empfehlungen.",
 "en": "Context, not recommendations."
 },
-"51cbc358": {
-"de": "Die Schweiz verlässt sich im Alter nicht auf ein einziges System. Sie teilt die Aufgabe auf: Staat, Arbeitgeber und du selbst. Jeder Teil hat seine eigene Rolle, und zusammen tragen sie dein Einkommen, sobald du nicht mehr arbeitest.",
-"en": "Switzerland does not leave retirement to one system. It splits the job between the state, your employer and you. Each part has its own task, and together they carry your income once you stop working."
+"512b8db8": {
+"de": "Zusammen sollen die ersten beiden Säulen rund 60% deines letzten Lohns ersetzen. Den Rest deckt die dritte Säule.",
+"en": "Together, the first two pillars aim to replace about 60% of your last salary. The third pillar covers the rest."
 },
 "51dc07d1": {
 "de": "Insider haben Aktien im Umfang von rund 0.05% des Unternehmens verkauft, ein kleiner Betrag, und zwar über Verkaufsprogramme, die Monate im Voraus eingerichtet wurden. Gekauft hat niemand, doch das sagt derzeit wenig aus: Vor Ergebnissen und mit unveröffentlichten Studiendaten in der Hand dürfen Insider nicht kaufen.",
 "en": "Insiders have sold shares worth around 0.05% of the company, a small amount, through sale programs set up months in advance. None have bought, but that tells us little right now: before results and with unpublished trial data in hand, insiders are not allowed to buy."
-},
-"51f5e16a": {
-"de": "<strong>Was es abwirft:</strong> Der gesetzlich garantierte Zins auf dem obligatorischen Teil steigt 2027 von 1,25 auf 2 Prozent.",
-"en": "<strong>What it earns:</strong> the legally guaranteed interest on the compulsory part rises to 2 percent in 2027, up from 1.25 percent."
 },
 "524cf50b": {
 "de": "Cookies",
@@ -886,10 +866,6 @@
 "53a3ad48": {
 "de": "Interesse an unseren Kursen",
 "en": "Interest in our courses"
-},
-"53a654ed": {
-"de": "<strong>Ab wann gespart wird:</strong> Ab dem 1. Januar nach deinem 17. Geburtstag bist du gegen Tod und Invalidität versichert. Das Sparen fürs Alter beginnt erst mit 25.",
-"en": "<strong>When saving starts:</strong> from 1 January after your 17th birthday you are insured against death and disability. Saving for retirement only starts at 25."
 },
 "53c0b476": {
 "de": "Wir nutzen deinen Namen und deine E-Mail nur, um deine Nachricht zu beantworten. Mehr in unserer <a href=\"/legal/privacy.html\">Datenschutzerklärung</a>.",
@@ -918,6 +894,10 @@
 "564fdc6d": {
 "de": "Interaktives Tool",
 "en": "Interactive Tool"
+},
+"566b4f6b": {
+"de": "Warum das in jungen Jahren zählt",
+"en": "Why it matters when you are young"
 },
 "56835149": {
 "de": "Nutzungsbedingungen · Surava Capital",
@@ -982,10 +962,6 @@
 "5a4a6869": {
 "de": "Bildungsinhalte",
 "en": "Educational Content"
-},
-"5a64428b": {
-"de": "<strong>Im Studium ohne Job?</strong> Melde dich ab 20 bei der AHV an und zahl den Mindestbeitrag. Fehlende Jahre lassen sich später kaum noch nachholen.",
-"en": "<strong>Studying without a job?</strong> Register with the AHV from age 20 and pay the minimum. Missing years are hard to fix later."
 },
 "5a7085ce": {
 "de": "Eine junge Frau betrachtet ihr Spiegelbild im Badezimmerspiegel",
@@ -1111,10 +1087,6 @@
 "de": "Finanzbildungskurse für Kinder und Jugendliche",
 "en": "Financial education classes for kids and teens"
 },
-"65db1bd3": {
-"de": "Die berufliche Vorsorge (BVG) läuft über deinen Arbeitgeber. Anders als bei der AHV sparst du hier dein eigenes Guthaben an, und zwar in einer Pensionskasse.",
-"en": "The BVG (Berufliche Vorsorge, occupational pension) runs through your employer. Unlike the AHV, you build up your own savings here, in a pension fund (Pensionskasse)."
-},
 "660bf789": {
 "de": "Makro",
 "en": "Macro"
@@ -1146,10 +1118,6 @@
 "68f4145f": {
 "de": "Nachricht",
 "en": "Message"
-},
-"68f8fc0f": {
-"de": "20% des Einkommens, höchstens CHF 36'864",
-"en": "20% of income, at most CHF 36'864"
 },
 "690d169b": {
 "de": "Im August gaben Moderna und Merck bekannt, dass ihr personalisierter mRNA-Krebsimpfstoff Intismeran zusammen mit Keytruda in einer Phase-3-Studie das Risiko senkte, dass ein Melanom zurückkehrt oder streut. Der Aktienkurs stieg an einem einzigen Tag auf mehr als das Doppelte.",
@@ -1299,10 +1267,6 @@
 "de": "Frage zu einem Artikel oder Guide",
 "en": "Question about an article or guide"
 },
-"7427302e": {
-"de": "<strong>Wer dabei ist:</strong> Angestellte, die bei einem Arbeitgeber mehr als 23'040 Franken im Jahr verdienen. Darunter gibt es keine obligatorische Pensionskasse.",
-"en": "<strong>Who is in it:</strong> employees who earn more than CHF 23'040 a year with one employer. Below that, there is no compulsory pension fund."
-},
 "7479cb0c": {
 "de": "<span class=\"ms-tick\" aria-hidden=\"true\"></span><span class=\"ms-when\">Heute</span>",
 "en": "<span class=\"ms-tick\" aria-hidden=\"true\"></span><span class=\"ms-when\">Today</span>"
@@ -1342,6 +1306,10 @@
 "775c2306": {
 "de": "<span class=\"ms-fill\"></span><span class=\"ms-here\">Hier stehen wir</span><span class=\"ms-end\"></span>",
 "en": "<span class=\"ms-fill\"></span><span class=\"ms-here\">We are here</span><span class=\"ms-end\"></span>"
+},
+"77710d7b": {
+"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> Aktualisiert Dez. 2026 &middot; Guide &middot; 3 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
+"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> Updated Dec 2026 &middot; Guide &middot; 3 min read &middot; Expanded with AI assistance (Claude)"
 },
 "778089ee": {
 "de": "Eröffnet / geschlossen",
@@ -1479,10 +1447,6 @@
 "de": "<span class=\"ai-badge\">Mit KI (Claude) gebaut</span> Wir haben dieses Tool mithilfe von Claude, einem KI-Modell, gebaut. Die Ergebnisse sind Beispiele, keine Prognose.",
 "en": "<span class=\"ai-badge\">Built with AI (Claude)</span> We built this tool with the help of Claude, an AI model. The results are illustrations, not a forecast."
 },
-"814350b0": {
-"de": "Dafür ist das Geld gebunden, und zwar bis frühestens fünf Jahre vor dem AHV-Referenzalter. Es gibt wenige Ausnahmen, etwa der Kauf von selbst bewohntem Wohneigentum, der Schritt in die Selbständigkeit oder die endgültige Auswanderung. In die 3a einzahlen kannst du nur mit AHV-pflichtigem Einkommen. Ein Lehrlingslohn zählt dazu.",
-"en": "In return, the money is locked until at most five years before the AHV retirement age. There are a few exceptions, such as buying a home you live in yourself, starting your own business or leaving Switzerland for good. You can only pay into 3a if you have income that is subject to AHV. An apprentice wage counts."
-},
 "8164f2c2": {
 "de": "Feedback oder eine Korrektur",
 "en": "Feedback or a correction"
@@ -1519,13 +1483,13 @@
 "de": "<strong>Selbstüberschätzung</strong> Die eigene Fähigkeit überschätzen, Ergebnisse vorherzusagen oder Gewinner auszuwählen, besonders nach einer Serie guter Resultate, die vielleicht einfach Glück waren.",
 "en": "<strong>Overconfidence</strong> Overestimating your own ability to predict outcomes or pick winners, particularly after a string of good results that may have simply been luck."
 },
+"83f7028e": {
+"de": "Sie läuft über deinen Arbeitgeber, und hier sparst du tatsächlich auf ein eigenes Konto.",
+"en": "This runs through your employer, and here you do save into your own account."
+},
 "8421040f": {
 "de": "Rechner für dein Anlagewachstum · Surava Capital",
 "en": "Investment Growth Calculator — Surava Capital"
-},
-"84c1e36c": {
-"de": "Maximum pro Jahr (2027)",
-"en": "Maximum per year (2027)"
 },
 "84c5b876": {
 "de": "Reingewinn",
@@ -1534,6 +1498,10 @@
 "85693602": {
 "de": "Unternehmen im Fokus &middot; 5 Min. Lesezeit &middot; 21. Oktober 2026",
 "en": "Company Focus &middot; 5 min read &middot; 21 October 2026"
+},
+"857e21b4": {
+"de": "Die staatliche Rente deckt deinen Grundbedarf. Was die Erwerbstätigen heute einzahlen, geht direkt an die heutigen Rentnerinnen und Rentner. Du sparst hier also nicht in einen eigenen Topf.",
+"en": "The state pension covers your basic living costs. Today's workers pay for today's pensioners, so you are not saving into your own pot."
 },
 "85a6283a": {
 "de": "Die Idee klingt einleuchtend: vor dem Einbruch verkaufen, am Tiefpunkt wieder einsteigen. In der Praxis gehört dieser Reflex zu den zuverlässigsten Kostenfallen für Anleger.",
@@ -1587,13 +1555,13 @@
 "de": "Zeit im Markt statt Timing des Markts",
 "en": "Time in the market, not timing the market"
 },
-"899290b9": {
-"de": "CHF 7'373",
-"en": "CHF 7'373"
-},
 "8a490500": {
 "de": "Warum Nichtstun nicht gratis ist: Inflation",
 "en": "Why doing nothing is not free: inflation"
+},
+"8a80217f": {
+"de": "Deine Altersvorsorge steht auf drei Säulen: dem Staat, deinem Arbeitgeber und dir selbst. Was jede davon leistet und warum die dritte in jungen Jahren am meisten zählt.",
+"en": "Your retirement rests on three pillars: the state, your employer and you. Here is what each one does, and why the third matters most when you are young."
 },
 "8a865bf6": {
 "de": "Was die Diversifikation obendrauf bringt",
@@ -1643,6 +1611,10 @@
 "de": "Phase-3-Daten zum Melanom-Impfstoff, ESMO",
 "en": "Phase 3 melanoma vaccine data, ESMO"
 },
+"8e776a45": {
+"de": "1. Säule: die AHV, das Fundament",
+"en": "Pillar 1: AHV, the base"
+},
 "8ed8c0ca": {
 "de": "Die Analyse spiegelt den Stand vom 30. Oktober 2026 und kann von den Ereignissen überholt werden. Datenquellen: Mitteilungen von Moderna und Merck, ESMO, S&amp;P Global (über StockAnalysis), CNBC, SEC-Berichte, Benzinga, EMJ, Yahoo Finance und Nasdaq.",
 "en": "The analysis reflects conditions as of 30 October 2026 and may be overtaken by events. Data cited from Moderna and Merck company releases, ESMO, S&amp;P Global (via StockAnalysis), CNBC, SEC filings, Benzinga, EMJ, Yahoo Finance and Nasdaq."
@@ -1662,6 +1634,10 @@
 "8fb8492c": {
 "de": "Die durchgesickerten Zahlen erwiesen sich als praktisch identisch mit den offiziellen Resultaten. ESMO hob das Embargo (die Veröffentlichungssperre) noch am selben Tag auf, und Merck und Moderna bestätigten die Zahlen: ein um 42% tieferes Risiko für eine Rückkehr des Krebses oder Tod gegenüber Keytruda allein, Mercks Immuntherapie und der heutigen Standardbehandlung nach einer Operation.",
 "en": "The leaked figures turned out to be practically identical to the official results. ESMO lifted the embargo (the publication freeze) the same day, and Merck and Moderna confirmed the numbers: a 42% lower risk of the cancer returning or death compared with Keytruda alone, Merck's immunotherapy and today's standard treatment after surgery."
+},
+"8fd73a86": {
+"de": "Die dritte Säule ist freiwillig und die einzige, die du ganz selbst steuerst.",
+"en": "Pillar 3 is voluntary, and it's the only pillar you fully control."
 },
 "90108bac": {
 "de": "Rechner für dein Anlagewachstum",
@@ -1730,6 +1706,10 @@
 "9578ee99": {
 "de": "Nichts auf dieser Website ist als Garantie für ein bestimmtes Ergebnis oder einen bestimmten Anlageerfolg zu verstehen. Alle Anlagen sind mit Risiken verbunden, einschliesslich des möglichen Verlusts des eingesetzten Kapitals. Vergangene Wertentwicklungen lassen keine Rückschlüsse auf künftige Ergebnisse zu.",
 "en": "Nothing on this Site should be construed as a guarantee of any particular outcome or investment result. All investments involve risk, including the possible loss of principal. Past performance is not indicative of future results."
+},
+"958b035d": {
+"de": "<strong>3b:</strong> alles andere Sparen oder Anlegen. Steuervorteile gibt es keine, dafür kommst du jederzeit an dein Geld.",
+"en": "<strong>3b:</strong> any other saving or investing. There's no tax break, but you can use the money any time."
 },
 "95a9250c": {
 "de": "Das war ein Quartal, keine Trendwende. In den ersten neun Monaten 2026 verlor Moderna noch immer 1.96 Milliarden Dollar. Ein grosser Teil der Quartalsumsätze war noch nicht bezahlt: Die Forderungen, also Geld, das Kunden schulden, aber noch nicht überwiesen haben, lagen Ende September bei 1.37 Milliarden Dollar. Zudem stiegen die Herstellungskosten der Impfstoffe um 54%, schneller als der Umsatz.",
@@ -1807,6 +1787,10 @@
 "de": "Kontakt",
 "en": "Contact Us"
 },
+"9b0d58ec": {
+"de": "<strong>Das Alterssparen beginnt mit 25</strong>, so will es das Gesetz. Du und dein Arbeitgeber zahlen beide ein, der Arbeitgeber mindestens die Hälfte.",
+"en": "<strong>Retirement saving starts at 25</strong> by law. You and your employer both pay in, and your employer pays at least half."
+},
 "9c7c49c4": {
 "de": "Die Daten sickerten zwei Tage zu früh durch, und der Ausverkauf kam früher. Was die Zahlen zeigten und wo die Aktie Halt fand.",
 "en": "The data leaked two days early and the selloff came early. What the numbers showed and where the stock held."
@@ -1879,10 +1863,6 @@
 "de": "Surava Capital ist ein unabhängiges Projekt für Finanzbildung und Marktkommentare. Es ist nicht im Schweizer Beraterregister nach FIDLEG eingetragen und verfügt über keine Bewilligung nach FINIG. Wir bieten derzeit keine persönliche Anlageberatung, keine Vermögensverwaltung und keine anderen regulierten Finanzdienstleistungen an. Als «geplant» oder «unverbindlich» bezeichnete Dienstleistungen werden derzeit nicht angeboten.",
 "en": "Surava Capital is an independent financial education and market-commentary venture. It is not entered in the Swiss adviser register (Beraterregister) under FIDLEG and does not hold a licence under FINIG. We do not currently provide personal investment advice, portfolio management, or any other regulated financial service. Any services described as \"planned\" or \"indicative\" are not currently on offer."
 },
-"a355653c": {
-"de": "Die AHV deckt den Grundbedarf, solange du jedes Jahr einzahlst. Die Pensionskasse spart über deinen Arbeitgeber, aber erst ab 25 und ab einem Mindestlohn. Die dritte Säule ist der einzige Teil, den du ganz selbst in der Hand hast, und je früher du beginnst, desto mehr Arbeit übernimmt die Zeit.",
-"en": "The AHV covers the basics, as long as you pay in every year. The pension fund builds savings through your employer, but only from age 25 and above a minimum salary. Pillar 3 is the only part you control completely, and the earlier you start, the more time does the work."
-},
 "a35d9f45": {
 "de": "Zürich, Schweiz",
 "en": "Zurich, Switzerland"
@@ -1890,10 +1870,6 @@
 "a37cf9b8": {
 "de": "Und dann kommt die schlimmste Version. Du nimmst den Verlust endlich hin, und ein paar Wochen später erholt sich die Aktie ohne dich. Das tut doppelt weh: einmal wegen des Verlusts, einmal wegen des verpassten Gewinns. Hier übernimmt FOMO, die Angst, etwas zu verpassen. Viele Anleger kaufen zu einem höheren Preis wieder ein, nicht weil sich die These geändert hat, sondern weil die Reue unerträglich wurde. Zwei emotionale Entscheidungen hintereinander, und der Markt musste für keine davon etwas Besonderes tun.",
 "en": "And then comes the worst version. You finally cut the loss, and a few weeks later the stock recovers without you. That stings twice: once for the loss, once for the gain you missed. This is where FOMO, the fear of missing out, takes over. Many investors buy back in at a higher price, not because the thesis changed, but because the regret became unbearable. Two emotional decisions in a row, and the market did not need to do anything special to cause either one."
-},
-"a37e6dc8": {
-"de": "<span class=\"human-badge\">Autor: Yves H&uuml;ppi</span> Aktualisiert Dez. 2026 &middot; Guide &middot; 7 Min. Lesezeit &middot; Mit KI-Unterstützung (Claude) ausgearbeitet",
-"en": "<span class=\"human-badge\">Author: Yves H&uuml;ppi</span> Updated Dec 2026 &middot; Guide &middot; 7 min read &middot; Expanded with AI assistance (Claude)"
 },
 "a3b24a65": {
 "de": "Wie weit sich der Kurs im schlechtesten Moment gegen uns bewegte, während der Trade offen war",
@@ -2046,10 +2022,6 @@
 "b08ee920": {
 "de": "Kostenlose Finanzbildung, Guides und Kurse von Surava Capital rund um Anlegen, Altersvorsorge und mehr.",
 "en": "Free financial education resources, guides, and courses from Surava Capital — covering investing, retirement, and more."
-},
-"b0ad71ac": {
-"de": "Warum drei Säulen",
-"en": "Why three pillars"
 },
 "b1438248": {
 "de": "Wir antworten innerhalb von 1–2 Arbeitstagen per E-Mail.",
@@ -2207,6 +2179,10 @@
 "de": "Aus der Funktionsweise dieser Steuern folgen direkt zwei Gewohnheiten. Erstens: Deklariere dein ganzes Portfolio und alle Erträge immer in der Steuererklärung, auch die Teile, die mühsam wirken, denn genau diese Deklaration löst deine Rückerstattung der Verrechnungssteuer aus. Zweitens: Die Vermögenssteuer ist ein echter, dauerhafter Kostenfaktor beim Halten von Anlagen in der Schweiz, kein Fehler und nichts, was man umgehen sollte. Es lohnt sich, sie in deine Gesamtrendite einzurechnen.",
 "en": "Two habits follow directly from how these taxes work. First, always declare your full investment portfolio and income on your tax return, even the parts that feel tedious to report, since that declaration is what triggers your withholding tax refund. Second, understand that wealth tax is a genuine, permanent cost of holding investments in Switzerland, not an error or something to work around, and it's worth factoring into how you think about your overall return."
 },
+"bf57e30c": {
+"de": "<strong>Obligatorisch</strong>, sobald du bei einem Arbeitgeber mehr als CHF 23'040 im Jahr verdienst.",
+"en": "<strong>Compulsory</strong> once you earn more than CHF 23'040 a year with one employer."
+},
 "bfdb44e0": {
 "de": "Zwischen 135 und 160 Dollar hat sich die Aktie nach dem Sprung im August eingependelt. Unter rund 110 Dollar liegt eine Lücke, in der kaum gehandelt wurde. Quelle: StockAnalysis.",
 "en": "The 135 to 160 dollar zone is where the stock settled after the August jump. Below about 110 dollars there is a gap where it barely traded. Source: StockAnalysis."
@@ -2251,17 +2227,9 @@
 "de": "Surava Capital ist ein unabhängiges Projekt für Finanzbildung und Marktkommentare. Nichts auf dieser Website stellt eine persönliche Anlage-, Steuer- oder Rechtsberatung oder ein Angebot für regulierte Finanzdienstleistungen dar. Anlagen sind mit Risiken verbunden, einschliesslich des möglichen Verlusts des eingesetzten Kapitals, und vergangene Wertentwicklungen sind keine Garantie für künftige Ergebnisse. Surava Capital ist noch nicht im Schweizer Beraterregister nach FIDLEG eingetragen und bietet derzeit keine persönliche Anlageberatung und keine Vermögensverwaltung an. Live-Marktdaten und der Wirtschaftskalender auf dieser Seite stammen von TradingView und können verzögert sein.",
 "en": "Surava Capital is an independent financial education and market-commentary venture. Nothing on this website constitutes personalized investment, tax, or legal advice, or an offer to provide regulated financial services. Investing involves risk, including the possible loss of principal, and past performance does not guarantee future results. Surava Capital is not yet entered in the Swiss adviser register under FIDLEG and does not currently provide personal investment advice or portfolio management. Live market data and the economic calendar on this page are provided by TradingView and may be delayed."
 },
-"c20c209a": {
-"de": "<strong>Was du zahlst:</strong> 5,3 Prozent deines Lohns gehen an AHV, IV (Invalidenversicherung) und EO (Erwerbsersatz, zum Beispiel im Militärdienst). Dein Arbeitgeber legt noch einmal gleich viel drauf.",
-"en": "<strong>What you pay:</strong> 5.3 percent of your salary goes to AHV, IV (disability insurance) and EO (income replacement, for example during military service). Your employer pays the same again."
-},
 "c214c989": {
 "de": "Ein Hinweis für Eltern",
 "en": "A note for parents"
-},
-"c24e7f61": {
-"de": "Die ersten beiden Säulen sollen zusammen rund 60 Prozent deines letzten Lohns ersetzen. Das ist das oft genannte Ziel, kein Versprechen. Alles darüber und jede Lücke darunter ist Sache der dritten Säule.",
-"en": "The first two pillars together aim to replace around 60 percent of your last salary. That is the commonly cited target, not a promise. Anything above it, and any gap below it, is up to the third pillar."
 },
 "c2a0478a": {
 "de": "0.55 oder tiefer",
@@ -2270,10 +2238,6 @@
 "c326c605": {
 "de": "Keine Anlageberatung",
 "en": "No Investment Advice"
-},
-"c43eb372": {
-"de": "<strong>Unter 25?</strong> Der obligatorische Teil deiner Pensionskasse spart noch nicht fürs Alter. Die dritte Säule ist die einzige, in der dein Geld schon jetzt wachsen kann.",
-"en": "<strong>Under 25?</strong> The compulsory part of your pension fund isn't saving for your retirement yet. Pillar 3 is the only pillar where your money can already grow."
 },
 "c49bb4c2": {
 "de": "Kontakt",
@@ -2287,13 +2251,13 @@
 "de": "Starke Studiendaten und ein überraschender Q3-Gewinn, doch nach dem Analyst Day fiel die Aktie zurück.",
 "en": "Strong trial data and a surprise Q3 profit, but the stock fell back after Analyst Day."
 },
-"c697ba3c": {
-"de": "<strong>Was du bekommst:</strong> zwischen 1'280 und 2'560 Franken im Monat, wenn du jedes Jahr eingezahlt hast. Ehepaare erhalten zusammen höchstens 3'840 Franken. Seit Dezember 2026 kommt jedes Jahr im Dezember eine 13. AHV-Rente dazu.",
-"en": "<strong>What you get:</strong> between CHF 1'280 and CHF 2'560 a month, if you paid in every year. Married couples receive at most CHF 3'840 together. Since December 2026 there is also a 13th pension, paid every December."
-},
 "c70a890d": {
 "de": "Nachricht senden",
 "en": "Send message"
+},
+"c71248f3": {
+"de": "<strong>Bei der Pensionierung</strong> wird dein Guthaben zu einer lebenslangen Rente: Aus CHF 100'000 werden rund CHF 6'800 pro Jahr.",
+"en": "<strong>At retirement</strong> your savings become a lifelong pension: CHF 100'000 gives about CHF 6'800 a year."
 },
 "c75cd3fb": {
 "de": "<span class=\"tb-head\"> <span class=\"tb-title\">Nächstes Unternehmen</span> <span class=\"tb-sub\">Trades auf das nächste Unternehmen im Fokus erscheinen hier.</span> </span> <span class=\"tb-next\">Als Nächstes</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
@@ -2351,10 +2315,6 @@
 "de": "<span class=\"tb-head\"> <span class=\"tb-title\">Nächstes Unternehmen</span> <span class=\"tb-sub\">Das nächste Unternehmen erscheint hier, sobald uns etwas auffällt.</span> </span> <span class=\"tb-next\">Als Nächstes</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>",
 "en": "<span class=\"tb-head\"> <span class=\"tb-title\">Next company</span> <span class=\"tb-sub\">The next company goes here once something catches our attention.</span> </span> <span class=\"tb-next\">Next</span> <span class=\"tb-chev\" aria-hidden=\"true\"></span>"
 },
-"cbff43c3": {
-"de": "Die AHV (Alters- und Hinterlassenenversicherung) soll im Alter deinen Grundbedarf decken. Sie funktioniert im Umlageverfahren: Was die Erwerbstätigen heute einzahlen, geht direkt an die heutigen Rentnerinnen und Rentner. Du sparst hier also nicht in einen eigenen Topf.",
-"en": "The AHV (Alters- und Hinterlassenenversicherung, the state old-age and survivors' insurance) is meant to cover your basic living costs in old age. It works as a pay-as-you-go system: the money workers pay in today goes straight to today's pensioners. You are not saving into your own pot here."
-},
 "cc11b3a2": {
 "de": "Kontext",
 "en": "Context"
@@ -2374,10 +2334,6 @@
 "cd96ca2e": {
 "de": "<strong>Offenlegung, ergänzt am 21. Dezember 2026:</strong> Wir hielten bei Veröffentlichung dieses Artikels eine Short-Position in Moderna und haben alle unsere Moderna-Positionen am 22. Oktober 2026 geschlossen.",
 "en": "<strong>Disclosure, added 21 December 2026:</strong> we held a short position in Moderna when this article was published, and closed all our Moderna positions on 22 October 2026."
-},
-"cdd13b1f": {
-"de": "Deine Situation",
-"en": "Your situation"
 },
 "ce07fe01": {
 "de": "Die Phase-3-Studie mit rund 1'100 Patienten mit Melanom im Stadium 2 bis 4 erreichte ihre Ziele bereits bei einer geplanten Zwischenprüfung (Interimsanalyse). Das macht ein schwaches Resultat unwahrscheinlicher. Grosse Studien sehen aber fast immer etwas anders aus als kleine, der Effekt dürfte also etwas kleiner ausfallen, das heisst eine HR <strong>über 0.51</strong>.",
@@ -2567,10 +2523,6 @@
 "de": "Haftungsbeschränkung",
 "en": "Limitation of Liability"
 },
-"d99da0f7": {
-"de": "=",
-"en": "MH"
-},
 "d9e542c2": {
 "de": "Moderna legte am 6. November die Zahlen zum dritten Quartal vor, und sie übertrafen die Erwartungen deutlich. Analysten hatten mit einem Verlust von rund 1.10 Dollar pro Aktie bei einem Umsatz von etwa 889 Millionen Dollar gerechnet. Diese Zahl ist der Konsens: die durchschnittliche Prognose der Analysten, die die Aktie verfolgen. Stattdessen verdiente Moderna 38 Cent pro Aktie bei einem Umsatz von 1.31 Milliarden Dollar. Der Reingewinn betrug 162 Millionen Dollar, nach einem Verlust von 200 Millionen Dollar im Vorjahr. Es war das erste profitable Quartal seit Jahren.",
 "en": "Moderna reported its third-quarter results on 6 November, and they beat expectations by a wide margin. Analysts had expected a loss of about 1.10 dollars per share on revenue of roughly 889 million dollars. That figure is the consensus: the average forecast of the analysts who cover the stock. Moderna instead earned 38 cents per share on revenue of 1.31 billion dollars. Net income was 162 million dollars, against a loss of 200 million dollars a year earlier. It was the company's first profitable quarter in years."
@@ -2631,13 +2583,17 @@
 "de": "Zu den Guides",
 "en": "Discover the guides"
 },
-"decc25f5": {
-"de": "Ohne Pensionskasse, zum Beispiel selbständig",
-"en": "No pension fund, for example self-employed"
-},
 "decd7ca8": {
 "de": "Neueste Analyse",
 "en": "Latest"
+},
+"ded6ab0f": {
+"de": "<strong>3a:</strong> bis zu CHF 7'373 pro Jahr, wenn du eine Pensionskasse hast, abziehbar vom steuerbaren Einkommen. Das Geld ist bis fünf Jahre vor dem AHV-Alter gebunden, mit Ausnahmen wie dem Kauf eines eigenen Zuhauses. Ein Lehrlingslohn zählt.",
+"en": "<strong>3a:</strong> up to CHF 7'373 a year if you have a pension fund, deductible from your taxable income. The money is locked until five years before AHV age, with exceptions such as buying your own home. An apprentice wage counts."
+},
+"df01c7e5": {
+"de": "<strong>Im Studium ohne Job?</strong> Melde dich mit 20 bei der AHV an. Fehlende Jahre lassen sich später kaum nachholen.",
+"en": "<strong>Student without a job?</strong> Register with the AHV at 20. Missing years are hard to fix later."
 },
 "df168a53": {
 "de": "In der Schweiz zuhause und fasziniert von Märkten und davon, wie Geld funktioniert. Wir erklären es in einfacher Sprache, sagen, wo wir selbst noch lernen, und geben keine Anlageberatung.",
@@ -2650,10 +2606,6 @@
 "dfaf4503": {
 "de": "Das ist für Anlageentscheide wichtig und wird leicht übersehen: Auch nicht realisierte Gewinne zählen zum steuerbaren Vermögen. Eine Aktie, die an Wert gewonnen hat, erhöht deine Vermögenssteuer, auch wenn du nichts verkauft hast.",
 "en": "This matters for portfolio decisions in a way that's easy to overlook: unrealized gains still count toward taxable wealth. A stock that's gone up in value increases your wealth tax bill even if you haven't sold anything."
-},
-"dfb1581a": {
-"de": "Neu seit 2026: Hast du in einem Jahr weniger als das Maximum eingezahlt, kannst du diese Lücke später schliessen, bis zu zehn Jahre rückwirkend. Das gilt nur für Lücken ab 2025, erst nachdem du den vollen Betrag fürs laufende Jahr eingezahlt hast, und auch die Nachzahlung ist steuerlich abziehbar.",
-"en": "New since 2026: if you paid in less than the maximum in a year, you can close that gap later, up to ten years back. This only works for gaps from 2025 onwards, only after you have paid the full amount for the current year, and the catch-up is deductible too."
 },
 "dfbf1d11": {
 "de": "Regulatorische Informationen",
@@ -2682,10 +2634,6 @@
 "e262d5fe": {
 "de": "Kurze Freude gegen langfristige Freiheit",
 "en": "Temporary satisfaction versus long-term freedom"
-},
-"e33b5a2d": {
-"de": "<strong>Die Säule 3a</strong> ist das gebundene Vorsorgesparen. Was du einzahlst, kannst du bis zu einem jährlichen Maximum vom steuerbaren Einkommen abziehen:",
-"en": "<strong>Pillar 3a</strong> is tied pension saving. You can deduct what you pay in from your taxable income, up to a yearly maximum:"
 },
 "e342b6fa": {
 "de": "Letzte Aktualisierung: 4. November 2026. Übersetzung aus dem Englischen; massgebend ist die englische Fassung.",
@@ -2755,6 +2703,10 @@
 "de": "Viele Finanzinhalte im Netz sind gut. Genauso viele sind aber nicht für Einsteiger geeignet und dienen oft dem Gewinn des Creators, nicht deinem. Warum also klingen die schlechten Inhalte genauso überzeugend wie die guten?",
 "en": "A lot of finance content online is good. But just as much is not suited to beginners, and it often serves the creator's profit, not yours. So why does the bad content sound just as convincing as the good?"
 },
+"e8114e68": {
+"de": "<strong>Zeit bringt mehr als der Betrag.</strong> Lies dazu unseren Guide <a href=\"/education/investing-basics/guide-why-start-early.html\">Warum früh starten mehr bringt</a> oder probier den <a href=\"/education/retirement-planning/tool-growth-calculator.html\">Wachstumsrechner</a> aus.",
+"en": "<strong>Time does more than the amount.</strong> See our guide on <a href=\"/education/investing-basics/guide-why-start-early.html\">why starting early matters</a>, or try the <a href=\"/education/retirement-planning/tool-growth-calculator.html\">growth calculator</a>."
+},
 "e84a1e25": {
 "de": "Ein Prozentsatz deines gesamten Portfoliowerts, jährlich verrechnet.",
 "en": "A percentage of your total portfolio value, charged annually."
@@ -2810,10 +2762,6 @@
 "eaf18136": {
 "de": "Gleiche Marktrendite, gleicher Startbetrag. Der einzige Unterschied ist die Gebühr, und sie wirkt drei Jahrzehnte lang mit Zinseszins. Hypothetisches Beispiel, keine Prognose.",
 "en": "Same market return, same starting amount. The only difference is the fee, and it compounds for three decades. Hypothetical example, not a forecast."
-},
-"eaf8c040": {
-"de": "Deine Altersvorsorge in der Schweiz steht auf drei Säulen: dem Staat, deinem Arbeitgeber und dir selbst. Was jede davon leistet, was sie dich kostet und warum die dritte gerade in jungen Jahren am meisten zählt.",
-"en": "Your retirement in Switzerland rests on three pillars: the state, your employer and you. Here is what each one does, what it costs you, and why the third one matters most when you are young."
 },
 "ebb54f52": {
 "de": "Wie die Beratung bezahlt wird",
@@ -2878,14 +2826,6 @@
 "eeded13f": {
 "de": "Vollständige Daten: Grösse und Dauer des Effekts",
 "en": "Full data: size and durability of the effect"
-},
-"eef50e0b": {
-"de": "Jedes fehlende Beitragsjahr kürzt deine Rente lebenslang, um rund 2,3 Prozent pro Jahr. Ob bei dir alles stimmt, siehst du im individuellen Kontoauszug (IK-Auszug), den du kostenlos über <a href=\"https://www.ahv-iv.ch\" target=\"_blank\" rel=\"noopener\">ahv-iv.ch</a> bestellen kannst.",
-"en": "Every missing contribution year cuts your pension for life, by about 2.3 percent per year. You can check your record for free by ordering your individual account statement (IK-Auszug) at <a href=\"https://www.ahv-iv.ch\" target=\"_blank\" rel=\"noopener\">ahv-iv.ch</a>."
-},
-"ef151162": {
-"de": "<strong>Die Säule 3b</strong> ist alles andere, was du für später sparst oder anlegst: ein normales Sparkonto, ein ETF-Portfolio oder bestimmte Lebensversicherungen. Steuervorteile gibt es keine, dafür kannst du jederzeit über das Geld verfügen.",
-"en": "<strong>Pillar 3b</strong> is everything else you save or invest for later: a normal savings account, an ETF portfolio or certain life insurance policies. You have no special tax break, but you can use the money whenever you want."
 },
 "ef599876": {
 "de": "Ein junger Anleger mit Kopfhörern am Schreibtisch, der auf dem Laptop ein Trading-Video schaut",
@@ -2983,9 +2923,9 @@
 "de": "Studium, CFA und FIDLEG-Registrierung",
 "en": "Studies, CFA and FIDLEG registration"
 },
-"f56e47d4": {
-"de": "<strong>Ab wann:</strong> Wenn du Geld verdienst, ab dem 1. Januar nach deinem 17. Geburtstag. Wenn nicht, zum Beispiel im Vollzeitstudium, ab dem 1. Januar nach deinem 20. Geburtstag. Dann zahlst du mindestens 541 Franken pro Jahr und musst dich selbst bei der Ausgleichskasse deines Wohnkantons anmelden.",
-"en": "<strong>When it starts:</strong> if you earn money, from 1 January after your 17th birthday. If you don't, for example as a full-time student, from 1 January after your 20th birthday. Then you pay at least CHF 541 a year, and you have to register with your cantonal compensation office (Ausgleichskasse) yourself."
+"f54d8488": {
+"de": "<strong>Ein Jahr verpasst?</strong> Seit 2026 kannst du es später nachzahlen, für Lücken ab 2025.",
+"en": "<strong>Missed a year?</strong> Since 2026 you can pay it in later, for gaps from 2025 onwards."
 },
 "f5af243d": {
 "de": "Optimistisch (7% pro Jahr)",
@@ -2998,10 +2938,6 @@
 "f6ad093e": {
 "de": "Steuern &amp; Konten",
 "en": "Taxes &amp; Accounts"
-},
-"f6bb9e5b": {
-"de": "1. Säule: die AHV, das Fundament für alle",
-"en": "Pillar 1: AHV, the base for everyone"
 },
 "f6d6c11c": {
 "de": "Erwartung der Analysten",
