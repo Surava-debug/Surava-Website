@@ -3596,3 +3596,7 @@ body.pg .tb-read, .tb-read { margin: 16px 0 0; font-weight: 600; }
 /* "What happened next" links in articles: plain text link, no pill */
 .article-body .article-next { margin: 8px 0 28px; padding: 0; border: 0; border-radius: 0; background: none; font-size: 1.02rem; }
 .article-body .article-next a { color: var(--color-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Article byline, two lines (author, then type/date/AI note) */
+.article-meta.meta-b .meta-author { display:block; font-weight:600; color:#1B2A3F; margin-bottom:2px; }
+.article-meta.meta-b span:not(.meta-author) { display:block; }
