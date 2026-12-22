@@ -251,10 +251,6 @@
 "de": "In der Theorie sind Anleger rational. In der Praxis sind wir es nicht. Behavioral Finance untersucht die Fehler, die wir immer wieder machen. Drei davon habe ich bei mir selbst ertappt.",
 "en": "In theory, investors are rational. In practice, we are not. Behavioural finance studies the mistakes we keep repeating, and here are three I have caught in myself."
 },
-"15b47d7d": {
-"de": "Hier wird der Grossteil wirklich gespart. Zusammen sollen die 1. und 2. Säule rund 60 Prozent deines bisherigen Einkommens ersetzen, das ist die Richtgrösse der Schweizer Vorsorgepolitik. Wechselst du die Stelle, zieht dein Guthaben der 2. Säule mit: auf ein Freizügigkeitskonto oder in die Pensionskasse des neuen Arbeitgebers. Es verschwindet nicht.",
-"en": "This is where most of the real saving happens. Combined, Pillar 1 and Pillar 2 are designed to replace around 60 percent of your pre-retirement income, which is the benchmark Swiss pension policy is built around. If you change jobs, your Pillar 2 balance moves with you into a vested benefits account or your new employer's fund, it does not disappear."
-},
 "15b6b4b7": {
 "de": "Wenn du jung bist, ist dein grösster finanzieller Vorteil nicht dein Lohn. Es ist die Zeit. Der Zinseszins macht aus kleinen, regelmässigen Beträgen ein echtes Vermögen, aber nur, wenn du ihm die nötigen Jahre gibst.",
 "en": "When you are young, your biggest financial advantage is not your salary. It is time. Compounding turns small, regular amounts into something real, but only if you give it the years it needs."
@@ -294,10 +290,6 @@
 "1aae1604": {
 "de": "Jeder Trade, den wir darauf abschliessen, landet hier direkt aus dem Export unseres Brokers, Verluste inklusive, genau wie bei Moderna.",
 "en": "Every trade we close on it goes in straight from the broker export, losses included, the same way as for Moderna."
-},
-"1af19aad": {
-"de": "Beitragsgrenzen, Schwellenwerte und Regeln für AHV, BVG und Säule 3a ändern regelmässig. Prüfe vor Entscheidungen immer die aktuellen Zahlen bei einer offiziellen Quelle (z. B. ahv-iv.ch) oder einer Fachperson.",
-"en": "Contribution limits, thresholds, and rules for AHV, BVG, and Pillar 3a change periodically; always check current figures with an official source (such as ahv-iv.ch) or a qualified professional before making decisions."
 },
 "1b10823f": {
 "de": "Moderna liegt dieses Jahr dank einer Krebsimpfstoff-Studie rund 640% im Plus. Am Samstag entscheidet eine Zahl, ob die Daten dem Kurs gerecht werden.",
@@ -339,10 +331,6 @@
 "de": "Eine Million Views wirken, als hätten eine Million Menschen den Inhalt geprüft. Das haben sie nicht. Beliebtheit misst Unterhaltung, nicht Richtigkeit.",
 "en": "A million views feel like a million people checked it. They did not. Popularity measures entertainment, not accuracy."
 },
-"1e6e1f9e": {
-"de": "Diagramm des Schweizer Drei-Säulen-Systems: 1. Säule AHV/IV, 2. Säule berufliche Vorsorge BVG, 3. Säule private Vorsorge 3a/3b, zusammen das gesamte Einkommen im Ruhestand",
-"en": "Diagram of the Swiss three-pillar pension system: Pillar 1 AHV/IV, Pillar 2 occupational BVG, Pillar 3 private 3a/3b, combining into total retirement income"
-},
 "1eab6760": {
 "de": "<span></span><span class=\"key\">Wachstum durch Zinseszins</span><span class=\"val small\" id=\"calcGrowth\">&mdash;</span>",
 "en": "<span></span><span class=\"key\">Growth from compounding</span><span class=\"val small\" id=\"calcGrowth\">&mdash;</span>"
@@ -382,10 +370,6 @@
 "20ee070f": {
 "de": "Klare Guides und ehrliche Analysen, für alle, die gerade anfangen.",
 "en": "Clear guides and honest analysis, built for people starting out."
-},
-"20f9f6b6": {
-"de": "<strong>Säule 3b</strong> ist normales privates Sparen und Anlegen, ohne besondere Steuervorteile, aber auch ohne Einschränkungen. Es ist einfach Geld, das du für die Zukunft zur Seite legst und anlegst, zusätzlich zur 3a oder an ihrer Stelle.",
-"en": "<strong>Pillar 3b</strong> is ordinary private savings and investing, with no special tax treatment but no restrictions either. It is simply money you choose to set aside and invest for the future, alongside or instead of 3a."
 },
 "21015476": {
 "de": "Ergebnis von Moderna",
@@ -446,10 +430,6 @@
 "254bca80": {
 "de": "Ein überraschender Gewinn, eine höhere Prognose und eine Aktie, die trotzdem fiel. Unser Blick auf das Quartal.",
 "en": "A surprise profit, a higher forecast, and a stock that still fell. Our look at the quarter."
-},
-"256cce13": {
-"de": "Warum die Lücke zu deinen eigenen Zielen zählt",
-"en": "Why the gap between Pillars 1 and 2 and your actual goals matters"
 },
 "2572742e": {
 "de": "unsere Bildungsinhalte bereitzustellen, zu pflegen und zu verbessern",
@@ -747,10 +727,6 @@
 "de": "Das wahrscheinlichste Ergebnis ist die zweite Zeile: eine HR <strong>zwischen 0.56 und 0.65</strong>. Das wäre ein sehr gutes Medikament. Ob es für die Aktie gut genug ist, ist eine andere Frage.",
 "en": "The most likely outcome is the second row: an HR somewhere <strong>between 0.56 and 0.65</strong>. That would describe a very good drug. Whether it is good enough for the stock is a different question."
 },
-"3fc23feb": {
-"de": "<strong>Säule 3a</strong> ist steuerbegünstigtes privates Vorsorgesparen. Einzahlungen kannst du bis zu einem vom Bund festgelegten Jahresbetrag vom steuerbaren Einkommen abziehen, was sie zu einem der wirksamsten Wege macht, in der Schweiz Steuern zu sparen. Im Gegenzug ist das Geld gebunden: Vor der Pensionierung kannst du es grundsätzlich nicht beziehen, ausser in bestimmten Fällen wie dem Kauf von selbstgenutztem Wohneigentum oder der definitiven Auswanderung.",
-"en": "<strong>Pillar 3a</strong> is tax-advantaged private retirement savings. Contributions are deductible from your taxable income up to an annual limit set by the federal government, which makes it one of the most efficient ways to reduce your tax bill in Switzerland. In exchange for that tax benefit, the money is restricted: you generally cannot withdraw it before retirement, except for specific cases like buying a primary home or emigrating permanently."
-},
 "3fda2add": {
 "de": "Fragen, Feedback oder Ideen? Schreib uns.",
 "en": "Questions, feedback or ideas? Write to us."
@@ -798,10 +774,6 @@
 "46cfc596": {
 "de": "In der Schweiz kannst du über mehrere Kontoarten sparen und anlegen, jede mit eigenen Regeln. Für jeden Teil deiner Ersparnisse die richtige zu wählen, ist wichtiger, als die meisten denken.",
 "en": "Switzerland gives you several account types to save and invest through, each with different rules. Choosing the right one for each part of your savings matters more than most people realize."
-},
-"47d76530": {
-"de": "1. Säule: die AHV, das Sicherheitsnetz für alle",
-"en": "Pillar 1: AHV, the safety net for everyone"
 },
 "481e4478": {
 "de": "<strong>Was versichert ist:</strong> nicht dein ganzer Lohn. Zuerst wird ein fester Betrag von 26'880 Franken abgezogen (der Koordinationsabzug), weil die AHV diesen Teil schon abdeckt.",
@@ -858,10 +830,6 @@
 "4d47e97a": {
 "de": "<a href=\"/education/\">Bildung</a> / Grundlagen des Anlegens",
 "en": "<a href=\"/education/\">Education</a> / Investing Basics"
-},
-"4df6fb9b": {
-"de": "Warum drei Systeme statt einem",
-"en": "Why three systems instead of one"
 },
 "4ec181aa": {
 "de": "Wer nur Chancen zeigt, verschweigt etwas.",
@@ -1147,10 +1115,6 @@
 "de": "<span class=\"sw-band\"></span><span class=\"key\" id=\"calcRangeKey\">Bandbreite</span><span class=\"val small\" id=\"calcRange\">&mdash;</span>",
 "en": "<span class=\"sw-band\"></span><span class=\"key\" id=\"calcRangeKey\">Range</span><span class=\"val small\" id=\"calcRange\">&mdash;</span>"
 },
-"67236162": {
-"de": "Wie AHV, Pensionskasse und Säule 3a die Altersvorsorge in der Schweiz finanzieren, in einfacher Sprache erklärt.",
-"en": "How AHV, occupational pensions, and Pillar 3a fit together to fund retirement in Switzerland, explained in plain language."
-},
 "67c35425": {
 "de": "Altersvorsorge",
 "en": "Retirement Planning"
@@ -1319,10 +1283,6 @@
 "de": "Widerstand ~$250 (zuvor bestimmt)",
 "en": "Resistance ~$250 (previously determined)"
 },
-"73330b22": {
-"de": "2. Säule: die berufliche Vorsorge, die die Hauptlast trägt",
-"en": "Pillar 2: the occupational pension that does the heavy lifting"
-},
 "738e1e19": {
 "de": "Wie lange du weiter anlegen möchtest.",
 "en": "How long you plan to keep investing."
@@ -1334,10 +1294,6 @@
 "7427302e": {
 "de": "<strong>Wer dabei ist:</strong> Angestellte, die bei einem Arbeitgeber mehr als 23'040 Franken im Jahr verdienen. Darunter gibt es keine obligatorische Pensionskasse.",
 "en": "<strong>Who is in it:</strong> employees who earn more than CHF 23'040 a year with one employer. Below that, there is no compulsory pension fund."
-},
-"7452c649": {
-"de": "Die AHV (Alters- und Hinterlassenenversicherung), auf Französisch AVS, ist die staatliche Rente. Sie ist für alle obligatorisch, die in der Schweiz arbeiten, wird über Lohnbeiträge von Arbeitnehmenden und Arbeitgebern finanziert und funktioniert im Umlageverfahren: Die heute Erwerbstätigen finanzieren die heutigen Rentnerinnen und Rentner, nicht ihre eigene Zukunft.",
-"en": "AHV (Alters- und Hinterlassenenversicherung), known as AVS in French, is the state pension. It is mandatory for anyone working in Switzerland, funded through payroll contributions split between employee and employer, and it works on a pay-as-you-go basis: today's workers fund today's retirees, not their own future selves."
 },
 "7479cb0c": {
 "de": "<span class=\"ms-tick\" aria-hidden=\"true\"></span><span class=\"ms-when\">Heute</span>",
@@ -1543,10 +1499,6 @@
 "de": "Was «dabeibleiben» wirklich heisst",
 "en": "What \"staying the course\" actually means"
 },
-"838b5657": {
-"de": "Die 1. Säule soll den Existenzbedarf decken, nicht deinen Lebensstil. Die Rente ist nach oben begrenzt und hängt von deinen Beitragsjahren und deinem Durchschnittseinkommen ab, sie ist aber bewusst bescheiden. Ihre Aufgabe ist es, dass in der Schweiz niemand mit leeren Händen in Pension geht, nicht deinen Lohn zu ersetzen.",
-"en": "Pillar 1 is designed to cover basic subsistence, not your lifestyle. The payout is capped and depends on your contribution years and average income, but it is intentionally modest. Its job is to make sure nobody in Switzerland retires with literally nothing, not to replace your salary."
-},
 "83d11d2b": {
 "de": "Die Nutzungsbedingungen für die Website von Surava Capital.",
 "en": "Surava Capital's terms of use for this website."
@@ -1651,10 +1603,6 @@
 "de": "Säule 3a, Freizügigkeit und freies Depot: Was wohin gehört · Surava Capital",
 "en": "Pillar 3a, Vested Benefits, and Taxable Accounts, What Goes Where — Surava Capital"
 },
-"8bdefdad": {
-"de": "Kostenlose Guides dazu, wie Investieren funktioniert, ohne Fachchinesisch.",
-"en": "Free guides on how investing works, no jargon."
-},
 "8be30a72": {
 "de": "FOMO und Verlustaversion",
 "en": "FOMO and Loss Aversion"
@@ -1686,10 +1634,6 @@
 "8e030e6e": {
 "de": "Phase-3-Daten zum Melanom-Impfstoff, ESMO",
 "en": "Phase 3 melanoma vaccine data, ESMO"
-},
-"8e3c640d": {
-"de": "Jede Säule hat eine andere Aufgabe. Zusammen sollen sie rund 60% oder mehr deines bisherigen Einkommens ersetzen.",
-"en": "Each pillar has a different job. Together, they are designed to replace roughly 60% or more of your pre-retirement income."
 },
 "8ed8c0ca": {
 "de": "Die Analyse spiegelt den Stand vom 30. Oktober 2026 und kann von den Ereignissen überholt werden. Datenquellen: Mitteilungen von Moderna und Merck, ESMO, S&amp;P Global (über StockAnalysis), CNBC, SEC-Berichte, Benzinga, EMJ, Yahoo Finance und Nasdaq.",
@@ -1858,10 +1802,6 @@
 "9c7c49c4": {
 "de": "Die Daten sickerten zwei Tage zu früh durch, und der Ausverkauf kam früher. Was die Zahlen zeigten und wo die Aktie Halt fand.",
 "en": "The data leaked two days early and the selloff came early. What the numbers showed and where the stock held."
-},
-"9cfa38f6": {
-"de": "Die 1. Säule verhindert, dass du ins Bodenlose fällst. Die 2. Säule leistet über deinen Arbeitgeber den Grossteil des Einkommensersatzes. Die 3. Säule ist die einzige, die du ganz selbst steuerst, und dort entscheidet sich die Höhe deines späteren Einkommens wirklich.",
-"en": "Pillar 1 keeps you from falling through the floor. Pillar 2 does most of the actual replacement work through your employer. Pillar 3 is the only pillar you fully control, and it is where the size of your eventual retirement income is really decided."
 },
 "9d4fad84": {
 "de": "<span class=\"sw-paid\"></span><span class=\"key\">Deine Einzahlungen (Startbetrag plus alle Monatsraten)</span><span class=\"val small\" id=\"calcPaid\">&mdash;</span>",
@@ -2039,10 +1979,6 @@
 "de": "Warum Klumpenrisiko nicht belohnt wird",
 "en": "Why concentration risk isn't rewarded"
 },
-"aa697087": {
-"de": "In der 3. Säule zählen deine eigenen Entscheidungen am meisten. Sie teilt sich in zwei Teile.",
-"en": "Pillar 3 is where your own decisions matter most, and it splits into two parts."
-},
 "ab06c2e7": {
 "de": "Bezahlt vom Produktanbieter (Fonds, Versicherung), wenn du das Produkt kaufst.",
 "en": "Paid by the product provider (a fund, an insurance policy) when you buy it."
@@ -2054,10 +1990,6 @@
 "ab704ed1": {
 "de": "Starker Kurssturz, &minus;30 bis 40%",
 "en": "Sharp gap down, &minus;30 to 40%"
-},
-"abd3cb7a": {
-"de": "Die 2. Säule, das BVG (Berufliche Vorsorge), auf Französisch LPP, ist die Pensionskasse, die an deinen Arbeitgeber gebunden ist. Sobald dein Lohn eine gesetzliche Schwelle überschreitet, müssen du und dein Arbeitgeber einen Prozentsatz davon in eine Pensionskasse einzahlen, die dieses Geld über dein Erwerbsleben hinweg anlegt.",
-"en": "Pillar 2, the BVG (Berufliche Vorsorge) or LPP in French, is the occupational pension fund tied to your employer. Once your salary crosses a legal threshold, both you and your employer are required to contribute a percentage of it into a pension fund, which invests that money over your working life."
 },
 "ac3f1b84": {
 "de": "Moderna Q3 2026: Ergebnisse und Marktreaktion",
@@ -2182,10 +2114,6 @@
 "b68c19fa": {
 "de": "Wie verdient diese Person Geld?",
 "en": "How does this person make money?"
-},
-"b6aeed68": {
-"de": "Die meisten Länder finanzieren die Altersvorsorge über eine einzige staatliche Rente oder überlassen sie fast ganz dem privaten Sparen. Die Schweiz macht weder das eine noch das andere. Sie teilt die Aufgabe auf drei getrennte Systeme auf, die Säulen, jede mit eigenem Zweck und eigenem Risiko. Die Idee: Keine Säule muss alles allein leisten, und kein einzelner Ausfall kann deine Altersvorsorge auslöschen.",
-"en": "Most countries fund retirement through a single state pension, or leave it almost entirely to private savings. Switzerland does neither. It splits the job across three distinct systems, called pillars, each with a different purpose and a different level of risk. The idea is that no single pillar has to do all the work, and no single failure can wipe out your retirement."
 },
 "b755fc61": {
 "de": "Diagramm, das die Schwankungen einer konzentrierten Aktienposition mit einem diversifizierten Portfolio über 120 Handelstage vergleicht, beide mit demselben Startwert",
@@ -2771,10 +2699,6 @@
 "de": "Demnächst",
 "en": "Coming soon"
 },
-"e4549a66": {
-"de": "60 Prozent Einkommensersatz sind eine vernünftige Untergrenze, aber selten das, was sich Menschen für den Ruhestand wünschen, besonders wenn du früher aufhören, mehr reisen oder einfach deinen Lebensstil ohne Einbusse halten willst. Genau diese Lücke zwischen dem, was die 1. und 2. Säule leisten, und dem, was du wirklich willst, soll die 3. Säule schliessen.",
-"en": "Sixty percent income replacement is a reasonable floor, but it is rarely the number people actually want in retirement, especially if you plan to retire early, travel more, or simply maintain your current lifestyle without a pay cut. That gap between what Pillars 1 and 2 provide and what you actually want is exactly what Pillar 3 exists to close."
-},
 "e4aca9fc": {
 "de": "Ein Indexfonds umgeht dieses Problem ganz. Er versucht nicht, den Markt zu schlagen, er versucht, der Markt zu sein. Und langfristig war das, zu sehr tiefen Kosten, erfolgreicher als die meisten Versuche, ihn zu schlagen.",
 "en": "An index fund sidesteps that problem entirely. It does not try to beat the market, it tries to be the market. Over long periods, being the market, at a very low cost, has outperformed most attempts to beat it."
@@ -3019,10 +2943,6 @@
 "de": "Monatliche Sparrate",
 "en": "Monthly savings"
 },
-"f3af6a72": {
-"de": "Die Schweiz finanziert die Altersvorsorge über drei getrennte Systeme, die zusammenspielen, nicht über eines. Zu verstehen, wie sie zusammenpassen, ist das Nützlichste, was du lernen kannst, bevor du über deine eigene Vorsorge nachdenkst.",
-"en": "Switzerland funds retirement through three separate systems working together, not one. Understanding how they fit is the single most useful thing you can learn before thinking about your own retirement planning."
-},
 "f3c4f786": {
 "de": "War es ein Short Squeeze?",
 "en": "Was it a short squeeze?"
@@ -3062,10 +2982,6 @@
 "f5af243d": {
 "de": "Optimistisch (7% pro Jahr)",
 "en": "Optimistic (7% per year)"
-},
-"f5c58836": {
-"de": "Deshalb sind frühe Einzahlungen in die Säule 3a auch wichtiger, als der Steuerabzug allein vermuten lässt. Das Geld wird über Jahrzehnte angelegt, und zehn Jahre früher zu beginnen, bringt fürs Endguthaben viel mehr, als später pro Jahr mehr einzuzahlen.",
-"en": "This is also why starting Pillar 3a contributions early matters more than the tax deduction alone suggests. The money is invested over decades, and starting ten years earlier does far more for the final balance than contributing more per year later on."
 },
 "f6a0d60d": {
 "de": "Änderungen dieser Erklärung",
@@ -3114,6 +3030,10 @@
 "f9aecfe1": {
 "de": "Sieh, was aus regelmässigem monatlichem Anlegen über die Zeit werden könnte und wie viel davon vom Zinseszins statt von deinen Einzahlungen kommt.",
 "en": "See what regular monthly investing could grow into over time, and how much of it comes from compounding rather than your own contributions."
+},
+"f9be245d": {
+"de": "Kostenlose Guides dazu, wie Investieren funktioniert.",
+"en": "Free guides on how investing works."
 },
 "f9f4fc1d": {
 "de": "Unser Fazit nach den Daten: zum Nachtrag vom 30. Oktober",
