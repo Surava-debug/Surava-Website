@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261222a" />
+  <link rel="stylesheet" href="/css/style.css?v=20261227a" />
   <link rel="icon" type="image/png" href="/assets/brand/favicon.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
@@ -21,6 +21,17 @@
   gtag('js', new Date());
   gtag('config', 'G-9474E9Z4GK');
 </script>
+<!-- i18n:social -->
+  <link rel="canonical" href="https://suravacapital.ch/de/markets/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Surava Capital" />
+  <meta property="og:locale" content="de_CH" />
+  <meta property="og:url" content="https://suravacapital.ch/de/markets/" />
+  <meta property="og:title" content="Märkte" />
+  <meta property="og:description" content="Live-Märkte, ein Wirtschaftskalender mit den Sitzungen und Datenveröffentlichungen, die Kurse bewegen, und die Titel, die wir beobachten. Von Surava Capital." />
+  <meta property="og:image" content="https://suravacapital.ch/assets/og/surava-default.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- /i18n:social -->
 <!-- i18n:head --><link rel="alternate" hreflang="en" href="https://suravacapital.ch/markets/" /><link rel="alternate" hreflang="de" href="https://suravacapital.ch/de/markets/" /><link rel="alternate" hreflang="x-default" href="https://suravacapital.ch/markets/" /><!-- /i18n:head -->
 </head>
 <body class="pg">
@@ -182,7 +193,7 @@
           <div class="econ-source">Quelle: <a href="https://fred.stlouisfed.org/series/DFEDTARU" target="_blank" rel="noopener">Federal Reserve</a></div>
         </div>
 
-        <button class="econ-toggle" id="econToggleBtn">Weitere Indikatoren anzeigen (PCE, Arbeitslosigkeit, BIP) ▾</button>
+        <button class="econ-toggle" id="econToggleBtn">Weitere Indikatoren ▾</button>
       </div>
       </div>
 
@@ -273,10 +284,10 @@
       var isHidden = extra.hasAttribute('hidden');
       if (isHidden) {
         extra.removeAttribute('hidden');
-        this.textContent = 'Weitere Indikatoren ausblenden ▴';
+        this.textContent = 'Weniger Indikatoren ▴';
       } else {
         extra.setAttribute('hidden', '');
-        this.textContent = 'Weitere Indikatoren anzeigen (PCE, Arbeitslosigkeit, BIP) ▾';
+        this.textContent = 'Weitere Indikatoren ▾';
       }
     });
   </script>

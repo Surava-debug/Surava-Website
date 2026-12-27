@@ -36,6 +36,7 @@ ENGLISH_ONLY = {
     "insights/insight-01-iran-oil-markets.html",
 }
 NOT_INDEXED = {"404.html"}
+DEFAULT_PREVIEW = "/assets/og/surava-default.jpg"
 SECTIONS = ["about", "contact", "education", "insights", "legal", "markets", "trades"]
 JS_FILES = ["script.js", "articles.js", "catalysts.js", "focus-archive.js", "trades.js", "economy-glance.js"]
 
@@ -52,7 +53,7 @@ TOKEN = re.compile(
     r"""|</?[a-zA-Z][^\s/>]*(?:\s+[^\s=>/]+(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))?)*\s*/?>""",
     re.S | re.I,
 )
-BLOCK_RE = re.compile(r"<!-- i18n:(head|toggle|remember) -->.*?<!-- /i18n:\1 -->\s*", re.S)
+BLOCK_RE = re.compile(r"<!-- i18n:(head|social|toggle|remember) -->.*?<!-- /i18n:\1 -->\s*", re.S)
 REMEMBER = ("<!-- i18n:remember --><script>try{if(localStorage.getItem('surava-lang')!=='en'&&document.referrer.indexOf(location.origin)!==0)"
             "location.replace('/de/'+location.search+location.hash)}catch(e){}</script><!-- /i18n:remember -->\n  ")
 LETTER = re.compile(r"[A-Za-zÀ-ÿ]")
@@ -292,6 +293,35 @@ class Site:
                 f'<link rel="alternate" hreflang="x-default" href="{SITE}{url}" />'
                 '<!-- /i18n:head -->\n')
 
+    def social(self, s, path, lang):
+        """Share preview for LinkedIn, WhatsApp and others: canonical link, Open Graph and Twitter tags.
+
+        Built from the page's own <title> and meta description, so it follows any wording change.
+        Picture: a <meta property="og:image"> written into the page by hand wins; otherwise the first
+        photo or chart in an article (jpg or png); otherwise the default preview image.
+        """
+        if path in NOT_INDEXED:
+            return ""
+        url = SITE + ("/de" if lang == "de" else "") + url_of(path)
+        t = re.search(r"<title>(.*?)</title>", s, re.S)
+        title = re.sub(r"\s+[\u2014|\u00b7-]\s+Surava Capital$", "", t.group(1).strip()) if t else "Surava Capital"
+        d = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', s)
+        article = path.startswith(("education/", "insights/")) and not path.endswith("index.html")
+        tags = [f'<link rel="canonical" href="{url}" />',
+                f'<meta property="og:type" content="{"article" if article else "website"}" />',
+                '<meta property="og:site_name" content="Surava Capital" />',
+                f'<meta property="og:locale" content="{"de_CH" if lang == "de" else "en_GB"}" />',
+                f'<meta property="og:url" content="{url}" />',
+                f'<meta property="og:title" content="{title}" />']
+        if d:
+            tags.append(f'<meta property="og:description" content="{d.group(1)}" />')
+        if not re.search(r'<meta\s+property="og:image"', s):
+            body = s.split("<body", 1)[-1]
+            m = article and re.search(r'<img\b[^>]*\ssrc="(/assets/(?:photos|charts)/[^"?]+\.(?:jpe?g|png))', body)
+            tags.append(f'<meta property="og:image" content="{SITE}{m.group(1) if m else DEFAULT_PREVIEW}" />')
+        tags.append('<meta name="twitter:card" content="summary_large_image" />')
+        return "<!-- i18n:social -->\n  " + "\n  ".join(tags) + "\n  <!-- /i18n:social -->\n"
+
     def toggle(self, path, lang):
         en = "/" if path in NOT_INDEXED else url_of(path)
         de = "/de/insights/" if path in ENGLISH_ONLY else "/de" + en
@@ -304,7 +334,7 @@ class Site:
 
     def inject(self, s, path, lang):
         s = BLOCK_RE.sub("", s)
-        head = self.head_block(path)
+        head = self.social(s, path, lang) + self.head_block(path)
         if head:
             s = s.replace("</head>", head + "</head>", 1)
         if path == "index.html" and lang == "en":

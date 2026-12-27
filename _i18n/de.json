@@ -703,10 +703,6 @@
 "de": "Fragen, Feedback oder Ideen? Schreib uns.",
 "en": "Questions, feedback or ideas? Write to us."
 },
-"40650e25": {
-"de": "Weitere Indikatoren anzeigen (PCE, Arbeitslosigkeit, BIP) ▾",
-"en": "Show more indicators (PCE, Unemployment, GDP) ▾"
-},
 "40c333a8": {
 "de": "Die Fortsetzung unserer Seite Märkte.",
 "en": "Our follow-up on Markets."
@@ -950,6 +946,10 @@
 "59bb24ae": {
 "de": "Märkte · Surava Capital",
 "en": "Markets — Surava Capital"
+},
+"59fce08e": {
+"de": "Weitere Indikatoren ▾",
+"en": "Show more indicators ▾"
 },
 "5a01db6f": {
 "de": "Teil 2",
