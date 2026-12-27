@@ -27,10 +27,6 @@
 "de": "2. Säule: das BVG, dein eigenes Sparen über den Arbeitgeber",
 "en": "Pillar 2: BVG, your own savings through your employer"
 },
-"026f71c5": {
-"de": "Wenn es beim Anlegen so etwas wie eine Standardempfehlung gibt, dann sind es Indexfonds. Nicht weil sie spannend sind, sondern wegen eines einfachen Mechanismus, der selten klar erklärt wird: Kosten wachsen mit dem Zinseszins genauso wie Renditen.",
-"en": "Index funds are the closest thing investing has to a default recommendation, not because they are exciting, but because of a simple mechanism most people never see explained clearly: cost compounds just as much as return does."
-},
 "0289037b": {
 "de": "Das durchschnittliche Kursziel der Analysten liegt bei rund <strong>124 Dollar</strong>, etwa der Hälfte des aktuellen Kurses.",
 "en": "The average analyst price target is about <strong>124 dollars</strong>, roughly half the current price."
@@ -83,6 +79,10 @@
 "de": "Finanzbildung für alle.",
 "en": "Financial education for anyone."
 },
+"0603ee18": {
+"de": "Diversifikation heisst, viele verschiedene Anlagen zu halten, statt sich auf eine oder wenige zu konzentrieren. Dass das Risiko sinkt, ist einfache Mathematik. Hältst du eine Aktie, hängt dein ganzes Ergebnis vom Schicksal dieses einen Unternehmens ab. Hältst du Hunderte, verteilt über Branchen und Länder, kann das schlechte Jahr eines einzelnen Unternehmens nicht dein ganzes Portfolio versenken.",
+"en": "Diversification means holding many different investments instead of concentrating in one or a few. The reason it reduces risk is simple arithmetic. When you hold one stock, your entire outcome depends on that one company's fortune. When you hold hundreds, spread across industries and countries, no single company's bad year can sink your entire portfolio."
+},
 "06255c92": {
 "de": "Die im Bereich Bildung verfügbaren Artikel, Guides, Rechner und Tools dienen ausschliesslich der allgemeinen Information und berücksichtigen weder die Ziele noch die finanzielle Situation oder die Bedürfnisse einzelner Personen. Sie sind nicht als persönliche Anlage-, Rechts- oder Steuerberatung zu verstehen.",
 "en": "Articles, guides, calculators, and tools available through the Education Hub are provided for general informational purposes only and do not take into account the specific objectives, financial situation, or needs of any individual. They should not be construed as personalized investment, legal, or tax advice."
@@ -110,6 +110,10 @@
 "0850a4cf": {
 "de": "anna@beispiel.ch",
 "en": "jane@example.com"
+},
+"0896ab08": {
+"de": "Wo die Umsetzung scheitert",
+"en": "Where the execution goes wrong"
 },
 "097cbafd": {
 "de": "Fee-only-Modell",
@@ -151,10 +155,6 @@
 "de": "HR vom Samstag",
 "en": "Saturday's HR"
 },
-"0cad2f8d": {
-"de": "<strong>Anzahl Titel mit echter Diversifikation verwechseln.</strong> Zwanzig Tech-Aktien sind nicht diversifiziert, sondern zwanzig Wetten auf denselben Trend.",
-"en": "<strong>Confusing number of holdings with actual diversification.</strong> Twenty tech stocks are not diversified, they're twenty bets on the same underlying trend."
-},
 "0cdbf2ab": {
 "de": "<a href=\"/\" class=\"btn btn-primary\">Zur Startseite</a> <a href=\"/contact/\" class=\"btn btn-secondary\">Kontakt aufnehmen</a>",
 "en": "<a href=\"/\" class=\"btn btn-primary\">Back to home</a> <a href=\"/contact/\" class=\"btn btn-secondary\">Contact us</a>"
@@ -178,10 +178,6 @@
 "0e7ff2dd": {
 "de": "<strong>Bei der Pensionierung</strong> wird dein Guthaben zu einer lebenslangen Rente: Aus CHF 100'000 werden rund CHF 6'800 pro Jahr. Wechselst du die Stelle, nimmst du dein Guthaben mit.",
 "en": "<strong>At retirement</strong> your savings become a lifelong pension: CHF 100'000 gives about CHF 6'800 a year. If you change jobs, your savings come with you."
-},
-"0e898d4c": {
-"de": "Indexfonds funktionieren nicht, weil sie clever sind, sondern weil sie zwei Dinge ausschalten, die die Rendite der meisten Anleger unbemerkt auffressen: hohe Gebühren und konzentrierte Wetten auf einzelne Unternehmen. Tiefe Kosten und breite Diversifikation sind keine aufregenden Eigenschaften, aber über Jahrzehnte sind sie die zwei Faktoren, die am meisten zählen.",
-"en": "Index funds work not because they are clever, but because they remove two things that quietly erode most investors' returns: high fees and concentrated bets on individual companies. Low cost and broad diversification are not exciting features, but over decades they are the two variables that matter most."
 },
 "0ed162c3": {
 "de": "Sobald wir es ausgewählt haben, findest du hier den Live-Chart, die wichtigen Termine und die Links zu unseren Analysen.",
@@ -234,6 +230,10 @@
 "144b49b7": {
 "de": "Kontoart",
 "en": "Account type"
+},
+"144b5cd6": {
+"de": "Die Verrechnungssteuer bekommst du zurück, wenn du korrekt deklarierst, die Vermögenssteuer nicht. Wer die Deklaration weglässt, verschenkt Geld, das ihm zustünde.",
+"en": "Withholding tax is recoverable if you declare properly, wealth tax is not. If you skip the declaration, you give up money that was rightfully yours to reclaim."
 },
 "14f0930d": {
 "de": "Nur weil eine Aktie 40% gefallen ist, ist sie noch lange nicht günstig. Anchoring ist unsere Gewohnheit, uns an einer Referenzzahl festzuhalten, meist dem letzten Hoch, und alles daran zu messen. Das alte Hoch fühlt sich plötzlich wie der «echte» Preis an, und alles darunter sieht nach Rabatt aus.",
@@ -507,6 +507,10 @@
 "de": "Rechtliche Hinweise · Surava Capital",
 "en": "Disclosures — Surava Capital"
 },
+"2ebaef7d": {
+"de": "Und dann kommt die schlimmste Version. Du nimmst den Verlust endlich hin, und ein paar Wochen später erholt sich die Aktie ohne dich. Das tut doppelt weh: einmal wegen des Verlusts, einmal wegen des verpassten Gewinns. Hier übernimmt FOMO, die Angst, etwas zu verpassen. Viele Anleger kaufen zu einem höheren Preis wieder ein, obwohl sich an der These nichts geändert hat. Die Reue wurde einfach unerträglich. Zwei emotionale Entscheidungen hintereinander, und der Markt musste für keine davon etwas Besonderes tun.",
+"en": "And then comes the worst version. You finally cut the loss, and a few weeks later the stock recovers without you. That stings twice: once for the loss, once for the gain you missed. This is where FOMO, the fear of missing out, takes over. Many investors buy back in at a higher price, even though nothing about the thesis changed. The regret simply became unbearable. Two emotional decisions in a row, and the market did not need to do anything special to cause either one."
+},
 "2ef1478d": {
 "de": "Auf dieser Website gezeigte Gebühren, Mindestbeträge oder Planbeschreibungen sind unverbindlich und veranschaulichen unser beabsichtigtes künftiges Modell. Sie sind keine Angebote und stellen keine tatsächlichen Ergebnisse dar. Im Bereich Analysen veröffentlichte Markteinschätzungen sind unsere eigenen, öffentlich dokumentierten Ansichten und keine Empfehlungen an irgendjemanden.",
 "en": "Any fee figures, account minimums, or plan descriptions shown on this Site are indicative and illustrate our intended future model. They are not offers, and they do not represent actual results. Market calls published in the Insights section are our own published views, documented in public, and are not recommendations to anyone."
@@ -546,10 +550,6 @@
 "312d3cb2": {
 "de": "Das Wichtigste",
 "en": "Key takeaway"
-},
-"3170efb6": {
-"de": "Jeder Franken lässt sich nur einmal ausgeben. Ein neues Handy, noch ein Partyabend oder die neusten Sneakers bringen eine kurze Freude, die nach ein paar Wochen verblasst. Legst du dasselbe Geld mit 18 an, arbeitet es fast fünf Jahrzehnte lang für dich. Es geht nicht darum, dein Geld nie zu geniessen. Es geht darum, bewusst zu entscheiden und zu sehen, was diese Entscheidung mit der Zeit wirklich wert ist.",
-"en": "Every franc can be spent once. A new phone, another night out or the latest sneakers give a short burst of satisfaction that fades within weeks. The same money invested at 18 keeps working for almost five decades. This is not about never enjoying your money. It is about making a conscious choice, and seeing what that choice is really worth over time."
 },
 "31cdcae9": {
 "de": "Sieh, was aus regelmässigem monatlichem Anlegen werden könnte und wie viel davon allein der Zinseszins beisteuert.",
@@ -594,10 +594,6 @@
 "3468bf62": {
 "de": "Ähnlich gesperrt wie die Säule 3a, Bezug bei Pensionierung oder unter ähnlichen Ausnahmen.",
 "en": "Locked similarly to Pillar 3a, released at retirement or under similar exceptions."
-},
-"348d306e": {
-"de": "Finfluencer klingen überzeugend, weil sie sicher auftreten, Erfolg zeigen, nahbar wirken und vom Algorithmus gepusht werden, nicht weil sie recht haben. Bevor du auf einen Finanzinhalt reagierst, frag dich, wie der Creator Geld verdient und ob er erklärt oder verkauft. Das gilt auch für uns: Surava Capital ist eine Content-Marke, also prüf uns genauso.",
-"en": "Finfluencers sound convincing because of certainty, visible success, closeness and the algorithm, not because they are right. Before acting on any finance content, ask how the creator earns money and whether they are explaining or selling. That goes for us too: Surava Capital is a content brand, so check us the same way."
 },
 "3564445f": {
 "de": "Die Aufgabe der Diversifikation ist es, das Risiko zu entfernen, das dir nichts einbringt, nicht deine Rendite zu verwässern. Ein breiter Indexfonds erledigt das automatisch, ein wichtiger Grund, warum er die Standardlösung ist, die wir in unserem Indexfonds-Guide behandeln.",
@@ -650,10 +646,6 @@
 "383ff9d2": {
 "de": "Deine Altersvorsorge in der Schweiz steht auf drei Säulen: dem Staat, deinem Arbeitgeber und dir selbst. Wie jede davon funktioniert und worauf du in jungen Jahren achten solltest.",
 "en": "Your retirement in Switzerland rests on three pillars: the state, your employer and you. Here is how each one works, and what to watch out for when you are young."
-},
-"38d6ccad": {
-"de": "Das Dach hält nur, wenn alle drei Säulen ihren Teil tragen.",
-"en": "The roof only holds if all three pillars carry their part."
 },
 "39325db3": {
 "de": "Unsere Artikel zu Zentralbanken, Wirtschaft und Ereignissen, die die Märkte bewegen. Die neusten zuerst.",
@@ -790,10 +782,6 @@
 "4a405482": {
 "de": "<span class=\"meta-author\">Yves H&uuml;ppi</span><span>Guide, aktualisiert Nov. 2026. Mit KI-Unterstützung (Claude) ausgearbeitet.</span>",
 "en": "<span class=\"meta-author\">Yves H&uuml;ppi</span><span>Guide, updated Nov 2026. Expanded with AI assistance (Claude).</span>"
-},
-"4a8ede2c": {
-"de": "In den ersten Jahren ist dieser Effekt kaum sichtbar. Nach ein paar Jahrzehnten erledigt er den Grossteil der Arbeit. Deshalb ist der wichtigste Faktor nicht, wie viel du anlegst, sondern wie lange dein Geld angelegt bleibt.",
-"en": "In the first years this effect is barely visible. After a few decades it does most of the work. That is why the most important input is not how much you invest, but how long your money stays invested."
 },
 "4b230e40": {
 "de": "Sa, 24. Okt.",
@@ -1087,6 +1075,14 @@
 "de": "Steuerbehandlung",
 "en": "Tax treatment"
 },
+"63f6032c": {
+"de": "In den ersten Jahren ist dieser Effekt kaum sichtbar. Nach ein paar Jahrzehnten erledigt er den Grossteil der Arbeit. Deshalb zählt die Anlagedauer mehr als der Betrag, den du einzahlst.",
+"en": "In the first years this effect is barely visible. After a few decades it does most of the work. That is why how long your money stays invested matters more than how much you put in."
+},
+"64d3df19": {
+"de": "Denkfehler wird niemand ganz los. Was du aufbauen kannst, sind Gewohnheiten, die sie abfangen, bevor sie zu einer teuren Entscheidung werden.",
+"en": "Nobody gets rid of bias completely. What you can build are habits that catch it before it turns into a costly decision."
+},
 "652d39fd": {
 "de": "Diese Bedingungen unterstehen dem Schweizer Recht unter Ausschluss seiner Kollisionsnormen. Ausschliesslicher Gerichtsstand ist Zürich, Schweiz, soweit gesetzlich zulässig.",
 "en": "These Terms are governed by the laws of Switzerland, without regard to its conflict-of-law principles. The exclusive place of jurisdiction is Zurich, Switzerland, to the extent permitted by law."
@@ -1155,13 +1151,13 @@
 "de": "Für sich allein klingt dieser Gebührenunterschied klein. Über die Zeit ist er es nicht, denn Gebühren wirken genauso mit Zinseszins gegen dich, wie Renditen für dich arbeiten.",
 "en": "That fee difference sounds small in isolation. It is not small over time, because fees compound against you exactly the way returns compound for you."
 },
+"6af02c06": {
+"de": "Ich bin immer wieder überrascht, wie wenig die meisten Menschen über die Finanzwelt wissen. Es hat ihnen schlicht nie jemand erklärt. Für viele junge Menschen kommt die erste echte Lektion übers Investieren deshalb von einem Video in ihrem Feed.",
+"en": "I am regularly surprised by how little most people know about the financial world. Nobody ever explained it to them. So for many young people, the first real lesson about investing comes from a video in their feed."
+},
 "6b0ace95": {
 "de": "Liniendiagramm: CHF 200 monatlich angelegt bei angenommenen 6% pro Jahr bis 65. Start mit 18 ergibt CHF 594'382, Start mit 25 ergibt CHF 381'536, eine Differenz von CHF 212'846.",
 "en": "Line chart of CHF 200 invested monthly at an assumed 6% per year until age 65. Starting at 18 ends at CHF 594,382, starting at 25 ends at CHF 381,536, a gap of CHF 212,846."
-},
-"6b12cefe": {
-"de": "Die unbequeme Wahrheit: Eine einzelne richtige Einschätzung sagt sehr wenig aus. Märkte sind voller Zufall, und ein gutes Ergebnis kann aus einem schlechten Prozess entstehen. Die Frage ist nicht «Lag ich richtig?», sondern «Lag ich aus den Gründen richtig, die ich dachte?»",
-"en": "The uncomfortable truth is that a single correct call says very little. Markets are noisy, and a good outcome can come from a bad process. The question is not \"was I right?\" but \"was I right for the reasons I thought?\""
 },
 "6b31d88c": {
 "de": "Hypothetische Zahlen",
@@ -1387,10 +1383,6 @@
 "de": "<strong>Bestätigungsfehler</strong> Gezielt nach Informationen suchen, die eine bereits getroffene Entscheidung stützen, und widersprechende Informationen unbewusst abwerten. Das passiert leicht, nachdem du etwas gekauft hast, bei dem du ein gutes Gefühl hast.",
 "en": "<strong>Confirmation bias</strong> Seeking out information that supports a decision you've already made, while unconsciously discounting information that challenges it. Easy to fall into after buying something you feel good about."
 },
-"7c4b0612": {
-"de": "Diversifikation heisst, viele verschiedene Anlagen zu halten, statt sich auf eine oder wenige zu konzentrieren. Dass das Risiko sinkt, ist keine Magie, sondern Mathematik. Hältst du eine Aktie, hängt dein ganzes Ergebnis vom Schicksal dieses einen Unternehmens ab. Hältst du Hunderte, verteilt über Branchen und Länder, kann das schlechte Jahr eines einzelnen Unternehmens nicht dein ganzes Portfolio versenken.",
-"en": "Diversification means holding many different investments instead of concentrating in one or a few. The reason it reduces risk isn't magic, it's arithmetic. When you hold one stock, your entire outcome depends on that one company's fortune. When you hold hundreds, spread across industries and countries, no single company's bad year can sink your entire portfolio."
-},
 "7cd4bab3": {
 "de": "Bevor du mit dem Anlegen beginnst",
 "en": "Before you start investing"
@@ -1418,10 +1410,6 @@
 "7e439c35": {
 "de": "Auf dieser Seite",
 "en": "On this page"
-},
-"7e50af18": {
-"de": "Wer einen ganzen Index kauft, ist automatisch über alle Unternehmen darin diversifiziert. Hat ein Unternehmen im SMI ein schreckliches Jahr, ist sein Gewicht im Index klein genug, dass es nicht deine ganze Anlage versenkt. Du wettest nie auf das Schicksal eines einzelnen Unternehmens, sondern auf die gemeinsame Entwicklung eines ganzen Marktes.",
-"en": "Buying an entire index also means you are automatically diversified across every company in it. If one company in the SMI has a terrible year, its weight in the index is small enough that it does not sink your entire investment. You are never betting on a single company's fortune, you are betting on the combined performance of an entire market."
 },
 "7ea02680": {
 "de": "<strong>Steuervorteil:</strong> Was du einzahlst, kannst du vom steuerbaren Einkommen abziehen, mit Pensionskasse bis zu CHF 7'373 pro Jahr.",
@@ -1454,6 +1442,10 @@
 "7fbe5216": {
 "de": "Surava Capital · Unabhängige Finanzbildung &amp; Marktkommentare",
 "en": "Surava Capital · Independent Financial Education &amp; Market Commentary"
+},
+"8065e462": {
+"de": "Wer einen ganzen Index kauft, ist automatisch über alle Unternehmen darin diversifiziert. Hat ein Unternehmen im SMI ein schreckliches Jahr, ist sein Gewicht im Index klein genug, dass es nicht deine ganze Anlage versenkt. Dein Ergebnis hängt von der gemeinsamen Entwicklung eines ganzen Marktes ab.",
+"en": "Buying an entire index also means you are automatically diversified across every company in it. If one company in the SMI has a terrible year, its weight in the index is small enough that it does not sink your entire investment. Your result depends on the combined performance of a whole market."
 },
 "809d1866": {
 "de": "rund &minus;1.10 Dollar",
@@ -1651,6 +1643,10 @@
 "de": "Beispielrechnung mit einer konstant angenommenen Rendite von 6% pro Jahr, vor Gebühren und Steuern. Echte Renditen schwanken und sind nicht garantiert.",
 "en": "Illustrative calculation with a constant assumed return of 6% per year, before fees and taxes. Real returns vary and are not guaranteed."
 },
+"90d664dd": {
+"de": "Jeder Franken lässt sich nur einmal ausgeben. Ein neues Handy, noch ein Partyabend oder die neusten Sneakers bringen eine kurze Freude, die nach ein paar Wochen verblasst. Legst du dasselbe Geld mit 18 an, arbeitet es fast fünf Jahrzehnte lang für dich. Dein Geld darfst du trotzdem geniessen. Es geht darum, bewusst zu entscheiden und zu sehen, was diese Entscheidung mit der Zeit wirklich wert ist.",
+"en": "Every franc can be spent once. A new phone, another night out or the latest sneakers give a short burst of satisfaction that fades within weeks. The same money invested at 18 keeps working for almost five decades. You can still enjoy your money. The point is to choose consciously, and to see what that choice is really worth over time."
+},
 "90e60ec0": {
 "de": "Der Markt wird jede dieser Neigungen auf die Probe stellen. Das Ziel ist nicht, sie nie zu spüren. Das Ziel ist, sie zu bemerken, bevor sie für dich entscheiden.",
 "en": "The market will test every one of these tendencies. The goal is not to never feel them. The goal is to notice them before they make the decision for you."
@@ -1775,6 +1771,14 @@
 "de": "Kontakt",
 "en": "Contact Us"
 },
+"9b8840b2": {
+"de": "«Leg nicht alle Eier in einen Korb» ist schon die ganze Idee. Selten erklärt wird die Mathematik dahinter, warum das funktioniert.",
+"en": "\"Don't put all your eggs in one basket\" is the whole idea. The part that rarely gets explained is the math behind why it works."
+},
+"9bbe646b": {
+"de": "Der häufigste Fehler: die Säule 3a nicht zu füllen und stattdessen ein grosses freies Depot aufzubauen. Da 3a-Einzahlungen das steuerbare Einkommen direkt senken, bedeutet der Verzicht darauf meist, mehr Steuern als nötig zu zahlen, für eine Flexibilität, die die meisten gar nicht nutzen.",
+"en": "The most common error is leaving Pillar 3a underfunded while building up a large taxable account instead. Since 3a contributions reduce taxable income directly, skipping them in favor of a taxable account usually means paying more tax than necessary for no added flexibility that most people actually use."
+},
 "9c7c49c4": {
 "de": "Die Daten sickerten zwei Tage zu früh durch, und der Ausverkauf kam früher. Was die Zahlen zeigten und wo die Aktie Halt fand.",
 "en": "The data leaked two days early and the selloff came early. What the numbers showed and where the stock held."
@@ -1851,10 +1855,6 @@
 "de": "Zürich, Schweiz",
 "en": "Zurich, Switzerland"
 },
-"a37cf9b8": {
-"de": "Und dann kommt die schlimmste Version. Du nimmst den Verlust endlich hin, und ein paar Wochen später erholt sich die Aktie ohne dich. Das tut doppelt weh: einmal wegen des Verlusts, einmal wegen des verpassten Gewinns. Hier übernimmt FOMO, die Angst, etwas zu verpassen. Viele Anleger kaufen zu einem höheren Preis wieder ein, nicht weil sich die These geändert hat, sondern weil die Reue unerträglich wurde. Zwei emotionale Entscheidungen hintereinander, und der Markt musste für keine davon etwas Besonderes tun.",
-"en": "And then comes the worst version. You finally cut the loss, and a few weeks later the stock recovers without you. That stings twice: once for the loss, once for the gain you missed. This is where FOMO, the fear of missing out, takes over. Many investors buy back in at a higher price, not because the thesis changed, but because the regret became unbearable. Two emotional decisions in a row, and the market did not need to do anything special to cause either one."
-},
 "a3b24a65": {
 "de": "Wie weit sich der Kurs im schlechtesten Moment gegen uns bewegte, während der Trade offen war",
 "en": "How far the price moved against us at its worst while the trade was open"
@@ -1867,13 +1867,13 @@
 "de": "Zusammenarbeit oder Medien",
 "en": "Collaboration or media"
 },
+"a4af861d": {
+"de": "Zu sehen, wie eine Aktie im eigenen Portfolio abstürzt und ins Minus rutscht, macht etwas mit der menschlichen Psyche. Das geht fast allen so. Die Psychologen Daniel Kahneman und Amos Tversky fanden heraus, dass ein Verlust etwa doppelt so stark schmerzt, wie sich ein gleich hoher Gewinn gut anfühlt. Sie nannten das Verlustaversion.",
+"en": "Seeing a stock you are invested in tank and slip into negative territory does something to the human psyche. It happens to almost everyone. Psychologists Daniel Kahneman and Amos Tversky found that a loss hurts roughly twice as much as an equal gain feels good. They called it loss aversion."
+},
 "a51f47f9": {
 "de": "Alle unsere Makroanalysen",
 "en": "Every macro piece we have written"
-},
-"a552e218": {
-"de": "Grafik eines Tempels: Das Dach trägt die Aufschrift «Dein Leben nach der Pensionierung» und ruht auf drei Säulen, I AHV, II BVG und III Privat",
-"en": "Diagram of a temple: the roof reads Your life after retirement and rests on three pillars, I AHV, II BVG and III Private"
 },
 "a565909e": {
 "de": "Tool öffnen",
@@ -1930,10 +1930,6 @@
 "a9ea2f93": {
 "de": "Unser Fazit zum Daten-Leak",
 "en": "Our conclusion on the data leak"
-},
-"a9f2cd31": {
-"de": "«Leg nicht alle Eier in einen Korb» ist schon die ganze Idee. Selten erklärt wird, warum das wirklich funktioniert, mathematisch und nicht nur aus dem Bauch heraus.",
-"en": "\"Don't put all your eggs in one basket\" is the whole idea. The part that rarely gets explained is why it actually works, mathematically, not just intuitively."
 },
 "aa0d644c": {
 "de": "rund 889 Millionen Dollar",
@@ -1994,10 +1990,6 @@
 "adce6540": {
 "de": "Ein Short Squeeze entsteht, wenn viele Händler auf fallende Kurse gewettet haben und ihre Aktien gleichzeitig zurückkaufen müssen, was den Kurs weiter nach oben treibt. Die Daten deuten hier nicht darauf hin. Am 20. Oktober schätzte der Datenanbieter ORTEX, dass nur 9.8% der frei handelbaren Aktien leerverkauft waren, bei 2 Tagen zum Eindecken: Leerverkäufer hätten alle ihre Aktien in etwa zwei Tagen normalen Handels zurückkaufen können. Die Gebühr, um Aktien für Leerverkäufe zu leihen, lag bei 0.48% pro Jahr. Das ist tief und zeigt, dass nur wenige Händler gegen die Aktie wetten wollten. Die Zählung von FINRA von Mitte Oktober war ähnlich, mit rund 32.6 Millionen Aktien und unter zwei Tagen zum Eindecken. Der echte Squeeze passierte im August, nach den ersten Phase-3-Daten. Der Anstieg nach den Zahlen sieht nach gewöhnlichen Käufen auf ein starkes Ergebnis aus, der Rückgang nach «Sell the News» plus Sorgen um die Kosten ab 2027.",
 "en": "A short squeeze happens when many traders have bet on a falling price and are forced to buy their shares back at once, which pushes the price up further. The data does not point to one here. On 20 October, the data provider ORTEX estimated that only 9.8% of freely traded shares were sold short, with 2 days to cover: short sellers could have bought back all their shares in about two days of normal trading. The fee to borrow shares for shorting was 0.48% a year, which is low and shows that few traders wanted to short the stock. FINRA's mid-October count was similar, at about 32.6 million shares and under two days to cover. The real squeeze happened in August, after the first Phase 3 data. The rise after earnings looks like ordinary buying on a strong beat, and the fall like &ldquo;sell the news&rdquo; plus worries about costs from 2027."
-},
-"ae203854": {
-"de": "Die Verrechnungssteuer bekommst du zurück, wenn du korrekt deklarierst, die Vermögenssteuer nicht. Wer die Deklaration weglässt, spart keine Steuern, sondern verschenkt Geld, das ihm zustünde.",
-"en": "Withholding tax is recoverable if you declare properly, wealth tax is not. Missing your tax declaration doesn't avoid taxes, it just forfeits money that was rightfully yours to reclaim."
 },
 "aea8f535": {
 "de": "Geld, das du vor der Pensionierung brauchen könntest, oder Ersparnisse über deine jährliche 3a-Grenze hinaus.",
@@ -2127,6 +2119,10 @@
 "de": "So funktioniert dieses Journal",
 "en": "How this journal works"
 },
+"bbf1e30a": {
+"de": "Die unbequeme Wahrheit: Eine einzelne richtige Einschätzung sagt sehr wenig aus. Märkte sind voller Zufall, und ein gutes Ergebnis kann aus einem schlechten Prozess entstehen. Die bessere Frage lautet: «Lag ich aus den Gründen richtig, die ich dachte?»",
+"en": "The uncomfortable truth is that a single correct call says very little. Markets are noisy, and a good outcome can come from a bad process. The more useful question is \"was I right for the reasons I thought?\""
+},
 "bcbff119": {
 "de": "Ein Indexfonds kauft einfach alle Unternehmen eines bestimmten Marktindex im Verhältnis zu ihrer Grösse und hält sie. Der Swiss Market Index (SMI) zum Beispiel bildet die 20 grössten börsenkotierten Schweizer Unternehmen ab. Ein Fonds auf den SMI versucht nicht zu erraten, welches der 20 am besten läuft. Er kauft alle 20, gewichtet nach Grösse, und belässt es dabei.",
 "en": "An index fund is a fund that simply buys every company in a given market index, in proportion to their size, and holds them. The Swiss Market Index, for example, tracks the 20 largest listed Swiss companies. A fund tracking the SMI does not try to guess which of those 20 will do best. It buys all 20, weighted by size, and leaves it at that."
@@ -2134,6 +2130,10 @@
 "bd295c12": {
 "de": "Weiterer Anstieg, +15 bis 30%",
 "en": "Squeeze higher, +15 to 30%"
+},
+"bd4c1127": {
+"de": "Finfluencer klingen überzeugend, weil sie sicher auftreten, Erfolg zeigen, nahbar wirken und vom Algorithmus gepusht werden. Ob sie recht haben, sagt dir nichts davon. Bevor du auf einen Finanzinhalt reagierst, frag dich, wie der Creator Geld verdient und ob er erklärt oder verkauft. Das gilt auch für uns: Surava Capital ist eine Content-Marke, also prüf uns genauso.",
+"en": "Finfluencers sound convincing because of certainty, visible success, closeness and the algorithm. None of that tells you whether they are right. Before acting on any finance content, ask how the creator earns money and whether they are explaining or selling. That goes for us too: Surava Capital is a content brand, so check us the same way."
 },
 "bda868d8": {
 "de": "Am Samstag zählt nicht nur die HR. Drei weitere Details können die Aktie bewegen:",
@@ -2171,9 +2171,9 @@
 "de": "Zwischen 135 und 160 Dollar hat sich die Aktie nach dem Sprung im August eingependelt. Unter rund 110 Dollar liegt eine Lücke, in der kaum gehandelt wurde. Quelle: StockAnalysis.",
 "en": "The 135 to 160 dollar zone is where the stock settled after the August jump. Below about 110 dollars there is a gap where it barely traded. Source: StockAnalysis."
 },
-"bfe4e911": {
-"de": "Zu sehen, wie eine Aktie im eigenen Portfolio abstürzt und ins Minus rutscht, macht etwas mit der menschlichen Psyche. Das ist keine Schwäche, so sind wir gebaut. Die Psychologen Daniel Kahneman und Amos Tversky fanden heraus, dass ein Verlust etwa doppelt so stark schmerzt, wie sich ein gleich hoher Gewinn gut anfühlt. Sie nannten das Verlustaversion.",
-"en": "Seeing a stock you are invested in tank and slip into negative territory does something to the human psyche. That is not weakness, it is wiring. Psychologists Daniel Kahneman and Amos Tversky found that a loss hurts roughly twice as much as an equal gain feels good. They called it loss aversion."
+"bffbd745": {
+"de": "Indexfonds funktionieren, weil sie zwei Dinge ausschalten, die die Rendite der meisten Anleger unbemerkt auffressen: hohe Gebühren und konzentrierte Wetten auf einzelne Unternehmen. Tiefe Kosten und breite Diversifikation klingen langweilig. Über Jahrzehnte sind sie die zwei Faktoren, die am meisten zählen.",
+"en": "Index funds work because they remove two things that quietly erode most investors' returns: high fees and concentrated bets on individual companies. Low cost and broad diversification sound boring. Over decades, they are the two variables that matter most."
 },
 "c0395c67": {
 "de": "<strong>Herdenverhalten</strong> Sich bei einer Entscheidung wohler fühlen, weil «es alle machen», auch wenn niemand die Gründe dahinter geprüft hat. Am stärksten wirkt es oft genau dann, wenn es am wenigsten nützt: an Markthochs und in Paniken.",
@@ -2251,10 +2251,6 @@
 "de": "Geld auf dem Sparkonto fühlt sich sicher an, hat aber stille Kosten. Die Preise steigen mit der Zeit, also kaufst du mit denselben Franken jedes Jahr etwas weniger. Steigen die Preise nur um 1% pro Jahr, kaufen CHF 10'000 nach 30 Jahren noch etwa so viel wie CHF 7'400 heute. Bei 2% pro Jahr sind es eher CHF 5'500.",
 "en": "Leaving money in a savings account feels safe, but it has a quiet cost. Prices rise over time, so the same francs buy less each year. If prices rise by just 1% a year, CHF 10'000 left in cash for 30 years buys only about what CHF 7'400 buys today. At 2% a year, it is closer to CHF 5'500."
 },
-"c7d5f671": {
-"de": "Das Problem ist nicht die Idee, sondern die Umsetzung",
-"en": "The problem isn't the idea, it's the execution"
-},
 "c7e99cb1": {
 "de": "<span><i class=\"lg-pair\"><i class=\"lg-arrow lg-dn lg-red\"></i><i class=\"lg-arrow lg-up lg-red\"></i></i>Einstieg (zeigt bei Short nach unten, bei Long nach oben)</span> <span><i class=\"lg-pair\"><i class=\"lg-arrow lg-up lg-black\"></i><i class=\"lg-arrow lg-dn lg-black\"></i></i>Ausstieg</span> <span><i class=\"lg-line lg-res\"></i>Widerstand</span> <span><i class=\"lg-line lg-sup\"></i>Unterstützungszone</span>",
 "en": "<span><i class=\"lg-pair\"><i class=\"lg-arrow lg-dn lg-red\"></i><i class=\"lg-arrow lg-up lg-red\"></i></i>Entry (points down for a short, up for a long)</span> <span><i class=\"lg-pair\"><i class=\"lg-arrow lg-up lg-black\"></i><i class=\"lg-arrow lg-dn lg-black\"></i></i>Exit</span> <span><i class=\"lg-line lg-res\"></i>Resistance</span> <span><i class=\"lg-line lg-sup\"></i>Support zone</span>"
@@ -2302,6 +2298,10 @@
 "cc11b3a2": {
 "de": "Kontext",
 "en": "Context"
+},
+"ccb3d41d": {
+"de": "<strong>Anzahl Titel mit echter Diversifikation verwechseln.</strong> Zwanzig Tech-Aktien sind zwanzig Wetten auf denselben Trend.",
+"en": "<strong>Confusing number of holdings with actual diversification.</strong> Twenty tech stocks are twenty bets on the same underlying trend."
 },
 "cd3e550f": {
 "de": "Eine bessere Frage als «Wie stark ist sie gefallen?» lautet: «Würde ich zu diesem Preis kaufen, wenn ich den Chart nie gesehen hätte?»",
@@ -2559,10 +2559,6 @@
 "de": "Verrechnungssteuer: eine Steuer, die du oft zurückholen kannst",
 "en": "Withholding tax: a tax you can often reclaim"
 },
-"dea4f83c": {
-"de": "Ich bin immer wieder überrascht, wie wenig die meisten Menschen über die Finanzwelt wissen. Nicht weil sie nicht klug wären, sondern weil es ihnen nie jemand erklärt hat. Für viele junge Menschen kommt die erste echte Lektion übers Investieren deshalb von einem Video in ihrem Feed.",
-"en": "I am regularly surprised by how little most people know about the financial world. Not because they are not smart, but because nobody ever explained it to them. So for many young people, the first real lesson about investing comes from a video in their feed."
-},
 "dea5e65a": {
 "de": "Zu den Guides",
 "en": "Discover the guides"
@@ -2650,6 +2646,10 @@
 "e5e8caea": {
 "de": "Alle Anlagen sind mit Risiken verbunden, einschliesslich des möglichen Verlusts des eingesetzten Kapitals. Diversifikation und Vermögensaufteilung sichern weder Gewinne noch schützen sie vor Verlusten. Vergangene Wertentwicklungen lassen keine Rückschlüsse auf künftige Ergebnisse zu, und es gibt keine Garantie, dass eine Anlagestrategie ihre Ziele erreicht.",
 "en": "All investments involve risk, including the possible loss of principal invested. Diversification and asset allocation do not ensure a profit or guarantee against loss. Past performance is not indicative of future results, and there is no guarantee that any investment strategy will achieve its objectives."
+},
+"e6041012": {
+"de": "Passe das Konto dem Zeithorizont an: Gebundenes Geld kommt zuerst in die 3a, flexibles Geld ins freie Depot. Auf dem Freizügigkeitskonto parkt einfach dein Guthaben der 2. Säule zwischen zwei Stellen.",
+"en": "Match the account to the timeline: locked-until-retirement money goes in 3a first, flexible money goes in a taxable account. A vested benefits account is simply where your Pillar 2 balance parks between jobs."
 },
 "e6799824": {
 "de": "=",
@@ -2767,10 +2767,6 @@
 "de": "Unabhängige Makrokommentare und Marktanalysen von Surava Capital: die Ereignisse, die die Märkte bewegen, klar erklärt.",
 "en": "Independent macro commentary and market analysis from Surava Capital — the world events moving markets, explained clearly."
 },
-"ed972715": {
-"de": "Das Ziel ist nicht, Denkfehler auszuschalten, das schafft niemand. Es geht darum, Gewohnheiten aufzubauen, die sie abfangen, bevor sie zu einer teuren Entscheidung werden.",
-"en": "The goal isn't to eliminate bias, that's not realistic for anyone. It's to build habits that catch it before it turns into a costly decision."
-},
 "edb0ccb9": {
 "de": "Sicherheit klingt nach Kompetenz",
 "en": "Certainty sounds like competence"
@@ -2787,13 +2783,13 @@
 "de": "Wo unsere Analyse auf echte Trades trifft.",
 "en": "Where our analysis meets real trades."
 },
+"ee536025": {
+"de": "Wenn es beim Anlegen so etwas wie eine Standardempfehlung gibt, dann sind es Indexfonds. Der Grund ist ein einfacher Mechanismus, der selten klar erklärt wird: Kosten wachsen mit dem Zinseszins genauso wie Renditen.",
+"en": "Index funds are the closest thing investing has to a default recommendation. The reason is a simple mechanism that most people never see explained clearly: cost compounds just as much as return does."
+},
 "ee6705f6": {
 "de": "Häufige Denkfehler und einfache Gewohnheiten, die ihren Einfluss auf deine Entscheidungen verringern.",
 "en": "Common cognitive biases, and simple habits to reduce their impact on your decisions."
-},
-"ee69d04d": {
-"de": "Passe das Konto dem Zeithorizont an: Gebundenes Geld kommt zuerst in die 3a, flexibles Geld ins freie Depot. Freizügigkeit ist keine Wahl, dort parkt einfach dein Guthaben der 2. Säule zwischen zwei Stellen.",
-"en": "Match the account to the timeline: locked-until-retirement money goes in 3a first, flexible money goes in a taxable account. Vested benefits aren't a choice, they're simply where your Pillar 2 balance parks between jobs."
 },
 "eeb69208": {
 "de": "Name",
@@ -2886,10 +2882,6 @@
 "f3db2ba0": {
 "de": "Anlegen funktioniert am besten auf einer soliden Basis. Zwei Dinge kommen zuerst:",
 "en": "Investing works best on a solid base. Two things come first:"
-},
-"f41a95f1": {
-"de": "Der häufigste Fehler ist nicht das falsche Konto, sondern die Säule 3a nicht zu füllen und stattdessen ein grosses freies Depot aufzubauen. Da 3a-Einzahlungen das steuerbare Einkommen direkt senken, bedeutet der Verzicht darauf meist, mehr Steuern als nötig zu zahlen, für eine Flexibilität, die die meisten gar nicht nutzen.",
-"en": "The most common error isn't picking the wrong account, it's leaving Pillar 3a underfunded while building up a large taxable account instead. Since 3a contributions reduce taxable income directly, skipping them in favor of a taxable account usually means paying more tax than necessary for no added flexibility that most people actually use."
 },
 "f44130f5": {
 "de": "Ehrliche Analysen sagen «kommt darauf an». Ein Finfluencer sagt «diese Aktie wird sich verdoppeln». Für Einsteiger klingt die selbstsichere Stimme nach Expertise.",
